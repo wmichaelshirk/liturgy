@@ -1,0 +1,660 @@
+Question 1: the three base kalendars compared
+Books: 1570 Roman Breviary; Humbert (Dominican, c. 1256); 1662 Book of Common Prayer
+Source: concordance/concordance.tsv (rebuild with concordance/compare3.py)
+
+Summary
+  In all three:            65   (same tier in all three: 18)
+  Only 1570 + Humbert:     89
+  Only 1570 + 1662:        8
+  Only Humbert + 1662:     3
+  Only 1570:               84
+  Only Humbert:            24
+  Only 1662:               31
+
+Each entry: earliest date, label, [key]; then each book's date and tier
+(major / middle / minor / commemoration / vigil/fast / unranked, per
+comparison.txt). A different date in one book is a move; "?" marks an
+uncertain entry; a date range is a folded octave.
+
+A. In all three
+===============
+65 feasts
+
+01-01  Circumcision of the Lord  [lord-circumcision]
+       1570: 01-01 major  |  Humbert: 01-01 major  |  1662: 01-01 major
+01-06  Epiphany of the Lord  [lord-epiphany]
+       1570: 01-06 major  |  Humbert: 01-06 major  |  1662: 01-06 major
+01-13  St Hilary, bishop of Poitiers and doctor  [hilary-of-poitiers]
+       1570: 01-14 middle  |  Humbert: 01-13 commemoration  |  1662: 01-13 minor
+01-13  St Remigius (Remi), bishop of Reims  [remigius]
+       1570: 10-01 minor  |  Humbert: 01-13 commemoration, 10-01 minor  |  1662: 10-01 minor
+01-18  St Prisca, virgin and martyr  [prisca]
+       1570: 01-18 commemoration  |  Humbert: 01-18 minor  |  1662: 01-18 minor
+01-20  St Fabian, pope and martyr  [fabian]
+       1570: 01-20 major  |  Humbert: 01-20 middle  |  1662: 01-20 minor
+01-21  St Agnes, virgin and martyr  [agnes]
+       1570: 01-21 major  |  Humbert: 01-21 middle  |  1662: 01-21 minor
+01-22  St Vincent, deacon of Saragossa and martyr  [vincent-of-saragossa]
+       1570: 01-22 middle  |  Humbert: 01-22 middle  |  1662: 01-22 minor
+01-25  Conversion of St Paul  [paul-conversion]
+       1570: 01-25 major  |  Humbert: 01-25 middle  |  1662: 01-25 major
+02-02  Purification of the B.V.M. (Candlemas)  [bvm-purification]
+       1570: 02-02 major  |  Humbert: 02-02 major  |  1662: 02-02 major
+02-03  St Blaise (Blasius), bishop of Sebaste and martyr  [blaise]
+       1570: 02-03 minor  |  Humbert: 02-03 minor  |  1662: 02-03 minor
+02-05  St Agatha, virgin and martyr  [agatha]
+       1570: 02-05 middle  |  Humbert: 02-05 middle  |  1662: 02-05 minor
+02-14  St Valentine, priest and martyr  [valentine]
+       1570: 02-14 minor  |  Humbert: 02-14 minor  |  1662: 02-14 minor
+02-24  St Matthias, apostle  [matthias]
+       1570: 02-24 major  |  Humbert: 02-24 middle  |  1662: 02-24 major
+03-12  St Gregory the Great, pope  [gregory-the-great]
+       1570: 03-12 major  |  Humbert: 03-12 middle  |  1662: 03-12 minor
+03-21  St Benedict, abbot of Monte Cassino  [benedict]
+       1570: 03-21 major  |  Humbert: 03-21 middle  |  1662: 03-21 minor
+03-25  Annunciation of the B.V.M. (Lady Day)  [bvm-annunciation]
+       1570: 03-25 major  |  Humbert: 03-25 major  |  1662: 03-25 major
+04-04  St Ambrose, bishop of Milan, doctor  [ambrose]
+       1570: 12-07 major  |  Humbert: 04-04 middle  |  1662: 04-04 minor
+04-23  St George, martyr  [george]
+       1570: 04-23 middle  |  Humbert: 04-23 middle  |  1662: 04-23 minor
+04-25  St Mark the Evangelist  [mark-evangelist]
+       1570: 04-25 major  |  Humbert: 04-25 middle  |  1662: 04-25 major
+05-01  SS Philip and James, apostles  [philip-and-james]
+       1570: 05-01 major  |  Humbert: 05-01 middle  |  1662: 05-01 major
+05-03  Invention (Finding) of the Holy Cross  [cross-invention]
+       1570: 05-03 major  |  Humbert: 05-03 middle  |  1662: 05-03 minor
+05-06  St John the Evangelist before the Latin Gate  [john-ante-portam-latinam]
+       1570: 05-06 major  |  Humbert: 05-06 middle  |  1662: 05-06 minor
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       1570: 09-15 commemoration  |  Humbert: 09-15 commemoration  |  1662: 06-01 minor
+06-11  St Barnabas, apostle  [barnabas]
+       1570: 06-11 major  |  Humbert: 06-11 middle  |  1662: 06-11 major
+06-23  Vigil of the Nativity of St John the Baptist  [vigil-john-baptist-nativity]
+       1570: 06-23 vigil/fast  |  Humbert: 06-23 vigil/fast  |  1662: 06-23 vigil/fast
+06-24  Nativity of St John the Baptist  [john-baptist-nativity]
+       1570: 06-24 major  |  Humbert: 06-24 major  |  1662: 06-24 major
+06-28  Vigil of SS Peter and Paul  [vigil-peter-and-paul]
+       1570: 06-28 commemoration  |  Humbert: 06-28 vigil/fast  |  1662: 06-28 vigil/fast
+06-29  SS Peter and Paul, apostles (St Peter in BCP)  [peter-and-paul]
+       1570: 06-29 major  |  Humbert: 06-29 major  |  1662: 06-29 major
+07-20  St Margaret of Antioch, virgin and martyr  [margaret-of-antioch]
+       1570: 07-20 minor  |  Humbert: 07-20 middle  |  1662: 07-20 minor
+07-22  St Mary Magdalene  [mary-magdalene]
+       1570: 07-22 major  |  Humbert: 07-22 middle  |  1662: 07-22 minor
+07-25  St James the Great, apostle  [james-the-great]
+       1570: 07-25 major  |  Humbert: 07-25 middle  |  1662: 07-25 major
+08-10  St Laurence, deacon and martyr  [laurence]
+       1570: 08-10 major  |  Humbert: 08-10 middle  |  1662: 08-10 minor
+08-24  St Bartholomew, apostle  [bartholomew]
+       1570: 08-24 major  |  Humbert: 08-24 middle  |  1662: 08-24 major
+08-28  St Augustine, bishop of Hippo and doctor  [augustine-of-hippo]
+       1570: 08-28 major  |  Humbert: 08-28 major  |  1662: 08-28 minor
+08-29  Beheading (Decollation) of St John the Baptist  [john-baptist-beheading]
+       1570: 08-29 major  |  Humbert: 08-29 middle  |  1662: 08-29 minor
+09-01  St Giles, abbot  [giles]
+       1570: 09-01 minor  |  Humbert: 09-01 commemoration  |  1662: 09-01 minor
+09-08  Nativity of the B.V.M.  [bvm-nativity]
+       1570: 09-08 major  |  Humbert: 09-08 major  |  1662: 09-08 minor
+09-13  St Cyprian, bishop of Carthage, martyr  [cyprian-of-carthage]
+       1570: 09-16 middle  |  Humbert: 09-14 commemoration  |  1662: 09-26 minor
+09-14  Exaltation of the Holy Cross (Holy Cross Day)  [cross-exaltation]
+       1570: 09-14 major  |  Humbert: 09-14 middle  |  1662: 09-14 minor
+09-20  Vigil of St Matthew  [vigil-matthew]
+       1570: 09-20 vigil/fast  |  Humbert: 09-20 vigil/fast  |  1662: 09-20 vigil/fast
+09-21  St Matthew, apostle and evangelist  [matthew]
+       1570: 09-21 major  |  Humbert: 09-21 middle  |  1662: 09-21 major
+09-29  St Michael and All Angels (Michaelmas)  [michael-archangel]
+       1570: 09-29 major  |  Humbert: 09-29 major  |  1662: 09-29 major
+09-30  St Jerome, priest and doctor  [jerome]
+       1570: 09-30 major  |  Humbert: 09-30 middle  |  1662: 09-30 minor
+10-09  St Denys, bishop of Paris, and companions (Rusticus, Eleutherius), martyrs  [denys-of-paris]
+       1570: 10-09 middle  |  Humbert: 10-09 middle  |  1662: 10-09 minor
+10-18  St Luke, evangelist  [luke]
+       1570: 10-18 major  |  Humbert: 10-18 middle  |  1662: 10-18 major
+10-27  Vigil of SS Simon and Jude  [vigil-simon-and-jude]
+       1570: 10-27 vigil/fast  |  Humbert: 10-27 vigil/fast  |  1662: 10-27 vigil/fast
+10-28  SS Simon and Jude, apostles  [simon-and-jude]
+       1570: 10-28 major  |  Humbert: 10-28 middle  |  1662: 10-28 major
+10-31  Vigil of All Saints  [vigil-all-saints]
+       1570: 10-31 vigil/fast  |  Humbert: 10-31 vigil/fast  |  1662: 10-31 vigil/fast
+11-01  All Saints  [all-saints]
+       1570: 11-01 major  |  Humbert: 11-01 major  |  1662: 11-01 major
+11-11  St Martin, bishop of Tours  [martin]
+       1570: 11-11 major  |  Humbert: 11-11 middle  |  1662: 11-11 minor
+11-22  St Cecilia, virgin and martyr  [cecilia]
+       1570: 11-22 middle  |  Humbert: 11-22 middle  |  1662: 11-22 minor
+11-23  St Clement I, pope and martyr  [clement-of-rome]
+       1570: 11-23 middle  |  Humbert: 11-23 middle  |  1662: 11-23 minor
+11-25  St Catherine of Alexandria, virgin and martyr  [catherine-of-alexandria]
+       1570: 11-25 major  |  Humbert: 11-25 middle  |  1662: 11-25 minor
+11-29  Vigil of St Andrew  [vigil-andrew]
+       1570: 11-29 vigil/fast  |  Humbert: 11-29 vigil/fast  |  1662: 11-29 vigil/fast
+11-30  St Andrew, apostle  [andrew]
+       1570: 11-30 major  |  Humbert: 11-30 middle  |  1662: 11-30 major
+12-06  St Nicholas, bishop of Myra  [nicholas-of-myra]
+       1570: 12-06 middle  |  Humbert: 12-06 middle  |  1662: 12-06 minor
+12-13  St Lucy, virgin and martyr  [lucy]
+       1570: 12-13 major  |  Humbert: 12-13 middle  |  1662: 12-13 minor
+12-21  St Thomas, apostle  [thomas-apostle]
+       1570: 12-21 major  |  Humbert: 12-21 middle  |  1662: 12-21 major
+12-24  Vigil of Christmas  [vigil-lord-nativity]
+       1570: 12-24 major ?  |  Humbert: 12-24 vigil/fast  |  1662: 12-24 vigil/fast
+12-25  Nativity of our Lord (Christmas)  [lord-nativity]
+       1570: 12-25 major  |  Humbert: 12-25 major  |  1662: 12-25 major
+12-26  St Stephen, protomartyr  [stephen]
+       1570: 12-26 major  |  Humbert: 12-26 major  |  1662: 12-26 major
+12-27  St John, apostle and evangelist  [john-evangelist]
+       1570: 12-27 major  |  Humbert: 12-27 major  |  1662: 12-27 major
+12-28  The Holy Innocents  [holy-innocents]
+       1570: 12-28 major  |  Humbert: 12-28 middle  |  1662: 12-28 major
+12-31  St Sylvester I, pope and confessor  [sylvester-pope]
+       1570: 12-31 major  |  Humbert: 12-31 middle  |  1662: 12-31 minor
+
+B. Only in 1570 and Humbert
+===========================
+89 feasts
+
+01-02  Octave day of St Stephen, protomartyr  [octave-day-stephen]
+       1570: 01-02 major  |  Humbert: 01-02 unranked
+01-03  Octave day of St John, apostle and evangelist  [octave-day-john-evangelist]
+       1570: 01-03 major  |  Humbert: 01-03 unranked
+01-04  Octave day of the Holy Innocents  [octave-day-holy-innocents]
+       1570: 01-04 major  |  Humbert: 01-04 unranked
+01-10  St Paul the first hermit  [paul-the-hermit]
+       1570: 01-15 middle  |  Humbert: 01-10 commemoration
+01-13  Octave day of the Epiphany  [octave-day-lord-epiphany]
+       1570: 01-13 major  |  Humbert: 01-13 middle
+01-14  St Felix (of Nola), priest and martyr  [felix-of-nola]
+       1570: 01-14 commemoration  |  Humbert: 01-14 minor
+01-15  St Maurus, abbot  [maurus]
+       1570: 01-15 commemoration  |  Humbert: 01-15 minor
+01-16  St Marcellus I, pope and martyr  [marcellus-pope]
+       1570: 01-16 middle  |  Humbert: 01-16 minor
+01-17  St Antony (Anthony) of Egypt, abbot  [antony-of-egypt]
+       1570: 01-17 major  |  Humbert: 01-17 minor
+01-20  St Sebastian, martyr  [sebastian]
+       1570: 01-20 major  |  Humbert: 01-20 middle
+01-23  St Emerentiana, virgin and martyr  [emerentiana]
+       1570: 01-23 minor  |  Humbert: 01-23 commemoration
+01-28  St Agnes, second feast (28 Jan)  [agnes-second]
+       1570: 01-28 minor  |  Humbert: 01-28 minor
+02-01  St Ignatius, bishop of Antioch and martyr  [ignatius-of-antioch]
+       1570: 02-01 middle  |  Humbert: 02-01 commemoration
+02-22  Chair of St Peter at Antioch (22 Feb; medieval "Cathedra S. Petri")  [peter-chair-antioch]
+       1570: 02-22 major  |  Humbert: 02-22 middle
+04-14  SS Tiburtius, Valerian and Maximus, martyrs  [tiburtius-valerian-and-maximus]
+       1570: 04-14 minor  |  Humbert: 04-14 minor
+04-28  St Vitalis (of Ravenna), martyr  [vitalis-of-ravenna]
+       1570: 04-28 minor  |  Humbert: 04-28 minor
+05-03  SS Alexander I, pope, Eventius and Theodulus, martyrs  [alexander-eventius-and-theodulus]
+       1570: 05-03 commemoration  |  Humbert: 05-03 commemoration
+05-10  SS Gordian and Epimachus, martyrs  [gordian-and-epimachus]
+       1570: 05-10 minor  |  Humbert: 05-10 minor
+05-12  SS Nereus and Achilleus, martyrs  [nereus-and-achilleus]
+       1570: 05-12 minor  |  Humbert: 05-12 minor
+05-12  St Pancras, martyr  [pancras]
+       1570: 05-12 minor  |  Humbert: 05-12 minor
+05-19  St Pudentiana (Potentiana), virgin  [pudentiana]
+       1570: 05-19 minor  |  Humbert: 05-19 commemoration
+05-25  St Urban I, pope and martyr  [urban-i]
+       1570: 05-25 minor  |  Humbert: 05-25 minor
+05-31  St Petronilla, virgin  [petronilla]
+       1570: 05-31 minor  |  Humbert: 05-31 commemoration
+06-02  SS Marcellinus and Peter, martyrs  [marcellinus-and-peter]
+       1570: 06-02 minor  |  Humbert: 06-02 minor
+06-09  SS Primus and Felician, martyrs  [primus-and-felician]
+       1570: 06-09 minor  |  Humbert: 06-09 minor
+06-12  SS Basilides, Cyrinus, Nabor and Nazarius, martyrs  [basilides-cyrinus-nabor-and-nazarius]
+       1570: 06-12 minor  |  Humbert: 06-12 minor
+06-15  SS Vitus and Modestus, martyrs  [vitus-and-modestus]
+       1570: 06-15 minor  |  Humbert: 06-15 commemoration
+06-18  SS Mark and Marcellian, martyrs  [mark-and-marcellian]
+       1570: 06-18 minor  |  Humbert: 06-18 minor
+06-19  SS Gervase and Protase, martyrs  [gervase-and-protase]
+       1570: 06-19 minor  |  Humbert: 06-19 middle
+06-26  SS John and Paul, martyrs  [john-and-paul]
+       1570: 06-26 middle  |  Humbert: 06-26 middle
+06-28  St Leo (II), pope and confessor  [leo-ii]
+       1570: 06-28 middle  |  Humbert: 06-28 commemoration
+06-30  Commemoration of St Paul, apostle  [paul-commemoration]
+       1570: 06-30 major  |  Humbert: 06-30 middle
+07-01  Octave Day of the Nativity of St John the Baptist  [octave-day-john-baptist-nativity]
+       1570: 07-01 major  |  Humbert: 07-01 middle
+07-02  SS Processus and Martinian, martyrs  [processus-and-martinian]
+       1570: 07-02 commemoration  |  Humbert: 07-02 commemoration
+07-06  Octave Day of SS Peter and Paul  [octave-day-peter-and-paul]
+       1570: 07-06 major  |  Humbert: 07-06 middle
+07-10  The Seven Holy Brothers, martyrs  [seven-brothers]
+       1570: 07-10 middle  |  Humbert: 07-10 minor
+07-21  St Praxedes, virgin  [praxedes]
+       1570: 07-21 minor  |  Humbert: 07-21 minor
+07-23  St Apollinaris, bishop of Ravenna and martyr  [apollinaris-of-ravenna]
+       1570: 07-23 middle  |  Humbert: 07-23 minor
+07-24  St Christina, virgin and martyr  [christina]
+       1570: 07-24 commemoration  |  Humbert: 07-24 commemoration
+07-25  St Christopher, martyr  [christopher]
+       1570: 07-25 commemoration  |  Humbert: 07-25 commemoration
+07-27  St Pantaleon, martyr  [pantaleon]
+       1570: 07-27 minor  |  Humbert: 07-28 minor
+07-28  SS Nazarius and Celsus, martyrs  [nazarius-and-celsus]
+       1570: 07-28 middle  |  Humbert: 07-28 minor
+07-29  SS Felix (II), Simplicius, Faustinus and Beatrice, martyrs  [felix-simplicius-faustinus-and-beatrice]
+       1570: 07-29 commemoration  |  Humbert: 07-29 minor
+07-30  SS Abdon and Sennen, martyrs  [abdon-and-sennen]
+       1570: 07-30 minor  |  Humbert: 07-30 minor
+08-01  The Holy Maccabees, martyrs  [holy-maccabees]
+       1570: 08-01 commemoration  |  Humbert: 08-01 commemoration
+08-01  St Peter's Chains (St Peter ad Vincula)  [peter-chains]
+       1570: 08-01 major  |  Humbert: 08-01 middle
+08-02  St Stephen I, pope and martyr  [stephen-i-pope]
+       1570: 08-02 minor  |  Humbert: 08-02 minor
+08-03  Finding (Invention) of St Stephen, protomartyr  [stephen-protomartyr-invention]
+       1570: 08-03 middle  |  Humbert: 08-03 middle
+08-04  St Dominic, confessor  [dominic]
+       1570: 08-04 major  |  Humbert: 08-05 major
+08-06  SS Sixtus II, pope, Felicissimus and Agapitus, martyrs  [sixtus-ii-felicissimus-and-agapitus]
+       1570: 08-06 commemoration  |  Humbert: 08-06 commemoration
+08-07  St Donatus, bishop (of Arezzo) and martyr  [donatus-of-arezzo]
+       1570: 08-07 minor  |  Humbert: 08-07 commemoration
+08-08  SS Cyriacus, Largus and Smaragdus (Cyriacus and companions), martyrs  [cyriacus-largus-and-smaragdus]
+       1570: 08-08 middle  |  Humbert: 08-08 commemoration
+08-09  Vigil of St Laurence  [vigil-laurence]
+       1570: 08-09 vigil/fast  |  Humbert: 08-09 vigil/fast
+08-11  St Tiburtius, martyr (11 Aug)  [tiburtius-martyr]
+       1570: 08-11 commemoration  |  Humbert: 08-11 commemoration
+08-13  St Hippolytus and companions, martyrs (13 Aug)  [hippolytus-of-rome]
+       1570: 08-13 commemoration  |  Humbert: 08-13 middle
+08-14  St Eusebius, priest and confessor (of Rome, 14 Aug)  [eusebius-of-rome]
+       1570: 08-14 commemoration  |  Humbert: 08-14 commemoration
+08-14  Vigil of the Assumption  [vigil-bvm-assumption]
+       1570: 08-14 commemoration  |  Humbert: 08-14 vigil/fast
+08-15  Assumption (Falling Asleep) of the B.V.M.  [bvm-assumption]
+       1570: 08-15 major  |  Humbert: 08-15 major
+08-17  Octave Day of St Laurence  [octave-day-laurence]
+       1570: 08-17 major  |  Humbert: 08-17 middle
+08-18  St Agapitus, martyr (of Praeneste, 18 Aug)  [agapitus-of-praeneste]
+       1570: 08-18 commemoration  |  Humbert: 08-18 commemoration
+08-20  St Bernard, abbot of Clairvaux and doctor  [bernard-of-clairvaux]
+       1570: 08-20 major  |  Humbert: 08-20 middle
+08-22  Octave Day of the Assumption  [octave-day-bvm-assumption]
+       1570: 08-22 major  |  Humbert: 08-22 middle
+08-22  St Symphorian, martyr  [symphorian]
+       1570: 08-22 commemoration  |  Humbert: 08-22 commemoration
+08-22  St Timothy, martyr at Rome (22 Aug)  [timothy-martyr-rome]
+       1570: 08-22 commemoration  |  Humbert: 08-22 commemoration
+08-29  St Sabina, martyr  [sabina]
+       1570: 08-29 commemoration  |  Humbert: 08-29 commemoration
+08-30  SS Felix and Adauctus, martyrs  [felix-and-adauctus]
+       1570: 08-30 minor  |  Humbert: 08-30 commemoration
+09-09  St Gorgonius, martyr  [gorgonius]
+       1570: 09-09 commemoration  |  Humbert: 09-09 commemoration
+09-11  SS Protus and Hyacinth, martyrs  [protus-and-hyacinth]
+       1570: 09-11 commemoration  |  Humbert: 09-11 commemoration
+09-14  St Cornelius, pope and martyr  [cornelius]
+       1570: 09-16 middle  |  Humbert: 09-14 commemoration
+09-15  Octave day of the Nativity of the B.V.M.  [octave-day-bvm-nativity]
+       1570: 09-15 major  |  Humbert: 09-15 middle
+09-16  St Euphemia, virgin and martyr  [euphemia]
+       1570: 09-16 commemoration  |  Humbert: 09-16 minor
+09-16  SS Lucy and Geminianus, martyrs (16 Sep)  [lucy-and-geminianus]
+       1570: 09-16 commemoration  |  Humbert: 09-16 minor
+09-22  St Maurice and companions (Theban Legion), martyrs  [maurice-and-companions]
+       1570: 09-22 minor  |  Humbert: 09-22 middle
+09-27  SS Cosmas and Damian, martyrs  [cosmas-and-damian]
+       1570: 09-27 middle  |  Humbert: 09-27 middle
+10-04  St Francis of Assisi  [francis-of-assisi]
+       1570: 10-04 major  |  Humbert: 10-04 middle
+10-07  SS Marcellus and Apuleius, martyrs  [marcellus-and-apuleius]
+       1570: 10-07 commemoration  |  Humbert: 10-07 commemoration
+10-07  St Mark, pope and confessor  [mark-pope]
+       1570: 10-07 minor  |  Humbert: 10-07 minor
+10-07  SS Sergius and Bacchus, martyrs  [sergius-and-bacchus]
+       1570: 10-07 commemoration  |  Humbert: 10-07 commemoration
+10-14  St Callistus I, pope and martyr  [callistus-pope]
+       1570: 10-14 middle  |  Humbert: 10-14 commemoration
+10-21  St Ursula and the Eleven Thousand Virgins, martyrs  [eleven-thousand-virgins]
+       1570: 10-21 commemoration  |  Humbert: 10-21 commemoration
+11-02  Commemoration of All Souls  [all-souls]
+       1570: 11-02 major ?  |  Humbert: 11-02 unranked
+11-04  SS Vitalis and Agricola, martyrs  [vitalis-and-agricola]
+       1570: 11-04 commemoration  |  Humbert: 11-27 commemoration
+11-08  The Four Crowned Martyrs  [four-crowned-martyrs]
+       1570: 11-08 commemoration  |  Humbert: 11-08 minor
+11-09  St Theodore (Tiro), martyr  [theodore-of-amasea]
+       1570: 11-09 commemoration  |  Humbert: 11-09 minor
+11-11  St Menas, martyr  [menas]
+       1570: 11-11 commemoration  |  Humbert: 11-11 commemoration
+11-24  St Chrysogonus, martyr  [chrysogonus]
+       1570: 11-24 minor  |  Humbert: 11-24 commemoration
+11-29  St Saturninus, martyr  [saturninus]
+       1570: 11-29 commemoration  |  Humbert: 11-29 commemoration
+12-11  St Damasus I, pope and confessor  [damasus]
+       1570: 12-11 middle  |  Humbert: 12-11 commemoration
+12-29  St Thomas of Canterbury, archbishop and martyr  [thomas-becket]
+       1570: 12-29 middle  |  Humbert: 12-29 middle
+
+B. Only in 1570 and 1662
+========================
+8 feasts
+
+02-23  Vigil / Fast of St Matthias  [vigil-matthias]
+       1570: 02-23 vigil/fast  |  1662: 02-23 vigil/fast
+03-06  SS Perpetua and Felicity, martyrs of Carthage  [perpetua-and-felicity]
+       1570: 03-07 commemoration  |  1662: 03-07 minor
+07-02  Visitation of the B.V.M.  [bvm-visitation]
+       1570: 07-02 major  |  1662: 07-02 minor
+07-24  Vigil of St James  [vigil-james-the-great]
+       1570: 07-24 vigil/fast  |  1662: 07-24 vigil/fast
+08-06  The Transfiguration of our Lord  [lord-transfiguration]
+       1570: 08-06 major  |  1662: 08-06 minor
+08-23  Vigil of St Bartholomew  [vigil-bartholomew]
+       1570: 08-23 vigil/fast  |  1662: 08-23 vigil/fast
+12-08  Conception of the B.V.M.  [bvm-conception]
+       1570: 12-08 major  |  1662: 12-08 minor
+12-20  Vigil of St Thomas, apostle  [vigil-thomas-apostle]
+       1570: 12-20 vigil/fast  |  1662: 12-20 vigil/fast
+
+B. Only in Humbert and 1662
+===========================
+3 feasts
+
+09-17  St Lambert, bishop of Maastricht, martyr  [lambert-of-maastricht]
+       Humbert: 09-17 commemoration  |  1662: 09-17 minor
+10-25  SS Crispin and Crispinian, martyrs  [crispin-and-crispinian]
+       Humbert: 10-25 commemoration  |  1662: 10-25 minor
+11-13  St Brice, bishop of Tours  [brice]
+       Humbert: 11-13 commemoration  |  1662: 11-13 minor
+
+C. Only in 1570
+===============
+84 feasts
+
+01-05  Vigil of the Epiphany  [vigil-lord-epiphany]
+       1570: 01-05 middle
+01-07  Day within the octave of the Epiphany  [within-octave-lord-epiphany]
+       1570: 01-07 middle, 01-08 middle, 01-09 middle, 01-10 middle, 01-11 middle, 01-12 middle
+01-11  St Hyginus, pope and martyr  [hyginus]
+       1570: 01-11 commemoration
+01-18  Chair of St Peter at Rome (18 Jan)  [peter-chair-rome]
+       1570: 01-18 major
+01-19  SS Marius, Martha, Audifax and Abachum, martyrs  [marius-martha-audifax-abachum]
+       1570: 01-19 minor
+01-22  St Anastasius (the Persian), martyr  [anastasius-the-persian]
+       1570: 01-22 middle
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       1570: 01-24 minor
+01-26  St Polycarp, bishop of Smyrna and martyr  [polycarp]
+       1570: 01-26 minor
+01-27  St John Chrysostom, bishop and doctor  [john-chrysostom]
+       1570: 01-27 major
+02-06  St Dorothy, virgin and martyr  [dorothy]
+       1570: 02-06 minor
+02-09  St Apollonia, virgin and martyr  [apollonia]
+       1570: 02-09 minor
+02-15  SS Faustinus and Jovita, martyrs  [faustinus-and-jovita]
+       1570: 02-15 minor
+02-18  St Simeon, bishop (of Jerusalem) and martyr  [simeon-of-jerusalem]
+       1570: 02-18 minor
+03-07  St Thomas Aquinas, doctor  [thomas-aquinas]
+       1570: 03-07 major
+03-09  The Forty Martyrs of Sebaste  [forty-martyrs]
+       1570: 03-09 middle
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       1570: 03-19 major
+04-11  St Leo the Great, pope  [leo-the-great]
+       1570: 04-11 major
+04-17  St Anicetus, pope and martyr  [anicetus]
+       1570: 04-17 minor
+04-22  SS Soter and Caius, popes and martyrs  [soter-and-caius]
+       1570: 04-22 middle
+04-26  SS Cletus and Marcellinus, popes and martyrs  [cletus-and-marcellinus]
+       1570: 04-26 middle
+05-02  St Athanasius, bishop of Alexandria, doctor  [athanasius]
+       1570: 05-02 major
+05-03  St Juvenal, bishop (of Narni) and confessor  [juvenal-of-narni]
+       1570: 05-03 commemoration
+05-04  St Monica, widow  [monica]
+       1570: 05-04 minor
+05-08  Apparition of St Michael the Archangel  [michael-apparition]
+       1570: 05-08 major
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       1570: 05-09 major
+05-12  St Flavia Domitilla, virgin martyr  [domitilla]
+       1570: 05-12 minor
+05-14  St Boniface, martyr (of Tarsus/Rome, 14 May)  [boniface-of-tarsus]
+       1570: 05-14 minor
+05-26  St Eleutherius, pope and martyr  [eleutherius]
+       1570: 05-26 minor
+05-27  St John I, pope and martyr  [john-i]
+       1570: 05-27 minor
+05-30  St Felix I, pope and martyr  [felix-i]
+       1570: 05-30 minor
+06-02  St Erasmus, bishop and martyr  [erasmus]
+       1570: 06-02 minor
+06-14  St Basil the Great, bishop of Caesarea, doctor  [basil-the-great]
+       1570: 06-14 major
+06-15  St Crescentia, martyr (with Vitus and Modestus)  [crescentia]
+       1570: 06-15 minor
+06-20  St Silverius, pope and martyr  [silverius]
+       1570: 06-20 minor
+06-22  St Paulinus, bishop of Nola  [paulinus-of-nola]
+       1570: 06-22 minor
+06-25  Within the octave of the Nativity of St John the Baptist  [within-octave-john-baptist-nativity]
+       1570: 06-25 middle, 06-26 commemoration, 06-27 middle, 06-28 commemoration, 06-30 commemoration
+07-01  Within the Octave of SS Peter and Paul  [within-octave-peter-and-paul]
+       1570: 07-01 commemoration, 07-02 commemoration, 07-03 middle, 07-04 middle, 07-05 middle
+07-10  SS Rufina and Secunda, virgins and martyrs  [rufina-and-secunda]
+       1570: 07-10 middle
+07-11  St Pius I, pope and martyr  [pius-i-pope]
+       1570: 07-11 minor
+07-12  SS Nabor and Felix, martyrs  [nabor-and-felix]
+       1570: 07-12 minor
+07-13  St Anacletus, pope and martyr  [anacletus-pope]
+       1570: 07-13 middle
+07-14  St Bonaventure, bishop, confessor and doctor  [bonaventure]
+       1570: 07-14 middle
+07-17  St Alexius, confessor  [alexius]
+       1570: 07-17 minor
+07-18  St Symphorosa and her seven sons, martyrs  [symphorosa-and-seven-sons]
+       1570: 07-18 minor
+07-28  St Innocent I, pope and confessor  [innocent-i-pope]
+       1570: 07-28 middle
+07-28  St Victor I, pope and martyr  [victor-i-pope]
+       1570: 07-28 middle
+07-29  St Martha of Bethany, virgin  [martha]
+       1570: 07-29 middle
+08-05  Our Lady of the Snows  [bvm-snows]
+       1570: 08-05 major
+08-09  St Romanus, martyr (9 Aug)  [romanus-martyr]
+       1570: 08-09 commemoration
+08-11  St Susanna, virgin and martyr (11 Aug)  [susanna-virgin-martyr]
+       1570: 08-11 commemoration
+08-11  Within the Octave of St Laurence  [within-octave-laurence]
+       1570: 08-11 middle, 08-12 middle, 08-13 middle, 08-14 middle, 08-16 commemoration
+08-12  St Clare of Assisi, virgin  [clare-of-assisi]
+       1570: 08-12 commemoration
+08-13  St Cassian (of Imola), martyr  [cassian-of-imola]
+       1570: 08-13 commemoration
+08-16  Within the Octave of the Assumption  [within-octave-bvm-assumption]
+       1570: 08-16 middle, 08-17 commemoration, 08-18 middle, 08-19 middle, 08-20 commemoration, 08-21 middle
+08-22  St Hippolytus (of Porto), martyr (22 Aug, with Timothy and Symphorian)  [hippolytus-of-porto]
+       1570: 08-22 commemoration
+08-25  St Louis, king of France, confessor  [louis-of-france]
+       1570: 08-25 minor
+08-26  St Zephyrinus, pope and martyr  [zephyrinus-pope]
+       1570: 08-26 minor
+08-28  St Hermes, martyr  [hermes]
+       1570: 08-28 commemoration
+09-01  The Twelve Holy Brothers, martyrs  [twelve-brothers]
+       1570: 09-01 commemoration
+09-08  St Adrian (Hadrian), martyr of Nicomedia  [adrian-of-nicomedia]
+       1570: 09-08 commemoration
+09-09  Within the octave of the Nativity of the B.V.M.  [within-octave-bvm-nativity]
+       1570: 09-09 middle, 09-10 middle, 09-11 middle, 09-12 middle, 09-13 middle, 09-14 commemoration
+09-20  St Eustace and companions, martyrs  [eustace-and-companions]
+       1570: 09-20 commemoration
+09-23  St Linus, pope and martyr  [linus]
+       1570: 09-23 middle
+09-23  St Thecla, virgin (and martyr)  [thecla]
+       1570: 09-23 commemoration
+09-26  SS Cyprian (of Antioch) and Justina, martyrs  [cyprian-and-justina]
+       1570: 09-26 minor
+10-21  St Hilarion, abbot  [hilarion]
+       1570: 10-21 minor
+10-25  SS Chrysanthus and Daria, martyrs  [chrysanthus-and-daria]
+       1570: 10-25 minor
+10-26  St Evaristus, pope and martyr  [evaristus]
+       1570: 10-26 minor
+11-01  St Caesarius, martyr (of Terracina)  [caesarius-of-terracina]
+       1570: 11-01 commemoration ?
+11-02  Within the octave of All Saints  [within-octave-all-saints]
+       1570: 11-02 middle, 11-03 middle, 11-04 middle, 11-05 middle, 11-06 middle, 11-07 middle
+11-08  Octave day of All Saints  [octave-day-all-saints]
+       1570: 11-08 major
+11-09  Dedication of the Lateran Basilica (Most Holy Saviour)  [dedication-lateran-basilica]
+       1570: 11-09 major
+11-10  SS Tryphon, Respicius and Nympha, martyrs  [tryphon-respicius-nympha]
+       1570: 11-10 minor
+11-12  St Martin I, pope and martyr  [martin-pope]
+       1570: 11-12 middle
+11-17  St Gregory Thaumaturgus, bishop of Neocaesarea  [gregory-thaumaturgus]
+       1570: 11-17 minor
+11-18  Dedication of the Basilicas of SS Peter and Paul  [dedication-basilicas-peter-paul]
+       1570: 11-18 major
+11-19  St Pontian, pope and martyr  [pontian]
+       1570: 11-19 minor
+11-23  St Felicity of Rome, martyr (mother of the seven brothers)  [felicity-of-rome]
+       1570: 11-23 commemoration
+11-26  St Peter, bishop of Alexandria and martyr  [peter-of-alexandria]
+       1570: 11-26 minor
+12-02  St Bibiana, virgin and martyr  [bibiana]
+       1570: 12-02 minor
+12-04  St Barbara, virgin and martyr  [barbara]
+       1570: 12-04 commemoration
+12-05  St Sabas, abbot  [sabas]
+       1570: 12-05 commemoration
+12-10  St Melchiades (Miltiades), pope and martyr  [melchiades]
+       1570: 12-10 commemoration
+12-26  Within the octave of Christmas  [within-octave-lord-nativity]
+       1570: 12-30 middle ?
+
+C. Only in Humbert
+==================
+24 feasts
+
+01-27  St Julian, bishop (of Le Mans) and confessor  [julian-of-le-mans]
+       Humbert: 01-27 commemoration
+02-04  Anniversary of the fathers and mothers of the friars (Dominican)  [anniversary-fathers-and-mothers]
+       Humbert: 02-04 unranked
+02-06  St Amand, bishop  [amand]
+       Humbert: 02-06 commemoration
+02-06  St Vedast (Vaast), bishop of Arras  [vedast]
+       Humbert: 02-06 commemoration
+02-10  St Scholastica, virgin  [scholastica]
+       Humbert: 02-10 commemoration
+03-01  St Albinus (Aubin), bishop of Angers  [albinus-of-angers]
+       Humbert: 03-01 commemoration
+04-29  St Peter Martyr (of Verona), O.P.  [peter-martyr-of-verona]
+       Humbert: 04-29 major
+05-04  Feast of the Crown of Thorns  [lord-crown-of-thorns]
+       Humbert: 05-04 middle
+05-23  Translation of St Dominic  [dominic-translation]
+       Humbert: 05-23 major
+06-08  St Medard, bishop  [medard]
+       Humbert: 06-08 commemoration
+06-16  SS Quiricus (Cyriac) and Julitta, martyrs  [quiricus-and-julitta]
+       Humbert: 06-16 commemoration
+07-25  St Cucufas (Cucuphas), martyr  [cucufas]
+       Humbert: 07-25 commemoration
+07-31  St Germanus, bishop of Auxerre  [germanus-of-auxerre]
+       Humbert: 07-31 minor
+08-12  Octave Day of St Dominic  [octave-day-dominic]
+       Humbert: 08-12 middle
+08-27  St Rufus, martyr (27 Aug)  [rufus-martyr]
+       Humbert: 08-27 commemoration
+09-04  St Marcellus, martyr (4 Sep, of Chalon)  [marcellus-of-chalon]
+       Humbert: 09-04 commemoration
+09-04  Octave day of St Augustine of Hippo  [octave-day-augustine-of-hippo]
+       Humbert: 09-04 middle
+09-05  Anniversary of the familiares and benefactors of the Order (Humbert)  [anniversary-familiares-and-benefactors]
+       Humbert: 09-05 unranked
+10-02  St Leger (Leodegar), bishop and martyr  [leger]
+       Humbert: 10-02 commemoration
+10-10  Anniversary of all the brethren of the Order (Humbert)  [anniversary-all-brethren]
+       Humbert: 10-10 unranked
+10-31  St Quentin, martyr  [quentin]
+       Humbert: 10-31 commemoration
+11-18  Octave day of St Martin  [octave-day-martin]
+       Humbert: 11-18 middle
+11-19  St Elizabeth of Hungary, widow  [elizabeth-of-hungary]
+       Humbert: 11-19 commemoration
+12-07  Octave day of St Andrew  [octave-day-andrew]
+       Humbert: 12-07 commemoration
+
+C. Only in 1662
+===============
+31 feasts
+
+01-08  St Lucian, priest, and companions, martyrs  [lucian-of-beauvais]
+       1662: 01-08 minor
+01-30  King Charles the Martyr (30 Jan)  [state-charles-martyr]
+       1662: 01-30 unranked
+02-01  Vigil / Fast before the Purification  [vigil-bvm-purification]
+       1662: 02-01 vigil/fast
+03-01  St David, bishop of Menevia  [david-of-menevia]
+       1662: 03-01 minor
+03-02  St Chad (Cedde), bishop of Lichfield  [chad]
+       1662: 03-02 minor
+03-18  St Edward, king of the West Saxons and martyr  [edward-king-martyr]
+       1662: 03-18 minor
+03-24  Vigil/fast of the Annunciation  [vigil-bvm-annunciation]
+       1662: 03-24 vigil/fast
+04-03  St Richard, bishop of Chichester  [richard-of-chichester]
+       1662: 04-03 minor
+04-19  St Alphege, archbishop of Canterbury and martyr  [alphege]
+       1662: 04-19 minor
+05-19  St Dunstan, archbishop of Canterbury  [dunstan]
+       1662: 05-19 minor
+05-26  St Augustine, first archbishop of Canterbury  [augustine-of-canterbury]
+       1662: 05-26 minor
+05-27  The Venerable Bede, of Jarrow  [bede]
+       1662: 05-27 minor
+05-29  King Charles II, Nativity and Return (Restoration)  [state-restoration]
+       1662: 05-29 unranked
+06-05  St Boniface, archbishop of Mainz, apostle of Germany, martyr  [boniface-of-mainz]
+       1662: 06-05 minor
+06-17  St Alban, protomartyr of Britain  [alban]
+       1662: 06-17 minor
+06-20  Translation of St Edward, king (of the West Saxons) and martyr  [edward-king-martyr-translation]
+       1662: 06-20 minor
+07-04  Translation (and Ordination) of St Martin of Tours  [martin-translation]
+       1662: 07-04 minor
+07-15  Translation of St Swithun  [swithun-translation]
+       1662: 07-15 minor
+07-26  St Anne, mother of the B.V.M.  [anne]
+       1662: 07-26 minor
+08-01  Lammas Day  [lammas]
+       1662: 08-01 minor
+08-07  The (Most Sweet) Name of Jesus  [lord-holy-name]
+       1662: 08-07 minor
+09-07  St Evurtius (Enurchus), bishop of Orleans  [evurtius]
+       1662: 09-07 minor
+10-06  St Faith, virgin and martyr (of Agen/Aquitaine)  [faith]
+       1662: 10-06 minor
+10-13  Translation of St Edward the Confessor, king  [edward-the-confessor-translation]
+       1662: 10-13 minor
+10-17  Translation of St Etheldreda, abbess of Ely  [etheldreda-translation]
+       1662: 10-17 minor
+11-05  Papists' Conspiracy (Gunpowder Plot)  [state-gunpowder-plot]
+       1662: 11-05 unranked
+11-06  St Leonard, abbot  [leonard]
+       1662: 11-06 minor
+11-15  St Machutus (Malo, Maclou), bishop of Aleth  [machutus]
+       1662: 11-15 minor
+11-16  St Hugh, bishop of Lincoln  [hugh-of-lincoln]
+       1662: 11-17 minor
+11-20  St Edmund, king of East Anglia and martyr  [edmund-king-martyr]
+       1662: 11-20 minor
+12-16  O Sapientia (first Advent antiphon)  [o-sapientia]
+       1662: 12-16 minor

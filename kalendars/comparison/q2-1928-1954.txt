@@ -1,0 +1,386 @@
+Question 2b: 1928 -> 1954 (with 1662 -> 1954 for reference)
+Source: concordance/concordance.tsv (rebuild with concordance/derive.py)
+Entries include vigils/fasts, commemorations and calendar notes. Each entry:
+date, label, [key]; then the date(s) and rank as printed in the book named.
+Moves are kept feasts on a different date; tier changes use the tiers in
+comparison.txt (major / middle / minor / commemoration / vigil/fast / unranked).
+
+1928 Proposed BCP  ->  1954 South African BCP
+=============================================
+Added 53, subtracted 5, kept 102 (of which moved 2, tier changed 2)
+
+ADDED in 1954 South African BCP (53)
+--------------------
+01-04  St Titus, bishop  [titus]
+       01-04 Lesser Feast
+01-10  William Laud, archbishop of Canterbury  [william-laud]
+       01-10 Commemoration
+01-12  St Benedict (Benet) Biscop, abbot of Wearmouth  [benedict-biscop]
+       01-12 Lesser Feast
+01-20  St Sebastian, martyr  [sebastian]
+       01-20 Lesser Feast
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       01-24 Lesser Feast
+02-04  St Gilbert of Sempringham  [gilbert-of-sempringham]
+       02-04 Lesser Feast
+02-05  St Agatha, virgin and martyr  [agatha]
+       02-05 Lesser Feast
+02-14  St Valentine, priest and martyr  [valentine]
+       02-14 Lesser Feast
+02-20  African Missionaries and Martyrs  [african-missionaries-and-martyrs]
+       02-20 Lesser Feast
+02-27  George Herbert, priest  [george-herbert]
+       02-27 Commemoration
+03-08  St Thomas Aquinas, doctor  [thomas-aquinas]
+       03-08 Lesser Feast
+03-18  St Cyril, bishop of Jerusalem  [cyril-of-jerusalem]
+       03-18 Lesser Feast
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       03-19 Lesser Feast
+03-19  Thomas Ken, bishop  [thomas-ken]
+       03-19 Commemoration
+03-29  John Keble, priest  [john-keble]
+       03-29 Commemoration
+04-06  William Law, priest  [william-law]
+       04-06 Commemoration
+04-11  George Augustus Selwyn, bishop  [george-augustus-selwyn]
+       04-11 Commemoration
+04-14  St Justin Martyr  [justin-martyr]
+       04-14 Lesser Feast
+04-24  St Wilfrid, archbishop of York  [wilfrid]
+       04-24 Lesser Feast
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       05-09 Lesser Feast
+05-13  Martyrs of Uganda  [martyrs-of-uganda]
+       05-13 Commemoration
+05-30  St Joan of Arc  [joan-of-arc]
+       05-30 Lesser Feast
+06-02  Martyrs of Lyons (SS Pothinus, Blandina and companions)  [martyrs-of-lyons]
+       06-02 Lesser Feast
+06-10  St Margaret, queen of Scotland, widow  [margaret-of-scotland]
+       06-10 Lesser Feast
+06-18  Bernard Mizeki, martyr  [bernard-mizeki]
+       06-18 Commemoration
+07-13  St Silas  [silas]
+       07-13 Lesser Feast
+07-16  St Osmund, bishop of Salisbury (deposition)  [osmund]
+       07-16 Lesser Feast
+07-29  William Wilberforce  [william-wilberforce]
+       07-29 Commemoration
+07-30  St Martha of Bethany, virgin  [martha]
+       07-30 Lesser Feast
+07-30  St Mary of Bethany  [mary-of-bethany]
+       07-30 Lesser Feast
+07-31  St Germanus, bishop of Auxerre  [germanus-of-auxerre]
+       07-31 Lesser Feast
+07-31  St Lupus, bishop of Troyes  [lupus-of-troyes]
+       07-31 Lesser Feast
+08-01  St Peter's Chains (St Peter ad Vincula)  [peter-chains]
+       08-01 Greater Feast
+08-04  St Dominic, confessor  [dominic]
+       08-04 Lesser Feast
+08-15  Assumption (Falling Asleep) of the B.V.M.  [bvm-assumption]
+       08-15 Lesser Feast
+09-01  Robert Gray, bishop of Cape Town  [robert-gray]
+       09-01 Commemoration
+09-17  St Lambert, bishop of Maastricht, martyr  [lambert-of-maastricht]
+       09-17 Lesser Feast
+09-20  John Coleridge Patteson, bishop and martyr  [john-coleridge-patteson]
+       09-20 Commemoration
+09-25  Lancelot Andrewes, bishop  [lancelot-andrewes]
+       09-25 Commemoration
+10-10  St Paulinus, bishop of York  [paulinus-of-york]
+       10-10 Lesser Feast
+10-11  St Philip the Deacon  [philip-the-deacon]
+       10-11 Lesser Feast
+10-16  Henry Martyn, priest, missionary  [henry-martyn]
+       10-16 Commemoration
+10-19  St Frideswide, virgin, of Oxford  [frideswide]
+       10-19 Lesser Feast
+10-23  St James, the Lord's brother  [james-the-lords-brother]
+       10-23 Lesser Feast
+10-29  James Hannington, bishop and martyr  [james-hannington]
+       10-29 Commemoration
+11-07  St Willibrord, bishop of Utrecht  [willibrord]
+       11-07 Lesser Feast
+11-12  Charles Simeon, priest  [charles-simeon]
+       11-12 Commemoration
+11-16  St Edmund Rich, archbishop of Canterbury  [edmund-of-canterbury]
+       11-16 Lesser Feast
+11-19  St Elizabeth of Hungary, widow  [elizabeth-of-hungary]
+       11-19 Lesser Feast
+12-01  Nicholas Ferrar, deacon  [nicholas-ferrar]
+       12-01 Commemoration
+12-03  St Birinus, bishop of Dorchester  [birinus]
+       12-03 Lesser Feast
+12-13  St Lucy, virgin and martyr  [lucy]
+       12-13 Lesser Feast
+12-29  St Thomas of Canterbury, archbishop and martyr  [thomas-becket]
+       12-29 Lesser Feast
+
+SUBTRACTED from 1928 Proposed BCP (5)
+--------------------
+06-23  Vigil of the Nativity of St John the Baptist  [vigil-john-baptist-nativity]
+       06-23 Vigil
+08-01  Lammas Day  [lammas]
+       08-01 Memorandum
+10-31  Vigil of All Saints  [vigil-all-saints]
+       10-31 Vigil
+11-29  Vigil of St Andrew  [vigil-andrew]
+       11-29 Vigil
+12-24  Vigil of Christmas  [vigil-lord-nativity]
+       12-24 Vigil
+
+MOVED (2)
+--------------------
+11-16  St Hugh, bishop of Lincoln  [hugh-of-lincoln]
+       1928 Proposed BCP: 11-16 Lesser Feast  ->  1954 South African BCP: 11-17 Lesser Feast
+11-17  St Hilda, abbess of Whitby  [hilda]
+       1928 Proposed BCP: 11-17 Lesser Feast  ->  1954 South African BCP: 11-18 Lesser Feast
+
+TIER CHANGED (2)
+--------------------
+09-08  Nativity of the B.V.M.  [bvm-nativity]
+       1928 Proposed BCP: 09-08 Lesser Feast (proper) [minor]  ->  1954 South African BCP: 09-08 Greater Feast [major]
+10-26  Alfred the Great, King of the West Saxons  [alfred-the-great]
+       1928 Proposed BCP: 10-26 Lesser Feast [minor]  ->  1954 South African BCP: 10-26 Commemoration [commemoration]
+
+1662 BCP  ->  1954 South African BCP
+====================================
+Added 77, subtracted 29, kept 78 (of which moved 2, tier changed 4)
+
+ADDED in 1954 South African BCP (77)
+--------------------
+01-04  St Titus, bishop  [titus]
+       01-04 Lesser Feast
+01-10  William Laud, archbishop of Canterbury  [william-laud]
+       01-10 Commemoration
+01-12  St Benedict (Benet) Biscop, abbot of Wearmouth  [benedict-biscop]
+       01-12 Lesser Feast
+01-17  St Antony (Anthony) of Egypt, abbot  [antony-of-egypt]
+       01-17 Lesser Feast
+01-19  St Wulfstan, bishop of Worcester  [wulfstan]
+       01-19 Lesser Feast
+01-20  St Sebastian, martyr  [sebastian]
+       01-20 Lesser Feast
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       01-24 Lesser Feast
+01-26  St Polycarp, bishop of Smyrna and martyr  [polycarp]
+       01-26 Lesser Feast
+01-27  St John Chrysostom, bishop and doctor  [john-chrysostom]
+       01-27 Lesser Feast
+02-03  St Ansgar (Anskar), bishop, apostle of Sweden  [ansgar]
+       02-03 Lesser Feast
+02-04  St Gilbert of Sempringham  [gilbert-of-sempringham]
+       02-04 Lesser Feast
+02-20  African Missionaries and Martyrs  [african-missionaries-and-martyrs]
+       02-20 Lesser Feast
+02-27  George Herbert, priest  [george-herbert]
+       02-27 Commemoration
+03-08  St Thomas Aquinas, doctor  [thomas-aquinas]
+       03-08 Lesser Feast
+03-17  St Patrick, bishop, apostle of Ireland  [patrick]
+       03-17 Lesser Feast
+03-18  St Cyril, bishop of Jerusalem  [cyril-of-jerusalem]
+       03-18 Lesser Feast
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       03-19 Lesser Feast
+03-19  Thomas Ken, bishop  [thomas-ken]
+       03-19 Commemoration
+03-20  St Cuthbert, bishop of Lindisfarne  [cuthbert]
+       03-20 Lesser Feast
+03-29  John Keble, priest  [john-keble]
+       03-29 Commemoration
+04-06  William Law, priest  [william-law]
+       04-06 Commemoration
+04-11  George Augustus Selwyn, bishop  [george-augustus-selwyn]
+       04-11 Commemoration
+04-11  St Leo the Great, pope  [leo-the-great]
+       04-11 Lesser Feast
+04-14  St Justin Martyr  [justin-martyr]
+       04-14 Lesser Feast
+04-21  St Anselm, archbishop of Canterbury  [anselm]
+       04-21 Lesser Feast
+04-24  St Wilfrid, archbishop of York  [wilfrid]
+       04-24 Lesser Feast
+04-30  St Catherine of Siena, virgin  [catherine-of-siena]
+       04-30 Lesser Feast
+05-02  St Athanasius, bishop of Alexandria, doctor  [athanasius]
+       05-02 Lesser Feast
+05-04  St Monica, widow  [monica]
+       05-04 Lesser Feast
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       05-09 Lesser Feast
+05-13  Martyrs of Uganda  [martyrs-of-uganda]
+       05-13 Commemoration
+05-25  St Aldhelm, bishop of Sherborne  [aldhelm]
+       05-25 Lesser Feast
+05-30  St Joan of Arc  [joan-of-arc]
+       05-30 Lesser Feast
+06-02  Martyrs of Lyons (SS Pothinus, Blandina and companions)  [martyrs-of-lyons]
+       06-02 Lesser Feast
+06-09  St Columba, abbot of Iona  [columba]
+       06-09 Lesser Feast
+06-10  St Margaret, queen of Scotland, widow  [margaret-of-scotland]
+       06-10 Lesser Feast
+06-14  St Basil the Great, bishop of Caesarea, doctor  [basil-the-great]
+       06-14 Lesser Feast
+06-18  Bernard Mizeki, martyr  [bernard-mizeki]
+       06-18 Commemoration
+06-28  St Irenaeus, bishop of Lyons  [irenaeus]
+       06-28 Lesser Feast
+07-13  St Silas  [silas]
+       07-13 Lesser Feast
+07-16  St Osmund, bishop of Salisbury (deposition)  [osmund]
+       07-16 Lesser Feast
+07-29  William Wilberforce  [william-wilberforce]
+       07-29 Commemoration
+07-30  St Martha of Bethany, virgin  [martha]
+       07-30 Lesser Feast
+07-30  St Mary of Bethany  [mary-of-bethany]
+       07-30 Lesser Feast
+07-31  St Germanus, bishop of Auxerre  [germanus-of-auxerre]
+       07-31 Lesser Feast
+07-31  St Lupus, bishop of Troyes  [lupus-of-troyes]
+       07-31 Lesser Feast
+08-01  St Peter's Chains (St Peter ad Vincula)  [peter-chains]
+       08-01 Greater Feast
+08-04  St Dominic, confessor  [dominic]
+       08-04 Lesser Feast
+08-05  St Oswald, king of Northumbria and martyr  [oswald-king-martyr]
+       08-05 Lesser Feast
+08-15  Assumption (Falling Asleep) of the B.V.M.  [bvm-assumption]
+       08-15 Lesser Feast
+08-20  St Bernard, abbot of Clairvaux and doctor  [bernard-of-clairvaux]
+       08-20 Lesser Feast
+08-31  St Aidan, bishop of Lindisfarne  [aidan]
+       08-31 Lesser Feast
+09-01  Robert Gray, bishop of Cape Town  [robert-gray]
+       09-01 Commemoration
+09-16  St Ninian, bishop of Candida Casa (Galloway)  [ninian]
+       09-16 Lesser Feast
+09-19  St Theodore of Tarsus, archbishop of Canterbury  [theodore-of-canterbury]
+       09-19 Lesser Feast
+09-20  John Coleridge Patteson, bishop and martyr  [john-coleridge-patteson]
+       09-20 Commemoration
+09-25  Lancelot Andrewes, bishop  [lancelot-andrewes]
+       09-25 Commemoration
+10-04  St Francis of Assisi  [francis-of-assisi]
+       10-04 Lesser Feast
+10-10  St Paulinus, bishop of York  [paulinus-of-york]
+       10-10 Lesser Feast
+10-11  St Philip the Deacon  [philip-the-deacon]
+       10-11 Lesser Feast
+10-16  Henry Martyn, priest, missionary  [henry-martyn]
+       10-16 Commemoration
+10-19  St Frideswide, virgin, of Oxford  [frideswide]
+       10-19 Lesser Feast
+10-23  St James, the Lord's brother  [james-the-lords-brother]
+       10-23 Lesser Feast
+10-26  Alfred the Great, King of the West Saxons  [alfred-the-great]
+       10-26 Commemoration
+10-29  James Hannington, bishop and martyr  [james-hannington]
+       10-29 Commemoration
+11-02  Commemoration of All Souls  [all-souls]
+       11-02 Lesser Feast
+11-07  St Willibrord, bishop of Utrecht  [willibrord]
+       11-07 Lesser Feast
+11-08  Saints, Martyrs and Doctors of the Church of England (1929: of Scotland, England, Wales and Ireland)  [saints-martyrs-doctors-of-england]
+       11-08 Lesser Feast
+11-12  Charles Simeon, priest  [charles-simeon]
+       11-12 Commemoration
+11-16  St Edmund Rich, archbishop of Canterbury  [edmund-of-canterbury]
+       11-16 Lesser Feast
+11-18  St Hilda, abbess of Whitby  [hilda]
+       11-18 Lesser Feast
+11-19  St Elizabeth of Hungary, widow  [elizabeth-of-hungary]
+       11-19 Lesser Feast
+12-01  Nicholas Ferrar, deacon  [nicholas-ferrar]
+       12-01 Commemoration
+12-03  St Birinus, bishop of Dorchester  [birinus]
+       12-03 Lesser Feast
+12-04  Clement of Alexandria, doctor  [clement-of-alexandria]
+       12-04 Lesser Feast
+12-17  St Ignatius, bishop of Antioch and martyr  [ignatius-of-antioch]
+       12-17 Lesser Feast
+12-29  St Thomas of Canterbury, archbishop and martyr  [thomas-becket]
+       12-29 Lesser Feast
+
+SUBTRACTED from 1662 BCP (29)
+--------------------
+01-08  St Lucian, priest, and companions, martyrs  [lucian-of-beauvais]
+       01-08 Black-letter
+01-18  St Prisca, virgin and martyr  [prisca]
+       01-18 Black-letter
+01-30  King Charles the Martyr (30 Jan)  [state-charles-martyr]
+       01-30 State
+02-01  Vigil / Fast before the Purification  [vigil-bvm-purification]
+       02-01 Fast
+02-03  St Blaise (Blasius), bishop of Sebaste and martyr  [blaise]
+       02-03 Black-letter
+02-23  Vigil / Fast of St Matthias  [vigil-matthias]
+       02-23 Fast
+03-18  St Edward, king of the West Saxons and martyr  [edward-king-martyr]
+       03-18 Black-letter
+03-24  Vigil/fast of the Annunciation  [vigil-bvm-annunciation]
+       03-24 Fast
+05-03  Invention (Finding) of the Holy Cross  [cross-invention]
+       05-03 Black-letter
+05-29  King Charles II, Nativity and Return (Restoration)  [state-restoration]
+       05-29 State
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       06-01 Black-letter
+06-20  Translation of St Edward, king (of the West Saxons) and martyr  [edward-king-martyr-translation]
+       06-20 Black-letter
+06-23  Vigil of the Nativity of St John the Baptist  [vigil-john-baptist-nativity]
+       06-23 Fast
+06-28  Vigil of SS Peter and Paul  [vigil-peter-and-paul]
+       06-28 Fast
+07-04  Translation (and Ordination) of St Martin of Tours  [martin-translation]
+       07-04 Black-letter
+07-24  Vigil of St James  [vigil-james-the-great]
+       07-24 Fast
+08-01  Lammas Day  [lammas]
+       08-01 Black-letter
+08-23  Vigil of St Bartholomew  [vigil-bartholomew]
+       08-23 Fast
+09-07  St Evurtius (Enurchus), bishop of Orleans  [evurtius]
+       09-07 Black-letter
+09-20  Vigil of St Matthew  [vigil-matthew]
+       09-20 Fast
+10-27  Vigil of SS Simon and Jude  [vigil-simon-and-jude]
+       10-27 Fast
+10-31  Vigil of All Saints  [vigil-all-saints]
+       10-31 Fast
+11-05  Papists' Conspiracy (Gunpowder Plot)  [state-gunpowder-plot]
+       11-05 State
+11-13  St Brice, bishop of Tours  [brice]
+       11-13 Black-letter
+11-15  St Machutus (Malo, Maclou), bishop of Aleth  [machutus]
+       11-15 Black-letter
+11-29  Vigil of St Andrew  [vigil-andrew]
+       11-29 Fast
+12-20  Vigil of St Thomas, apostle  [vigil-thomas-apostle]
+       12-20 Fast
+12-24  Vigil of Christmas  [vigil-lord-nativity]
+       12-24 Fast
+12-31  St Sylvester I, pope and confessor  [sylvester-pope]
+       12-31 Black-letter
+
+MOVED (2)
+--------------------
+06-17  St Alban, protomartyr of Britain  [alban]
+       1662 BCP: 06-17 Black-letter  ->  1954 South African BCP: 06-22 Lesser Feast
+09-26  St Cyprian, bishop of Carthage, martyr  [cyprian-of-carthage]
+       1662 BCP: 09-26 Black-letter  ->  1954 South African BCP: 09-13 Lesser Feast
+
+TIER CHANGED (4)
+--------------------
+07-22  St Mary Magdalene  [mary-magdalene]
+       1662 BCP: 07-22 Black-letter [minor]  ->  1954 South African BCP: 07-22 Greater Feast [major]
+08-06  The Transfiguration of our Lord  [lord-transfiguration]
+       1662 BCP: 08-06 Black-letter [minor]  ->  1954 South African BCP: 08-06 Greater Feast [major]
+09-08  Nativity of the B.V.M.  [bvm-nativity]
+       1662 BCP: 09-08 Black-letter [minor]  ->  1954 South African BCP: 09-08 Greater Feast [major]
+12-16  O Sapientia (first Advent antiphon)  [o-sapientia]
+       1662 BCP: 12-16 Black-letter [minor]  ->  1954 South African BCP: 12-16 Calendar note [unranked]

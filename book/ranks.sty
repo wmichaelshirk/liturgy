@@ -1,0 +1,24 @@
+% THE ONE PLACE where a rank is given its appearance.
+%   \DeclareRanks{ids}{appearance}
+% #1 = the name of the feast (styled), #2 = the rest of the entry (plain).
+% The ids are assigned to each book's own rank names in tools/kal2tex.py.
+\ProvidesPackage{ranks}[2026/12/16 Typefaces for the ranks of feasts]
+
+% Haralambous's Gothic. (Missaali was tried: its B reads as H, so "B.V. Mary"
+% looked like "H.V. Mary".) EB Garamond supplies any character the font lacks.
+\directlua{luaotfload.add_fallback("blackfallback",
+  {"file:EBGaramond-Regular.otf:mode=node;"})}
+\newfontfamily\RankBlack{ygoth.otf}[Scale=1.12,
+  RawFeature={fallback=blackfallback}]
+
+% Principal Doubles, Totum duplex, Principal Feasts of 1928
+\DeclareRanks{principal}{{\RankBlack\color{Rubric}#1}#2}
+% every other Double, and the other Greater Feasts of 1928
+\DeclareRanks{greaterfeast, greater, lesser, inferior, double}{{\RankBlack #1}#2}
+% Nine Lessons, Three Lessons with Rulers, Semiduplex, Humbert's Simplex
+\DeclareRanks{nine, ninesimplex, rulers, semidouble}{\CapsSmall{#1}#2}
+% Three Lessons, the Roman Simplex, Lesser Feasts, Vigils
+\DeclareRanks{three, simple, lesserfeast, vigil, unranked}{#1#2}
+% Memories and commemorations
+\DeclareRanks{memory}{{\itshape Mem. #1#2}}
+\endinput

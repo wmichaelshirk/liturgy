@@ -1,0 +1,363 @@
+Kalendar: A Proposed Kalendar — Palmer's Diurnal (1930) revised from the consensus of 1928, 1929, 1954 and the Anglican Breviary (SK)
+Sources: sarum-palmer.txt (base); 1928-proposed-bcp.txt; 1929-scottish-bcp.txt; 1954-south-african-bcp.txt; anglican-breviary-sk.txt; concordance/concordance.tsv. Generated from the concordance; the base lines are Palmer's own wording and ranks.
+Ranks: as Palmer (Principal Double, Greater Double, Lesser Double, Inferior Double, Nine Lessons, Three Lessons with Rulers, Three Lessons, Memory, Vigil, no rank given)
+       Added feasts are given Three Lessons, the grade Palmer gave most of his own Supplement feasts;
+       but an added feast that falls on a day Palmer already fills (a feast or a vigil) is a Memory.
+Provenance: each entry ends with {sources}: P = kept from Palmer (an asterisk in the name is Palmer's own Supplement mark); added = new here;
+       28 / 29 / 54 / SK = also found in 1928 / 1929 / 1954 / AB-SK on the same day; "X on <date>" = found there on another day
+
+JANUARY
+01  Circumcision of our Lord  [Lesser Double]  {P; 28 29 54 SK}
+02  Oct. S. Stephen  [Three Lessons with Rulers]  {P; SK}
+03  Oct. S. John, Ap.  [Three Lessons with Rulers]  {P; SK}
+04  Oct. Childermas  [Three Lessons with Rulers]  {P; SK}
+05  Vigil  [Vigil]  {P; SK}
+06  Epiphany  [Principal Double]  {P; 28 29 54 SK}
+08  S. Lucian and his Companions, MM. †c. 290  [Memory]  {P; year corrected: 290; date traditional, not recorded}
+13  Oct. Epiphany  [Nine Lessons]  {P; SK}
+13  S. Hilary, Bp. of Poictiers. †368  [Memory]  {P; 28 29 54; SK on 14 Jan}
+17  *S. Antony, Ab. †356  [Three Lessons]  {P; 28 29 54 SK}
+18  S. Prisca, V.M. at Rome  [Three Lessons]  {P}
+20  S. Fabian, Pope, M. †250, and S. Sebastian, M. †303  [Nine Lessons]  {P; 28 29 54 SK}
+21  S. Agnes, V.M. of Rome. †c. 304  [Nine Lessons]  {P; 28 29 54 SK; year corrected: 303; Diocletianic persecution; year not certain}
+22  S. Vincent, Deacon of Saragossa, M. †304  [Nine Lessons]  {P; 28 29 54 SK}
+24  *S. Timothy, Bp. of Ephesus, M. †97  [Three Lessons]  {P; 29 54 SK}
+25  Conversion of S. Paul  [Nine Lessons]  {P; 28 29 54 SK}
+26  *S. Polycarp, Bp. of Smyrna, M. †c. 155  [Three Lessons]  {P; 28 29 54 SK; year corrected: 167; Martyrdom of Polycarp dated 155/156; 167 is Eusebius}
+27  *S. John Chrysostom, Patriarch of Constantinople, D. †407  [Nine Lessons]  {P; 28 29 54 SK}
+29  *S. Francis of Sales, Bp. of Geneva. †1622  [Three Lessons]  {P; SK; year corrected from Palmer's misprint 1662}
+
+FEBRUARY
+01  S. Bride, Abbess of Kildare, V. †c. 525  [Three Lessons]  {P; 29; year corrected: 525; annals vary, 524-528}
+01  *S. Ignatius, Bp. of Antioch, M. †c. 107  [Memory]  {P; SK; 28 29 54 on 17 Dec; year corrected: 107; under Trajan; year not certain}
+02  Candlemas  [Greater Double]  {P; 28 29 54 SK}
+03  S. Blaise, Bp. of Sebaste, M. †c. 316  [Three Lessons]  {P; SK; year corrected: 316; year traditional}
+03  S. Ansgar, Abp. of Hamburg, Apostle of the North. †865  [Memory]  {added; 28 54 SK}
+05  S. Agatha of Catania, V.M. †251  [Nine Lessons]  {P; 54 SK}
+06  *S. Dorothy, V.M. at Cæsarea. †c. 311  [Nine Lessons]  {P; year corrected: 303; usually placed c. 311}
+06  S. Titus, Bp. of Crete  [Memory]  {added; 29 SK; 54 on 4 Jan}
+09  S. Cyril, Patriarch of Alexandria, D. †444  [Three Lessons]  {added; SK; Eastern Doctor}
+10  S. Scholastica, Abbess of Monte Cassino, V. †c. 543  [Three Lessons]  {P; SK; year corrected: 543; year traditional}
+14  S. Valentine, M. †c. 270  [Three Lessons]  {P; 54}
+23  Vigil  [Vigil]  {P; SK}
+24  S. Matthias, Ap.  [Inferior Double]  {P; 28 29 54 SK}
+
+MARCH
+01  S. David, Bp. of Menevia. †c. 589  [Nine Lessons]  {P; 28 29 54 SK; year corrected: 544; Welsh annals give 589 or 601; 544 is a late tradition}
+07  SS. Perpetua and Felicitas, MM. at Carthage. †203  [Three Lessons]  {P; 28 29 54; SK on 6 Mar}
+07  *S. Thomas of Aquino, D. †1274  [Memory]  {P; SK; 29 54 on 8 Mar}
+09  *The Forty Martyrs of Sebaste. †c. 320  [Three Lessons]  {P; SK on 10 Mar}
+09  *S. Francesca, Matron of Rome. †1440  [Memory]  {P}
+12  S. Gregory, Pope, D. †604  [Inferior Double]  {P; 28 29 54 SK}
+17  *S. Patrick, Apostle of Ireland. †5th cent.  [Nine Lessons]  {P; 28 29 54 SK; year corrected: 465; 461 and c. 493 both argued; no consensus}
+18  *S. Cyril, Bp. of Jerusalem. †c. 386  [Memory]  {P; 29 54 SK; year corrected: c. 389; died 386 or 387}
+19  *S. Joseph, Spouse of the B.V. Mary  [Inferior Double]  {P; 29 54 SK}
+20  S. Cuthbert, Bp. of Lindisfarne. †687  [Nine Lessons]  {P; 28 29 54 SK}
+21  S. Benedict, Ab. of Monte Cassino. †c. 547  [Nine Lessons]  {P; 28 29 54 SK; year corrected: 543; now placed c. 547}
+25  Annunciation of the B.V. Mary  [Lesser Double]  {P; 28 29 54 SK}
+
+APRIL
+04  S. Ambrose, Bp. of Milan, D. †397  [Inferior Double]  {P; 28 29 54; SK on 7 Dec}
+04  S. Isidore, Bp. of Seville, D. †636  [Memory]  {added; SK; Doctor}
+11  *S. Leo, Pope, D. †461  [Three Lessons]  {P; 28 29 54 SK}
+14  S. Justin, M. †c. 165  [Three Lessons]  {added; 54 SK; 29 on 13 Apr}
+21  *S. Anselm, Abp. of Canterbury, D. †1109  [Three Lessons with Rulers]  {P; 28 29 54 SK}
+23  S. George, Patron of England, M. †c. 303  [Inferior Double]  {P; 28 29 54 SK}
+25  S. Mark, Ev. M.  [Inferior Double]  {P; 28 29 54 SK}
+30  *S. Katherine of Siena, V. †1380  [Three Lessons]  {P; 28 29 54 SK}
+
+MAY
+01  SS. Philip and James, App.  [Inferior Double]  {P; 28 29 54 SK}
+02  S. Athanasius, Abp. of Alexandria, D. †373  [Three Lessons]  {P; 28 29 54 SK}
+03  Invention of the Holy Cross. 326  [Lesser Double]  {P; SK}
+04  *S. Monica, Mother of S. Augustin. †387  [Three Lessons]  {P; 28 29 54 SK}
+06  S. John before the Latin Gate  [Three Lessons with Rulers]  {P; 28 29 54 SK}
+09  *S. Gregory of Nazianzus, Patriarch of Constantinople, D. †c. 390  [Three Lessons]  {P; 29 54 SK; year corrected: 391; died 389 or 390}
+12  S. Pancras, M. at Rome. †304  [Three Lessons]  {P}
+19  S. Dunstan, Abp. of Canterbury. †988  [Three Lessons with Rulers]  {P; 28 29 54 SK}
+26  S. Augustin, Abp. of Canterbury. †604  [Inferior Double]  {P; 28 29 54 SK}
+27  *S. Bede, Monk of Jarrow. †735  [Nine Lessons]  {P; 28 29 54 SK}
+
+JUNE
+01  S. Nicomede, M. at Rome. †90  [Three Lessons]  {P}
+02  *SS. Pothinus, Bp., Blandina, V., and Companions, MM. at Lyons. †177  [Three Lessons]  {P; 54}
+05  S. Boniface, Apostle of Germany, and his Companions, MM. †754  [Three Lessons]  {P; 28 29 54 SK; year corrected: 755; martyred 5 June 754}
+09  *S. Columba, Ab. of Iona. †597  [Nine Lessons]  {P; 28 29 54 SK}
+10  *S. Margaret of Scotland, Q. †1093  [Three Lessons]  {P; 54 SK; 29 on 16 Nov}
+11  S. Barnabas, Ap.  [Nine Lessons]  {P; 28 29 54 SK}
+13  *S. Antony of Padua, C. †1231  [Three Lessons]  {P; SK}
+14  S. Basil, Bp. of Cæsarea, D. †379  [Three Lessons]  {P; 28 29 54 SK}
+16  SS. Cyriac and Julitta, MM. at Tarsus. †304  [Three Lessons]  {P}
+18  S. Ephrem the Syrian, Deacon, D. †373  [Three Lessons]  {added; SK; Eastern Doctor}
+19  SS. Gervase and Protase, MM. at Milan. †2nd cent.  [Three Lessons]  {P}
+22  S. Alban, Protomartyr of England. †3rd-4th cent.  [Nine Lessons]  {P; 28 29 54 SK; year corrected: 303; Bede's 304 is doubted; c. 209 and c. 250s are argued}
+23  Vigil  [Vigil]  {P; 28 SK}
+24  Nativity of S. John the Baptist  [Lesser Double]  {P; 28 29 54 SK}
+28  Vigil  [Vigil]  {P; SK}
+28  S. Irenaeus, Bp. of Lyons, M. †c. 202  [Memory]  {added; 28 29 54 SK}
+29  SS. Peter and Paul, App.  [Lesser Double]  {P; 28 29 54 SK}
+30  Commemoration of S. Paul, Ap.  [Nine Lessons]  {P; SK}
+
+JULY
+01  Oct. S. John the Baptist  [Three Lessons]  {P; SK}
+02  Visitation of the B.V. Mary  [Greater Double]  {P; 28 29 54 SK}
+06  Oct. SS. Peter and Paul, App.  [Nine Lessons]  {P; SK}
+14  S. Bonaventure, Bp. D. †1274  [Three Lessons]  {added; SK; Doctor}
+19  *S. Vincent de Paul, C. †1660  [Three Lessons]  {P; SK}
+20  S. Margaret of Antioch, V.M. †3rd-4th cent.  [Three Lessons]  {P; 28 29 54 SK}
+22  S. Mary Magdalene  [Nine Lessons]  {P; 28 29 54 SK}
+24  Vigil  [Vigil]  {P; SK}
+25  S. James, Ap.  [Inferior Double]  {P; 28 29 54 SK}
+26  S. Anna, Mother of the B.V. Mary  [Nine Lessons]  {P; 28 29 54 SK}
+29  *S. Olave, K. of Norway, M. †1030  [Three Lessons]  {P; 29}
+29  *S. Martha of Bethany, V.  [Memory]  {P; SK; 54 on 30 Jul}
+31  S. German, Bp. of Auxerre. †448  [Three Lessons]  {P; 54}
+31  *S. Ignatius of Loyola, C. †1556  [Memory]  {P; SK}
+
+AUGUST
+01  S. Peter's Chains  [Nine Lessons]  {P; 54 SK}
+01  The Holy Machabees, MM.  [Memory]  {P; SK}
+04  *S. Dominic, C. †1221  [Three Lessons]  {P; 54 SK; year corrected: 1222; died 6 Aug. 1221}
+06  Transfiguration of our Lord Jesus Christ  [Lesser Double]  {P; 28 29 54 SK}
+07  The most sweet Name of Jesus  [Greater Double]  {P; 28 29 54 SK}
+10  S. Laurence, Deacon, M. at Rome. †258  [Nine Lessons]  {P; 28 29 54 SK}
+12  *S. Clare, Abbess at Assisi, V. †1253  [Memory]  {P; SK}
+14  Oct. Name of Jesus  [Nine Lessons]  {P}
+14  Vigil  [Vigil]  {P; SK}
+15  Assumption of the B.V. Mary  [Greater Double]  {P; 29 54 SK}
+18  *S. Helen, Empress, Mother of Constantine the Great. †c. 330  [Three Lessons]  {P; year corrected: 328; died c. 329-330}
+20  *S. Bernard, Ab. of Clairvaux, D. †1153  [Nine Lessons]  {P; 28 29 54 SK}
+22  Oct. of the Assumption  [Nine Lessons]  {P; SK}
+23  Vigil  [Vigil]  {P; SK}
+24  S. Bartholomew, Ap.  [Inferior Double]  {P; 28 29 54 SK}
+28  S. Augustin, Bp. of Hippo, C. D. †430  [Inferior Double]  {P; 28 29 54 SK}
+29  Decollation of S. John the Baptist  [Nine Lessons]  {P; 28 29 54 SK}
+31  *S. Aydan, Bp. of Lindisfarne. †651  [Three Lessons]  {P; 28 29 54 SK}
+
+SEPTEMBER
+01  S. Giles, Ab. in Provence, C. †c. 712  [Nine Lessons]  {P; 28 29 54}
+07  Vigil  [Vigil]  {P}
+08  Nativity of the B.V. Mary  [Greater Double]  {P; 28 29 54 SK}
+14  Exaltation of the Holy Cross. 629  [Lesser Double]  {P; 28 29 54 SK}
+14  SS. Cornelius and Cyprian, MM.  [Memory]  {P; 28 29 54 on 13 Sep; SK on 16 Sep}
+15  Oct. Nativity of the B.V. Mary  [no rank given]  {P; SK}
+17  S. Lambert, Bp. of Maestricht, M. †c. 705  [Three Lessons]  {P; 54; year corrected: c. 709; killed c. 705-706}
+19  S. Theodore of Tarsus, Abp. of Canterbury. †690  [Three Lessons]  {added; 28 29 54 SK}
+20  Vigil  [Vigil]  {P; SK}
+21  S. Matthew, Ap. Ev.  [Inferior Double]  {P; 28 29 54 SK}
+22  S. Maurice and his Companions, MM. at Agaunum. †c. 286  [Nine Lessons]  {P}
+23  S. Thecla, V.  [Three Lessons]  {P}
+27  SS. Cosmas and Damian, MM. in Cilicia. †c. 297  [Three Lessons]  {P; SK}
+29  S. Michael and All Angels  [Lesser Double]  {P; 28 29 54 SK}
+30  S. Hierome, P. at Bethlehem, C. D. †420  [Inferior Double]  {P; 28 29 54 SK; year corrected: 419; died 30 Sept. 420}
+
+OCTOBER
+01  S. Remigius, Bp. of Rheims. †c. 533, and others  [Nine Lessons]  {P; 28 29 54 SK; year corrected: c. 532; died 13 Jan. 533, or a little later}
+02  *The Holy Guardian Angels  [Nine Lessons]  {P; SK}
+04  *S. Francis of Assisi, C. †1226  [Nine Lessons]  {P; 28 29 54 SK}
+06  S. Faith, V.M. in Aquitaine. †c. 287  [Three Lessons]  {P; 28 54 SK}
+06  *S. Bruno, Ab. of La Grande Chartreuse. †1101  [Memory]  {P; SK}
+09  S. Denys, Bp., and his Companions, MM. at Paris. †c. 250  [Nine Lessons]  {P; 28 29 54 SK; year corrected: c. 286; Gregory of Tours puts him under Decius}
+13  S. Edward, K.C. †1066  [Nine Lessons]  {P; renamed; 28 29 54 SK}
+15  *S. Teresia, V. †1582  [Three Lessons]  {P; SK}
+18  S. Luke, Ev.  [Inferior Double]  {P; 28 29 54 SK}
+25  SS. Crispin and Crispinian, MM. at Soissons. †c. 286  [Nine Lessons]  {P; 28 54; year corrected: 288; year traditional}
+27  Vigil  [Vigil]  {P; SK}
+28  SS. Simon and Jude, App.  [Inferior Double]  {P; 28 29 54 SK}
+31  Vigil  [Vigil]  {P; 28 SK}
+
+NOVEMBER
+01  All Saints' Day  [Greater Double]  {P; 28 29 54 SK}
+02  Commemoration of All Souls  [Nine Lessons]  {P; 28 29 54 SK}
+06  S. Leonard, Ab. at Limoges. †559  [Nine Lessons]  {P; 28 29 54}
+07  S. Willibrord, Abp. of Utrecht, Apostle of Frisia. †739  [Three Lessons]  {added; 54 SK}
+11  S. Martin, Bp. of Tours. †397  [Nine Lessons]  {P; 28 29 54 SK}
+13  S. Brice, Bp. of Tours. †444  [Three Lessons]  {P}
+15  S. Maclou, Bp. of Alet. †c. 621  [Nine Lessons]  {P; year corrected: 565; usual modern date; very uncertain}
+15  *S. Gertrude, V. †c. 1302  [Memory]  {P; year corrected: 1292; died 17 Nov. 1301 or 1302}
+17  S. Hugh, Bp. of Lincoln. †1200  [Nine Lessons]  {P; 29 54 SK; 28 on 16 Nov}
+17  *S. Gregory, Bp. of Neo-Cæsarea. †c. 270  [Memory]  {P; year corrected: 271; died c. 270-275}
+19  *S. Elizabeth, Q. of Hungary. †1231  [Three Lessons]  {P; 54 SK}
+22  S. Cecily, V.M. at Rome. †230  [Nine Lessons]  {P; 28 29 54 SK}
+23  S. Clement, Pope, M. †c. 100  [Nine Lessons]  {P; 28 29 54 SK}
+24  *S. John of the Cross, C. at Segovia. †1591  [Three Lessons]  {P; SK}
+25  S. Katherine, V.M. at Alexandria. †c. 305  [Nine Lessons]  {P; 28 29 54 SK; year corrected: 307; legendary; year traditional}
+29  Vigil  [Vigil]  {P; 28 SK}
+30  S. Andrew, Ap.  [Inferior Double]  {P; 28 29 54 SK}
+
+DECEMBER
+03  *S. Francis Xavier, C. †1552  [Memory]  {P; SK}
+04  S. Osmund, Bp. of Salisbury. †1099  [Nine Lessons]  {P; 54 on 16 Jul; kept as compiler of the Sarum Use}
+04  *S. John of Damascus, C.D. †c. 749  [Memory]  {P; SK on 27 Mar; year corrected: 780; died c. 749 (Kazhdan; ODCC)}
+04  S. Clement of Alexandria, P. D. †c. 215  [Memory]  {added; 28 29 54}
+06  S. Nicholas, Bp. of Myra in Lycia. †4th cent.  [Nine Lessons]  {P; 28 29 54 SK}
+07  Oct. S. Andrew  [Three Lessons]  {P}
+08  Conception of the B.V. Mary  [Lesser Double]  {P; 28 29 54 SK}
+13  S. Lucy, V.M. at Syracuse. †c. 304  [Nine Lessons]  {P; 54 SK; year corrected: 303; Diocletianic persecution; year not certain}
+16  O Sapientia  [no rank given]  {added; 28 29 54; calendar note}
+20  Vigil  [Vigil]  {P; SK}
+21  S. Thomas, Ap.  [Inferior Double]  {P; 28 29 54 SK}
+24  Vigil  [Vigil]  {P; 28 SK}
+25  Christmas Day  [Principal Double]  {P; 28 29 54 SK}
+26  S. Stephen, Protomartyr  [Lesser Double]  {P; 28 29 54 SK}
+27  S. John, Ap. Ev.  [Lesser Double]  {P; 28 29 54 SK}
+28  Childermas  [Lesser Double]  {P; 28 29 54 SK}
+29  S. Thomas, Abp. of Canterbury, M. †1170  [Lesser Double]  {P; 54 SK}
+31  S. Silvester, Pope. †335  [Nine Lessons]  {P; SK}
+Notes:
+
+METHOD (the same rules as q4-proposed-kalendar.txt, with Palmer as the base)
+- Base: every Palmer entry is kept with Palmer's wording, rank and date,
+  except the deletions below. This includes old Roman and Gallican saints that
+  none of the four sources keep (Prisca, Pancras, Nicomede, Gervase and Protase,
+  Maurice, Thecla, Brice, Maclou), Palmer's octaves and vigils, and every
+  Supplement feast that is not English.
+- Deletions: translations, and the English (and other British-Isles) saints
+  of local interest. The test for local interest is the one used in Q4: a
+  saint of the British Isles stays only if AB-SK keeps them. AB-SK is the
+  one American kalendar among the sources, so its choice shows interest
+  beyond the home country.
+- Additions, rule A: a feast found in at least two of 1928, 1929, 1954 and
+  AB-SK, unless local.
+- Additions, rule B: Doctors of the Church, Eastern or Western, found in a
+  single source (AB-SK).
+- Dates: Palmer's days are kept. Unlike 1662, Palmer has no wrong days to
+  correct. His years of death, however, are brought up to date (see YEARS).
+  The transcription (sarum-palmer.txt) keeps them as he printed them.
+  Where the sources differ, his date is the death day or the Roman date of the
+  time (see DATE NOTES).
+
+DELETED FROM PALMER (34)
+- Translations (8): Edward, K. of West Saxons (20 Jun); Martin (4 Jul);
+  Thomas of Canterbury (7 Jul); Benedict (11 Jul); Swithun (15 Jul);
+  Cuthbert (4 Sep); Etheldreda (17 Oct); Erkenwald (14 Nov). Each saint
+  either has his own feast here (Martin, Thomas, Benedict, Cuthbert) or is
+  English and local (the others).
+- Days that duplicate a feast kept here:
+  - Edward the Confessor, 5 Jan (Memory): his deposition. All four sources
+    keep 13 Oct, so that day stays as his feast, renamed from "Translation of
+    S. Edward, K.C. 1163" to "S. Edward, K.C. †1066".
+  - Octave of S. Thomas of Canterbury, 5 Jan (Memory): an English octave.
+- English saints, not kept by AB-SK (22):
+  - 1531 Sarum days: Wulfstan, Chad, Edward K. of West Saxons, Richard,
+    Alphege, John of Beverley, Aldhelm, Oswald K.M., Edith, Frideswide,
+    Edmund Rich, Edmund K.M., Birinus.
+  - Palmer's Supplement: Benet Biscop, Werburga, Oswald of Worcester,
+    Withburga, Hildelith, Botulph, Hilda, Ethelburga, Wilfrid.
+  Some of these are kept by 1928, 1929 and 1954 (Wulfstan, Chad, Alphege,
+  Aldhelm, Oswald, Hilda, Edmund K.M.), but all three of those books are
+  British or derived from British books.
+- Other British Isles (2): Ninian, 16 Sep (also 1928 1929 1954); Winifred,
+  3 Nov.
+
+KEPT, though English or British (AB-SK keeps them too)
+  David, Patrick, Cuthbert, Dunstan, Augustine of Canterbury, Bede, Boniface,
+  Columba, Margaret of Scotland, Alban, Aidan, Edward the Confessor, Hugh,
+  Thomas of Canterbury (29 Dec); and from the additions, Theodore and
+  Willibrord.
+- Two exceptions to the local test, by choice:
+  - Osmund (4 Dec), as the compiler of the Sarum Use itself;
+  - Bride (Brigid) of Kildare (1 Feb, also 1929), who is venerated well
+    beyond Ireland.
+
+ADDED (12)
+- Rule A: Ansgar (3 Feb), Titus (6 Feb), Justin (14 Apr), Irenaeus (28 Jun),
+  Theodore of Tarsus (19 Sep), Willibrord (7 Nov), Clement of Alexandria
+  (4 Dec), and O Sapientia (16 Dec). O Sapientia is a calendar note rather
+  than a feast. It is a Sarum usage that 1928, 1929 and 1954 print, though
+  Palmer does not; it is given no rank, as in 1954.
+- Rule B (Doctors): Cyril of Alexandria (9 Feb), Isidore (4 Apr), Ephrem
+  (18 Jun), Bonaventure (14 Jul). Every other Doctor in the sources is
+  already in Palmer: Chrysostom, Francis de Sales, Aquinas, Cyril of
+  Jerusalem, Gregory Nazianzen, Athanasius, Leo, Anselm, Basil, Anthony of
+  Padua, Bernard, Teresa, John of the Cross, John of Damascus, Bede.
+- Very little needed adding. Palmer's Supplement had already brought in
+  most of what the four sources share: the Fathers, the Counter-Reformation
+  saints, Joseph, the Guardian Angels and the rest.
+
+- Added as Memories, because the day is already filled: Ansgar (with Blaise),
+  Titus (with Dorothy), Isidore (with Ambrose), Irenaeus (with the Vigil of
+  SS. Peter and Paul), Clement of Alexandria (with Osmund).
+- The asterisk remains Palmer's own Supplement mark; our additions have none.
+
+YEARS OF DEATH (changed from Palmer to follow modern scholarship)
+  Rule: a firm modern year replaces his; where scholars disagree, "c." or a
+  century is printed rather than a false precision. Unchanged years agree
+  with current reference works (Oxford Dictionary of the Christian Church,
+  Oxford Dictionary of Saints). Events (Invention of the Cross 326,
+  Exaltation 629) are left as printed.
+  1622 (was 1662)            Francis of Sales: Palmer's misprint
+  c. 290 (was 290)           Lucian: date traditional, not recorded
+  c. 304 (was 303)           Agnes: Diocletianic persecution; year not certain
+  c. 155 (was 167)           Polycarp: Martyrdom of Polycarp dated 155/156; 167 is Eusebius
+  c. 525 (was 525)           Bride: annals vary, 524-528
+  c. 107 (was 107)           Ignatius of Antioch: under Trajan; year not certain
+  c. 316 (was 316)           Blaise: year traditional
+  c. 311 (was 303)           Dorothy: usually placed c. 311
+  c. 543 (was 543)           Scholastica: year traditional
+  c. 589 (was 544)           David: Welsh annals give 589 or 601; 544 is a late tradition
+  5th cent. (was 465)        Patrick: 461 and c. 493 both argued; no consensus
+  c. 386 (was c. 389)        Cyril of Jerusalem: died 386 or 387
+  c. 547 (was 543)           Benedict: now placed c. 547
+  c. 390 (was 391)           Gregory Nazianzen: died 389 or 390
+  754 (was 755)              Boniface: martyred 5 June 754
+  3rd-4th cent. (was 303)    Alban: Bede's 304 is doubted; c. 209 and c. 250s are argued
+  c. 330 (was 328)           Helen: died c. 329-330
+  1221 (was 1222)            Dominic: died 6 Aug. 1221
+  c. 705 (was c. 709)        Lambert: killed c. 705-706
+  420 (was 419)              Jerome: died 30 Sept. 420
+  c. 533 (was c. 532)        Remigius: died 13 Jan. 533, or a little later
+  c. 250 (was c. 286)        Denys: Gregory of Tours puts him under Decius
+  c. 286 (was 288)           Crispin and Crispinian: year traditional
+  c. 621 (was 565)           Maclou (Malo): usual modern date; very uncertain
+  c. 1302 (was 1292)         Gertrude: died 17 Nov. 1301 or 1302
+  c. 270 (was 271)           Gregory Thaumaturgus: died c. 270-275
+  c. 305 (was 307)           Katherine of Alexandria: legendary; year traditional
+  c. 749 (was 780)           John of Damascus: died c. 749 (Kazhdan; ODCC)
+  c. 304 (was 303)           Lucy: Diocletianic persecution; year not certain
+  Judgement calls: Basil kept at 379 (377/378 is argued); Hilary kept at 368
+  (367 is also given); Sebastian kept as Palmer (no reliable date).
+
+DATE NOTES (Palmer's date kept in each case)
+- Ignatius of Antioch, 1 Feb (with SK). 1928, 1929 and 1954 use 17 Dec.
+- Aquinas, 7 Mar (with SK, his death day). 1929 and 1954 use 8 Mar. Palmer
+  keeps Perpetua on the 7th as well.
+- Forty Martyrs, 9 Mar (their death day; SK uses 10 Mar).
+- Cyprian, 14 Sep (his death day), as a Memory with Cornelius under Holy
+  Cross. 1928, 1929 and 1954 use 13 Sep; SK uses 16 Sep.
+- John of Damascus, 4 Dec (Eastern date; SK uses 27 Mar).
+- Margaret of Scotland, 10 Jun (with 1954 and SK; 1929 uses 16 Nov).
+- Martha, 29 Jul (with SK; 1954 uses 30 Jul).
+- Hugh, 17 Nov (with 1929, 1954 and SK; 1928 uses 16 Nov).
+
+FLAGS (judgement calls to review)
+- Ninian and Winifred are still deleted as Scottish and Welsh. Ninian, like
+  Brigid, is a national patron and could be argued back in.
+- Olave (29 Jul), a Norwegian king, is kept: Palmer has him, and so does
+  1929.
+- Ranks are left as Palmer gives them. AB-SK ranks most Doctors and
+  Counter-Reformation saints higher (Double) than Palmer's Memory or Three
+  Lessons.
+
+CONSIDERED AND LEFT OUT
+- Local, though found in two or more sources: Alfred (28 54), the Saints,
+  Martyrs and Doctors of England (8 Nov; 28 29 54), and Lammas (28 29). Lammas
+  is an English harvest custom on the day Palmer keeps as S. Peter's Chains.
+- Anglican worthies (1954 commemorations: Laud, Herbert, Ken, Keble, Law,
+  Selwyn, Wilberforce, Patteson, Andrewes, Martyn, Simeon, Ferrar) and King
+  Charles the Martyr (1929). Q4 included them because they were asked for.
+  Here they are single-source, and most are English, so they are left out.
+  Add them as Memories if wanted.
+- African (1954): African Missionaries and Martyrs, the Martyrs of Uganda,
+  Bernard Mizeki, Robert Gray, James Hannington.
+- AB-SK only, not Doctors: Gabriel, Raphael, the Precious Blood, Joachim,
+  the Presentation of the B.V.M., Cyril and Methodius, Charles Borromeo, Jane
+  Frances de Chantal, Paul the first Hermit, Stanislaus, Bernardine, Louis,
+  Stephen of Hungary, Sabas, Anastasius; and AB-SK's octaves and extra
+  vigils (days within octaves; Vigils of Laurence and the Conception;
+  Octaves of All Saints and the Conception).
+- 1954 only: Silas, Philip the Deacon, James the Lord's Brother, Mary of
+  Bethany, Joan of Arc, Lupus; and English additions such as Paulinus and
+  Gilbert of Sempringham.
+- 1929 only: the Scottish and Irish saints (Kentigern, Palladius, Machar
+  and others).

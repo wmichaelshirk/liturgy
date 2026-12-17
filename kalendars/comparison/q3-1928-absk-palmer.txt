@@ -1,0 +1,538 @@
+1928 Proposed BCP, Anglican Breviary (SK) and Palmer's Diurnal compared
+Books: 1928 Proposed BCP; Anglican Breviary, Simplified Kalendar; Palmer's Diurnal 1930
+Source: concordance/concordance.tsv (rebuild with concordance/compare3.py)
+
+Summary
+  In all three:            85   (same tier in all three: 27)
+  Only 1928 + AB-SK:       3
+  Only 1928 + Palmer:      14
+  Only AB-SK + Palmer:     51
+  Only 1928:               5
+  Only AB-SK:              33
+  Only Palmer:             52
+
+Each entry: earliest date, label, [key]; then each book's date and tier
+(major / middle / minor / commemoration / vigil/fast / unranked, per
+comparison.txt). A different date in one book is a move; "?" marks an
+uncertain entry; a date range is a folded octave.
+
+A. In all three
+===============
+85 feasts
+
+01-01  Circumcision of the Lord  [lord-circumcision]
+       1928: 01-01 major  |  AB-SK: 01-01 major  |  Palmer: 01-01 major
+01-06  Epiphany of the Lord  [lord-epiphany]
+       1928: 01-06 major  |  AB-SK: 01-06 major  |  Palmer: 01-06 major
+01-13  St Hilary, bishop of Poitiers and doctor  [hilary-of-poitiers]
+       1928: 01-13 minor  |  AB-SK: 01-14 major  |  Palmer: 01-13 commemoration
+01-13  St Remigius (Remi), bishop of Reims  [remigius]
+       1928: 10-01 minor  |  AB-SK: 10-01 minor  |  Palmer: 10-01 middle
+01-17  St Antony (Anthony) of Egypt, abbot  [antony-of-egypt]
+       1928: 01-17 minor  |  AB-SK: 01-17 major  |  Palmer: 01-17 minor
+01-20  St Fabian, pope and martyr  [fabian]
+       1928: 01-20 minor  |  AB-SK: 01-20 major  |  Palmer: 01-20 middle
+01-21  St Agnes, virgin and martyr  [agnes]
+       1928: 01-21 minor  |  AB-SK: 01-21 major  |  Palmer: 01-21 middle
+01-22  St Vincent, deacon of Saragossa and martyr  [vincent-of-saragossa]
+       1928: 01-22 minor  |  AB-SK: 01-22 middle  |  Palmer: 01-22 middle
+01-25  Conversion of St Paul  [paul-conversion]
+       1928: 01-25 major  |  AB-SK: 01-25 major  |  Palmer: 01-25 middle
+01-26  St Polycarp, bishop of Smyrna and martyr  [polycarp]
+       1928: 01-26 minor  |  AB-SK: 01-26 major  |  Palmer: 01-26 minor
+01-27  St John Chrysostom, bishop and doctor  [john-chrysostom]
+       1928: 01-27 minor  |  AB-SK: 01-27 major  |  Palmer: 01-27 middle
+02-01  St Ignatius, bishop of Antioch and martyr  [ignatius-of-antioch]
+       1928: 12-17 minor  |  AB-SK: 02-01 major  |  Palmer: 02-01 commemoration
+02-02  Purification of the B.V.M. (Candlemas)  [bvm-purification]
+       1928: 02-02 major  |  AB-SK: 02-02 major  |  Palmer: 02-02 major
+02-24  St Matthias, apostle  [matthias]
+       1928: 02-24 major  |  AB-SK: 02-24 major  |  Palmer: 02-24 major
+03-01  St David, bishop of Menevia  [david-of-menevia]
+       1928: 03-01 minor  |  AB-SK: 03-01 major  |  Palmer: 03-01 middle
+03-06  SS Perpetua and Felicity, martyrs of Carthage  [perpetua-and-felicity]
+       1928: 03-07 minor  |  AB-SK: 03-06 major  |  Palmer: 03-07 minor
+03-12  St Gregory the Great, pope  [gregory-the-great]
+       1928: 03-12 minor  |  AB-SK: 03-12 major  |  Palmer: 03-12 major
+03-17  St Patrick, bishop, apostle of Ireland  [patrick]
+       1928: 03-17 minor  |  AB-SK: 03-17 major  |  Palmer: 03-17 middle
+03-20  St Cuthbert, bishop of Lindisfarne  [cuthbert]
+       1928: 03-20 minor  |  AB-SK: 03-20 major  |  Palmer: 03-20 middle
+03-21  St Benedict, abbot of Monte Cassino  [benedict]
+       1928: 03-21 minor  |  AB-SK: 03-21 major  |  Palmer: 03-21 middle
+03-25  Annunciation of the B.V.M. (Lady Day)  [bvm-annunciation]
+       1928: 03-25 major  |  AB-SK: 03-25 major  |  Palmer: 03-25 major
+04-04  St Ambrose, bishop of Milan, doctor  [ambrose]
+       1928: 04-04 minor  |  AB-SK: 12-07 major  |  Palmer: 04-04 major
+04-11  St Leo the Great, pope  [leo-the-great]
+       1928: 04-11 minor  |  AB-SK: 04-11 major  |  Palmer: 04-11 minor
+04-21  St Anselm, archbishop of Canterbury  [anselm]
+       1928: 04-21 minor  |  AB-SK: 04-21 major  |  Palmer: 04-21 middle
+04-23  St George, martyr  [george]
+       1928: 04-23 minor  |  AB-SK: 04-23 middle  |  Palmer: 04-23 major
+04-25  St Mark the Evangelist  [mark-evangelist]
+       1928: 04-25 major  |  AB-SK: 04-25 major  |  Palmer: 04-25 major
+04-30  St Catherine of Siena, virgin  [catherine-of-siena]
+       1928: 04-30 minor  |  AB-SK: 04-30 major  |  Palmer: 04-30 minor
+05-01  SS Philip and James, apostles  [philip-and-james]
+       1928: 05-01 major  |  AB-SK: 05-01 major  |  Palmer: 05-01 major
+05-02  St Athanasius, bishop of Alexandria, doctor  [athanasius]
+       1928: 05-02 minor  |  AB-SK: 05-02 major  |  Palmer: 05-02 minor
+05-04  St Monica, widow  [monica]
+       1928: 05-04 minor  |  AB-SK: 05-04 major  |  Palmer: 05-04 minor
+05-06  St John the Evangelist before the Latin Gate  [john-ante-portam-latinam]
+       1928: 05-06 minor  |  AB-SK: 05-06 major  |  Palmer: 05-06 middle
+05-19  St Dunstan, archbishop of Canterbury  [dunstan]
+       1928: 05-19 minor  |  AB-SK: 05-19 major  |  Palmer: 05-19 middle
+05-26  St Augustine, first archbishop of Canterbury  [augustine-of-canterbury]
+       1928: 05-26 minor  |  AB-SK: 05-26 major  |  Palmer: 05-26 major
+05-27  The Venerable Bede, of Jarrow  [bede]
+       1928: 05-27 minor  |  AB-SK: 05-27 major  |  Palmer: 05-27 middle
+06-05  St Boniface, archbishop of Mainz, apostle of Germany, martyr  [boniface-of-mainz]
+       1928: 06-05 minor  |  AB-SK: 06-05 major  |  Palmer: 06-05 minor
+06-09  St Columba, abbot of Iona  [columba]
+       1928: 06-09 minor  |  AB-SK: 06-09 major  |  Palmer: 06-09 middle
+06-11  St Barnabas, apostle  [barnabas]
+       1928: 06-11 major  |  AB-SK: 06-11 major  |  Palmer: 06-11 middle
+06-14  St Basil the Great, bishop of Caesarea, doctor  [basil-the-great]
+       1928: 06-14 minor  |  AB-SK: 06-14 major  |  Palmer: 06-14 minor
+06-17  St Alban, protomartyr of Britain  [alban]
+       1928: 06-22 minor  |  AB-SK: 06-22 major  |  Palmer: 06-22 middle
+06-23  Vigil of the Nativity of St John the Baptist  [vigil-john-baptist-nativity]
+       1928: 06-23 vigil/fast  |  AB-SK: 06-23 vigil/fast  |  Palmer: 06-23 vigil/fast
+06-24  Nativity of St John the Baptist  [john-baptist-nativity]
+       1928: 06-24 major  |  AB-SK: 06-24 major  |  Palmer: 06-24 major
+06-29  SS Peter and Paul, apostles (St Peter in BCP)  [peter-and-paul]
+       1928: 06-29 major  |  AB-SK: 06-29 major  |  Palmer: 06-29 major
+07-02  Visitation of the B.V.M.  [bvm-visitation]
+       1928: 07-02 minor  |  AB-SK: 07-02 major  |  Palmer: 07-02 major
+07-20  St Margaret of Antioch, virgin and martyr  [margaret-of-antioch]
+       1928: 07-20 minor  |  AB-SK: 07-20 major  |  Palmer: 07-20 minor
+07-22  St Mary Magdalene  [mary-magdalene]
+       1928: 07-22 major  |  AB-SK: 07-22 major  |  Palmer: 07-22 middle
+07-25  St James the Great, apostle  [james-the-great]
+       1928: 07-25 major  |  AB-SK: 07-25 major  |  Palmer: 07-25 major
+07-26  St Anne, mother of the B.V.M.  [anne]
+       1928: 07-26 minor  |  AB-SK: 07-26 major  |  Palmer: 07-26 middle
+08-06  The Transfiguration of our Lord  [lord-transfiguration]
+       1928: 08-06 major  |  AB-SK: 08-06 major  |  Palmer: 08-06 major
+08-07  The (Most Sweet) Name of Jesus  [lord-holy-name]
+       1928: 08-07 minor  |  AB-SK: 08-07 major  |  Palmer: 08-07 major
+08-10  St Laurence, deacon and martyr  [laurence]
+       1928: 08-10 minor  |  AB-SK: 08-10 major  |  Palmer: 08-10 middle
+08-20  St Bernard, abbot of Clairvaux and doctor  [bernard-of-clairvaux]
+       1928: 08-20 minor  |  AB-SK: 08-20 major  |  Palmer: 08-20 middle
+08-24  St Bartholomew, apostle  [bartholomew]
+       1928: 08-24 major  |  AB-SK: 08-24 major  |  Palmer: 08-24 major
+08-28  St Augustine, bishop of Hippo and doctor  [augustine-of-hippo]
+       1928: 08-28 minor  |  AB-SK: 08-28 major  |  Palmer: 08-28 major
+08-29  Beheading (Decollation) of St John the Baptist  [john-baptist-beheading]
+       1928: 08-29 minor  |  AB-SK: 08-29 major  |  Palmer: 08-29 middle
+08-31  St Aidan, bishop of Lindisfarne  [aidan]
+       1928: 08-31 minor  |  AB-SK: 08-31 major  |  Palmer: 08-31 minor
+09-08  Nativity of the B.V.M.  [bvm-nativity]
+       1928: 09-08 minor  |  AB-SK: 09-08 major  |  Palmer: 09-08 major
+09-13  St Cyprian, bishop of Carthage, martyr  [cyprian-of-carthage]
+       1928: 09-13 minor  |  AB-SK: 09-16 middle  |  Palmer: 09-14 commemoration
+09-14  Exaltation of the Holy Cross (Holy Cross Day)  [cross-exaltation]
+       1928: 09-14 minor  |  AB-SK: 09-14 major  |  Palmer: 09-14 major
+09-21  St Matthew, apostle and evangelist  [matthew]
+       1928: 09-21 major  |  AB-SK: 09-21 major  |  Palmer: 09-21 major
+09-29  St Michael and All Angels (Michaelmas)  [michael-archangel]
+       1928: 09-29 major  |  AB-SK: 09-29 major  |  Palmer: 09-29 major
+09-30  St Jerome, priest and doctor  [jerome]
+       1928: 09-30 minor  |  AB-SK: 09-30 major  |  Palmer: 09-30 major
+10-04  St Francis of Assisi  [francis-of-assisi]
+       1928: 10-04 minor  |  AB-SK: 10-04 major  |  Palmer: 10-04 middle
+10-06  St Faith, virgin and martyr (of Agen/Aquitaine)  [faith]
+       1928: 10-06 minor  |  AB-SK: 10-06 commemoration  |  Palmer: 10-06 minor
+10-09  St Denys, bishop of Paris, and companions (Rusticus, Eleutherius), martyrs  [denys-of-paris]
+       1928: 10-09 minor  |  AB-SK: 10-09 middle  |  Palmer: 10-09 middle
+10-13  Translation of St Edward the Confessor, king  [edward-the-confessor-translation]
+       1928: 10-13 minor  |  AB-SK: 10-13 middle  |  Palmer: 10-13 middle
+10-18  St Luke, evangelist  [luke]
+       1928: 10-18 major  |  AB-SK: 10-18 major  |  Palmer: 10-18 major
+10-28  SS Simon and Jude, apostles  [simon-and-jude]
+       1928: 10-28 major  |  AB-SK: 10-28 major  |  Palmer: 10-28 major
+10-31  Vigil of All Saints  [vigil-all-saints]
+       1928: 10-31 vigil/fast  |  AB-SK: 10-31 vigil/fast  |  Palmer: 10-31 vigil/fast
+11-01  All Saints  [all-saints]
+       1928: 11-01 major  |  AB-SK: 11-01 major  |  Palmer: 11-01 major
+11-02  Commemoration of All Souls  [all-souls]
+       1928: 11-02 minor  |  AB-SK: 11-02 major  |  Palmer: 11-02 middle
+11-11  St Martin, bishop of Tours  [martin]
+       1928: 11-11 minor  |  AB-SK: 11-11 major  |  Palmer: 11-11 middle
+11-16  St Hugh, bishop of Lincoln  [hugh-of-lincoln]
+       1928: 11-16 minor  |  AB-SK: 11-17 major  |  Palmer: 11-17 middle
+11-22  St Cecilia, virgin and martyr  [cecilia]
+       1928: 11-22 minor  |  AB-SK: 11-22 major  |  Palmer: 11-22 middle
+11-23  St Clement I, pope and martyr  [clement-of-rome]
+       1928: 11-23 minor  |  AB-SK: 11-23 major  |  Palmer: 11-23 middle
+11-25  St Catherine of Alexandria, virgin and martyr  [catherine-of-alexandria]
+       1928: 11-25 minor  |  AB-SK: 11-25 major  |  Palmer: 11-25 middle
+11-29  Vigil of St Andrew  [vigil-andrew]
+       1928: 11-29 vigil/fast  |  AB-SK: 11-29 vigil/fast  |  Palmer: 11-29 vigil/fast
+11-30  St Andrew, apostle  [andrew]
+       1928: 11-30 major  |  AB-SK: 11-30 major  |  Palmer: 11-30 major
+12-06  St Nicholas, bishop of Myra  [nicholas-of-myra]
+       1928: 12-06 minor  |  AB-SK: 12-06 major  |  Palmer: 12-06 middle
+12-08  Conception of the B.V.M.  [bvm-conception]
+       1928: 12-08 minor  |  AB-SK: 12-08 major  |  Palmer: 12-08 major
+12-21  St Thomas, apostle  [thomas-apostle]
+       1928: 12-21 major  |  AB-SK: 12-21 major  |  Palmer: 12-21 major
+12-24  Vigil of Christmas  [vigil-lord-nativity]
+       1928: 12-24 vigil/fast  |  AB-SK: 12-24 vigil/fast  |  Palmer: 12-24 vigil/fast
+12-25  Nativity of our Lord (Christmas)  [lord-nativity]
+       1928: 12-25 major  |  AB-SK: 12-25 major  |  Palmer: 12-25 major
+12-26  St Stephen, protomartyr  [stephen]
+       1928: 12-26 major  |  AB-SK: 12-26 major  |  Palmer: 12-26 major
+12-27  St John, apostle and evangelist  [john-evangelist]
+       1928: 12-27 major  |  AB-SK: 12-27 major  |  Palmer: 12-27 major
+12-28  The Holy Innocents  [holy-innocents]
+       1928: 12-28 major  |  AB-SK: 12-28 major  |  Palmer: 12-28 major
+
+B. Only in 1928 and AB-SK
+=========================
+3 feasts
+
+02-03  St Ansgar (Anskar), bishop, apostle of Sweden  [ansgar]
+       1928: 02-03 minor  |  AB-SK: 02-03 commemoration
+06-28  St Irenaeus, bishop of Lyons  [irenaeus]
+       1928: 06-28 minor  |  AB-SK: 06-28 major
+09-19  St Theodore of Tarsus, archbishop of Canterbury  [theodore-of-canterbury]
+       1928: 09-19 minor  |  AB-SK: 09-19 major
+
+B. Only in 1928 and Palmer
+==========================
+14 feasts
+
+01-19  St Wulfstan, bishop of Worcester  [wulfstan]
+       1928: 01-19 minor  |  Palmer: 01-19 middle
+03-02  St Chad (Cedde), bishop of Lichfield  [chad]
+       1928: 03-02 minor  |  Palmer: 03-02 middle
+04-03  St Richard, bishop of Chichester  [richard-of-chichester]
+       1928: 04-03 minor  |  Palmer: 04-03 middle
+04-19  St Alphege, archbishop of Canterbury and martyr  [alphege]
+       1928: 04-19 minor  |  Palmer: 04-19 minor
+05-25  St Aldhelm, bishop of Sherborne  [aldhelm]
+       1928: 05-25 minor  |  Palmer: 05-25 middle
+07-15  Translation of St Swithun  [swithun-translation]
+       1928: 07-15 minor  |  Palmer: 07-15 minor
+08-05  St Oswald, king of Northumbria and martyr  [oswald-king-martyr]
+       1928: 08-05 minor  |  Palmer: 08-05 minor
+08-25  St Hilda, abbess of Whitby  [hilda]
+       1928: 11-17 minor  |  Palmer: 08-25 minor
+09-01  St Giles, abbot  [giles]
+       1928: 09-01 minor  |  Palmer: 09-01 middle
+09-16  St Ninian, bishop of Candida Casa (Galloway)  [ninian]
+       1928: 09-16 minor  |  Palmer: 09-16 commemoration
+10-17  Translation of St Etheldreda, abbess of Ely  [etheldreda-translation]
+       1928: 10-17 minor  |  Palmer: 10-17 middle
+10-25  SS Crispin and Crispinian, martyrs  [crispin-and-crispinian]
+       1928: 10-25 minor  |  Palmer: 10-25 middle
+11-06  St Leonard, abbot  [leonard]
+       1928: 11-06 minor  |  Palmer: 11-06 middle
+11-20  St Edmund, king of East Anglia and martyr  [edmund-king-martyr]
+       1928: 11-20 minor  |  Palmer: 11-20 middle
+
+B. Only in AB-SK and Palmer
+===========================
+51 feasts
+
+01-02  Octave day of St Stephen, protomartyr  [octave-day-stephen]
+       AB-SK: 01-02 minor  |  Palmer: 01-02 middle
+01-03  Octave day of St John, apostle and evangelist  [octave-day-john-evangelist]
+       AB-SK: 01-03 minor  |  Palmer: 01-03 middle
+01-04  Octave day of the Holy Innocents  [octave-day-holy-innocents]
+       AB-SK: 01-04 minor  |  Palmer: 01-04 middle
+01-05  Vigil of the Epiphany  [vigil-lord-epiphany]
+       AB-SK: 01-05 middle  |  Palmer: 01-05 vigil/fast
+01-13  Octave day of the Epiphany  [octave-day-lord-epiphany]
+       AB-SK: 01-13 major  |  Palmer: 01-13 middle
+01-20  St Sebastian, martyr  [sebastian]
+       AB-SK: 01-20 major  |  Palmer: 01-20 middle
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       AB-SK: 01-24 major  |  Palmer: 01-24 minor
+01-29  St Francis de Sales, bishop and doctor  [francis-de-sales]
+       AB-SK: 01-29 major  |  Palmer: 01-29 minor
+02-03  St Blaise (Blasius), bishop of Sebaste and martyr  [blaise]
+       AB-SK: 02-03 minor  |  Palmer: 02-03 minor
+02-05  St Agatha, virgin and martyr  [agatha]
+       AB-SK: 02-05 major  |  Palmer: 02-05 middle
+02-10  St Scholastica, virgin  [scholastica]
+       AB-SK: 02-10 major  |  Palmer: 02-10 minor
+02-23  Vigil / Fast of St Matthias  [vigil-matthias]
+       AB-SK: 02-23 vigil/fast  |  Palmer: 02-23 vigil/fast
+03-07  St Thomas Aquinas, doctor  [thomas-aquinas]
+       AB-SK: 03-07 major  |  Palmer: 03-07 commemoration
+03-09  The Forty Martyrs of Sebaste  [forty-martyrs]
+       AB-SK: 03-10 middle  |  Palmer: 03-09 minor
+03-18  St Cyril, bishop of Jerusalem  [cyril-of-jerusalem]
+       AB-SK: 03-18 major  |  Palmer: 03-18 commemoration
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       AB-SK: 03-19 major  |  Palmer: 03-19 major
+03-27  St John of Damascus, confessor and doctor  [john-of-damascus]
+       AB-SK: 03-27 major  |  Palmer: 12-04 commemoration
+05-03  Invention (Finding) of the Holy Cross  [cross-invention]
+       AB-SK: 05-03 major  |  Palmer: 05-03 major
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       AB-SK: 05-09 major  |  Palmer: 05-09 minor
+06-10  St Margaret, queen of Scotland, widow  [margaret-of-scotland]
+       AB-SK: 06-10 middle  |  Palmer: 06-10 minor
+06-13  St Anthony of Padua, confessor  [anthony-of-padua]
+       AB-SK: 06-13 major  |  Palmer: 06-13 minor
+06-28  Vigil of SS Peter and Paul  [vigil-peter-and-paul]
+       AB-SK: 06-28 commemoration  |  Palmer: 06-28 vigil/fast
+06-30  Commemoration of St Paul, apostle  [paul-commemoration]
+       AB-SK: 06-30 major  |  Palmer: 06-30 middle
+07-01  Octave Day of the Nativity of St John the Baptist  [octave-day-john-baptist-nativity]
+       AB-SK: 07-01 commemoration  |  Palmer: 07-01 minor
+07-06  Octave Day of SS Peter and Paul  [octave-day-peter-and-paul]
+       AB-SK: 07-06 major  |  Palmer: 07-06 middle
+07-19  St Vincent de Paul, confessor  [vincent-de-paul]
+       AB-SK: 07-19 major  |  Palmer: 07-19 minor
+07-24  Vigil of St James  [vigil-james-the-great]
+       AB-SK: 07-24 vigil/fast  |  Palmer: 07-24 vigil/fast
+07-29  St Martha of Bethany, virgin  [martha]
+       AB-SK: 07-29 middle  |  Palmer: 07-29 commemoration
+07-31  St Ignatius of Loyola, confessor  [ignatius-of-loyola]
+       AB-SK: 07-31 major  |  Palmer: 07-31 commemoration
+08-01  The Holy Maccabees, martyrs  [holy-maccabees]
+       AB-SK: 08-01 commemoration  |  Palmer: 08-01 commemoration
+08-01  St Peter's Chains (St Peter ad Vincula)  [peter-chains]
+       AB-SK: 08-01 major  |  Palmer: 08-01 middle
+08-04  St Dominic, confessor  [dominic]
+       AB-SK: 08-04 major  |  Palmer: 08-04 minor
+08-12  St Clare of Assisi, virgin  [clare-of-assisi]
+       AB-SK: 08-12 major  |  Palmer: 08-12 commemoration
+08-14  Vigil of the Assumption  [vigil-bvm-assumption]
+       AB-SK: 08-14 vigil/fast  |  Palmer: 08-14 vigil/fast
+08-15  Assumption (Falling Asleep) of the B.V.M.  [bvm-assumption]
+       AB-SK: 08-15 major  |  Palmer: 08-15 major
+08-22  Octave Day of the Assumption  [octave-day-bvm-assumption]
+       AB-SK: 08-22 major  |  Palmer: 08-22 middle
+08-23  Vigil of St Bartholomew  [vigil-bartholomew]
+       AB-SK: 08-23 vigil/fast  |  Palmer: 08-23 vigil/fast
+09-15  Octave day of the Nativity of the B.V.M.  [octave-day-bvm-nativity]
+       AB-SK: 09-15 major  |  Palmer: 09-15 unranked
+09-20  Vigil of St Matthew  [vigil-matthew]
+       AB-SK: 09-20 vigil/fast  |  Palmer: 09-20 vigil/fast
+09-27  SS Cosmas and Damian, martyrs  [cosmas-and-damian]
+       AB-SK: 09-27 middle  |  Palmer: 09-27 minor
+10-02  Holy Guardian Angels  [guardian-angels]
+       AB-SK: 10-02 major  |  Palmer: 10-02 middle
+10-06  St Bruno, founder of the Carthusians  [bruno]
+       AB-SK: 10-06 major  |  Palmer: 10-06 commemoration
+10-15  St Teresa of Avila, virgin  [teresa-of-avila]
+       AB-SK: 10-15 major  |  Palmer: 10-15 minor
+10-27  Vigil of SS Simon and Jude  [vigil-simon-and-jude]
+       AB-SK: 10-27 vigil/fast  |  Palmer: 10-27 vigil/fast
+11-19  St Elizabeth of Hungary, widow  [elizabeth-of-hungary]
+       AB-SK: 11-19 major  |  Palmer: 11-19 minor
+11-24  St John of the Cross, confessor and doctor  [john-of-the-cross]
+       AB-SK: 11-24 major  |  Palmer: 11-24 minor
+12-03  St Francis Xavier, confessor  [francis-xavier]
+       AB-SK: 12-03 major  |  Palmer: 12-03 commemoration
+12-13  St Lucy, virgin and martyr  [lucy]
+       AB-SK: 12-13 major  |  Palmer: 12-13 middle
+12-20  Vigil of St Thomas, apostle  [vigil-thomas-apostle]
+       AB-SK: 12-20 vigil/fast  |  Palmer: 12-20 vigil/fast
+12-29  St Thomas of Canterbury, archbishop and martyr  [thomas-becket]
+       AB-SK: 12-29 major  |  Palmer: 12-29 major
+12-31  St Sylvester I, pope and confessor  [sylvester-pope]
+       AB-SK: 12-31 major  |  Palmer: 12-31 middle
+
+C. Only in 1928
+===============
+5 feasts
+
+08-01  Lammas Day  [lammas]
+       1928: 08-01 unranked
+10-26  Alfred the Great, King of the West Saxons  [alfred-the-great]
+       1928: 10-26 minor
+11-08  Saints, Martyrs and Doctors of the Church of England (1929: of Scotland, England, Wales and Ireland)  [saints-martyrs-doctors-of-england]
+       1928: 11-08 minor
+12-04  Clement of Alexandria, doctor  [clement-of-alexandria]
+       1928: 12-04 minor
+12-16  O Sapientia (first Advent antiphon)  [o-sapientia]
+       1928: 12-16 unranked
+
+C. Only in AB-SK
+================
+33 feasts
+
+01-04  St Titus, bishop  [titus]
+       AB-SK: 02-06 major
+01-07  Day within the octave of the Epiphany  [within-octave-lord-epiphany]
+       AB-SK: 01-07 middle, 01-08 middle, 01-09 middle, 01-10 middle, 01-11 middle, 01-12 middle
+01-10  St Paul the first hermit  [paul-the-hermit]
+       AB-SK: 01-15 major
+01-22  St Anastasius (the Persian), martyr  [anastasius-the-persian]
+       AB-SK: 01-22 middle
+02-09  St Cyril of Alexandria, bishop and doctor  [cyril-of-alexandria]
+       AB-SK: 02-09 major
+03-24  St Gabriel the Archangel  [gabriel-archangel]
+       AB-SK: 03-24 major
+04-04  St Isidore, bishop of Seville  [isidore-of-seville]
+       AB-SK: 04-04 major
+04-13  St Justin Martyr  [justin-martyr]
+       AB-SK: 04-14 major
+05-07  St Stanislaus, bishop of Krakow, martyr  [stanislaus-of-krakow]
+       AB-SK: 05-07 major
+05-20  St Bernardine of Siena, confessor  [bernardine-of-siena]
+       AB-SK: 05-20 middle
+06-18  St Ephrem the Syrian, deacon, doctor  [ephrem-the-syrian]
+       AB-SK: 06-18 major
+06-25  Within the octave of the Nativity of St John the Baptist  [within-octave-john-baptist-nativity]
+       AB-SK: 06-25 middle, 06-26 middle, 06-27 middle, 06-28 commemoration, 06-30 commemoration
+07-01  The Precious Blood of our Lord  [lord-precious-blood]
+       AB-SK: 07-01 major
+07-01  Within the Octave of SS Peter and Paul  [within-octave-peter-and-paul]
+       AB-SK: 07-03 middle, 07-04 middle, 07-05 middle
+07-07  SS Cyril and Methodius, bishops and confessors  [cyril-and-methodius]
+       AB-SK: 07-07 major
+07-14  St Bonaventure, bishop, confessor and doctor  [bonaventure]
+       AB-SK: 07-14 major
+08-09  Vigil of St Laurence  [vigil-laurence]
+       AB-SK: 08-09 vigil/fast
+08-16  St Joachim, father of the B.V.M.  [joachim]
+       AB-SK: 08-16 major
+08-16  Within the Octave of the Assumption  [within-octave-bvm-assumption]
+       AB-SK: 08-17 middle, 08-18 middle, 08-19 middle, 08-20 commemoration, 08-21 commemoration
+08-21  St Jane Frances de Chantal, widow  [jane-frances-de-chantal]
+       AB-SK: 08-21 major
+08-25  St Louis, king of France, confessor  [louis-of-france]
+       AB-SK: 08-25 middle
+09-02  St Stephen, king of Hungary  [stephen-of-hungary]
+       AB-SK: 09-02 middle
+10-24  St Raphael the Archangel  [raphael-archangel]
+       AB-SK: 10-24 major
+11-02  Within the octave of All Saints  [within-octave-all-saints]
+       AB-SK: 11-03 middle, 11-04 commemoration, 11-05 middle, 11-06 middle, 11-07 commemoration
+11-04  St Charles Borromeo, bishop of Milan  [charles-borromeo]
+       AB-SK: 11-04 major
+11-07  St Willibrord, bishop of Utrecht  [willibrord]
+       AB-SK: 11-07 major
+11-08  Octave day of All Saints  [octave-day-all-saints]
+       AB-SK: 11-08 major
+11-21  Presentation of the B.V.M.  [bvm-presentation]
+       AB-SK: 11-21 major
+12-05  St Sabas, abbot  [sabas]
+       AB-SK: 12-05 commemoration
+12-07  Vigil of the Conception of the B.V.M.  [vigil-bvm-conception]
+       AB-SK: 12-07 commemoration
+12-09  Within the octave of the Conception of the B.V.M.  [within-octave-bvm-conception]
+       AB-SK: 12-09 middle, 12-10 middle, 12-11 middle, 12-12 middle, 12-13 commemoration, 12-14 middle
+12-15  Octave day of the Conception of the B.V.M.  [octave-day-bvm-conception]
+       AB-SK: 12-15 major
+12-26  Within the octave of Christmas  [within-octave-lord-nativity]
+       AB-SK: 12-26 commemoration, 12-27 commemoration, 12-28 commemoration, 12-29 commemoration, 12-30 middle, 12-31 commemoration
+
+C. Only in Palmer
+=================
+52 feasts
+
+01-05  St Edward the Confessor, king (deposition, 5 Jan)  [edward-the-confessor]
+       Palmer: 01-05 commemoration
+01-05  Octave day of St Thomas of Canterbury  [octave-day-thomas-becket]
+       Palmer: 01-05 commemoration
+01-08  St Lucian, priest, and companions, martyrs  [lucian-of-beauvais]
+       Palmer: 01-08 commemoration
+01-12  St Benedict (Benet) Biscop, abbot of Wearmouth  [benedict-biscop]
+       Palmer: 01-12 commemoration
+01-18  St Prisca, virgin and martyr  [prisca]
+       Palmer: 01-18 minor
+02-01  St Brigid (Bride), abbess of Kildare  [brigid-of-kildare]
+       Palmer: 02-01 minor
+02-03  St Werburgh, abbess of Chester  [werburgh]
+       Palmer: 02-03 commemoration
+02-06  St Dorothy, virgin and martyr  [dorothy]
+       Palmer: 02-06 middle
+02-06  St Vedast (Vaast), bishop of Arras  [vedast]
+       Palmer: 10-01 middle
+02-14  St Valentine, priest and martyr  [valentine]
+       Palmer: 02-14 minor
+02-28  St Oswald, bishop of Worcester  [oswald-of-worcester]
+       Palmer: 02-28 minor
+03-09  St Frances of Rome, widow  [frances-of-rome]
+       Palmer: 03-09 commemoration
+03-17  St Withburga, abbess of East Dereham  [withburga]
+       Palmer: 03-17 commemoration
+03-18  St Edward, king of the West Saxons and martyr  [edward-king-martyr]
+       Palmer: 03-18 middle
+03-24  St Hildelith, abbess of Barking  [hildelith]
+       Palmer: 03-24 commemoration
+04-24  St Wilfrid, archbishop of York  [wilfrid]
+       Palmer: 10-12 minor
+05-07  St John of Beverley, bishop of York  [john-of-beverley]
+       Palmer: 05-07 minor
+05-12  St Pancras, martyr  [pancras]
+       Palmer: 05-12 minor
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       Palmer: 06-01 minor
+06-02  Martyrs of Lyons (SS Pothinus, Blandina and companions)  [martyrs-of-lyons]
+       Palmer: 06-02 minor
+06-16  SS Quiricus (Cyriac) and Julitta, martyrs  [quiricus-and-julitta]
+       Palmer: 06-16 minor
+06-17  St Botulph, abbot  [botulph]
+       Palmer: 06-17 minor
+06-19  SS Gervase and Protase, martyrs  [gervase-and-protase]
+       Palmer: 06-19 minor
+06-20  Translation of St Edward, king (of the West Saxons) and martyr  [edward-king-martyr-translation]
+       Palmer: 06-20 minor
+07-04  Translation (and Ordination) of St Martin of Tours  [martin-translation]
+       Palmer: 07-04 middle
+07-07  Translation of St Thomas of Canterbury  [thomas-becket-translation]
+       Palmer: 07-07 middle
+07-11  Translation of St Benedict, abbot  [benedict-translation]
+       Palmer: 07-11 minor
+07-16  St Osmund, bishop of Salisbury (deposition)  [osmund]
+       Palmer: 12-04 middle
+07-29  St Olaf (Olave), king of Norway and martyr  [olaf]
+       Palmer: 07-29 minor
+07-31  St Germanus, bishop of Auxerre  [germanus-of-auxerre]
+       Palmer: 07-31 minor
+08-14  Octave Day of the Name of Jesus  [octave-day-lord-holy-name]
+       Palmer: 08-14 middle
+08-18  St Helena, empress, mother of Constantine  [helena-empress]
+       Palmer: 08-18 minor
+09-04  Translation of St Cuthbert  [cuthbert-translation]
+       Palmer: 09-04 minor
+09-07  Vigil of the Nativity of the B.V.M.  [vigil-bvm-nativity]
+       Palmer: 09-07 vigil/fast
+09-14  St Cornelius, pope and martyr  [cornelius]
+       Palmer: 09-14 commemoration
+09-16  St Edith of Wilton, virgin  [edith-of-wilton]
+       Palmer: 09-16 middle
+09-17  St Lambert, bishop of Maastricht, martyr  [lambert-of-maastricht]
+       Palmer: 09-17 minor
+09-22  St Maurice and companions (Theban Legion), martyrs  [maurice-and-companions]
+       Palmer: 09-22 middle
+09-23  St Thecla, virgin (and martyr)  [thecla]
+       Palmer: 09-23 minor
+10-01  St Bavo of Ghent  [bavo]
+       Palmer: 10-01 middle
+10-01  St Germanus, bishop (commemorated with Remigius, 1 Oct, Sarum)  [germanus-companion-of-remigius]
+       Palmer: 10-01 middle
+10-11  St Ethelburga, abbess of Barking  [ethelburga-of-barking]
+       Palmer: 10-11 minor
+10-19  St Frideswide, virgin, of Oxford  [frideswide]
+       Palmer: 10-19 middle
+11-03  St Winifred, virgin and martyr  [winifred]
+       Palmer: 11-03 middle
+11-13  St Brice, bishop of Tours  [brice]
+       Palmer: 11-13 minor
+11-14  Translation of St Erkenwald, bishop of London  [erkenwald-translation]
+       Palmer: 11-14 minor
+11-15  St Gertrude the Great (of Helfta), virgin  [gertrude-the-great]
+       Palmer: 11-15 commemoration
+11-15  St Machutus (Malo, Maclou), bishop of Aleth  [machutus]
+       Palmer: 11-15 middle
+11-16  St Edmund Rich, archbishop of Canterbury  [edmund-of-canterbury]
+       Palmer: 11-16 middle
+11-17  St Gregory Thaumaturgus, bishop of Neocaesarea  [gregory-thaumaturgus]
+       Palmer: 11-17 commemoration
+12-03  St Birinus, bishop of Dorchester  [birinus]
+       Palmer: 12-03 middle
+12-07  Octave day of St Andrew  [octave-day-andrew]
+       Palmer: 12-07 minor

@@ -1,0 +1,392 @@
+Question 2c: Sarum 1531 (Procter & Wordsworth) -> Palmer's Diurnal (1930)
+Source: concordance/concordance.tsv (rebuild with concordance/derive.py)
+Entries include vigils/fasts, commemorations and calendar notes. Each entry:
+date, label, [key]; then the date(s) and rank as printed in the book named.
+Moves are kept feasts on a different date; tier changes use the tiers in
+comparison.txt (major / middle / minor / commemoration / vigil/fast / unranked).
+
+Sarum 1531  ->  Palmer 1930
+===========================
+Added 57, subtracted 114, kept 145 (of which moved 2, tier changed 12)
+
+ADDED in Palmer 1930 (57)
+--------------------
+01-12  St Benedict (Benet) Biscop, abbot of Wearmouth  [benedict-biscop]
+       01-12 Memory
+01-17  St Antony (Anthony) of Egypt, abbot  [antony-of-egypt]
+       01-17 Three Lessons
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       01-24 Three Lessons
+01-26  St Polycarp, bishop of Smyrna and martyr  [polycarp]
+       01-26 Three Lessons
+01-27  St John Chrysostom, bishop and doctor  [john-chrysostom]
+       01-27 Nine Lessons
+01-29  St Francis de Sales, bishop and doctor  [francis-de-sales]
+       01-29 Three Lessons
+02-01  St Ignatius, bishop of Antioch and martyr  [ignatius-of-antioch]
+       02-01 Memory
+02-03  St Werburgh, abbess of Chester  [werburgh]
+       02-03 Memory
+02-06  St Dorothy, virgin and martyr  [dorothy]
+       02-06 Nine Lessons
+02-23  Vigil / Fast of St Matthias  [vigil-matthias]
+       02-23 Vigil
+02-28  St Oswald, bishop of Worcester  [oswald-of-worcester]
+       02-28 Three Lessons
+03-07  St Thomas Aquinas, doctor  [thomas-aquinas]
+       03-07 Memory
+03-09  The Forty Martyrs of Sebaste  [forty-martyrs]
+       03-09 Three Lessons
+03-09  St Frances of Rome, widow  [frances-of-rome]
+       03-09 Memory
+03-17  St Patrick, bishop, apostle of Ireland  [patrick]
+       03-17 Nine Lessons
+03-17  St Withburga, abbess of East Dereham  [withburga]
+       03-17 Memory
+03-18  St Cyril, bishop of Jerusalem  [cyril-of-jerusalem]
+       03-18 Memory
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       03-19 Inferior Double
+03-24  St Hildelith, abbess of Barking  [hildelith]
+       03-24 Memory
+04-11  St Leo the Great, pope  [leo-the-great]
+       04-11 Three Lessons
+04-21  St Anselm, archbishop of Canterbury  [anselm]
+       04-21 Three Lessons with Rulers
+04-30  St Catherine of Siena, virgin  [catherine-of-siena]
+       04-30 Three Lessons
+05-02  St Athanasius, bishop of Alexandria, doctor  [athanasius]
+       05-02 Three Lessons
+05-04  St Monica, widow  [monica]
+       05-04 Three Lessons
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       05-09 Three Lessons
+05-27  The Venerable Bede, of Jarrow  [bede]
+       05-27 Nine Lessons
+06-02  Martyrs of Lyons (SS Pothinus, Blandina and companions)  [martyrs-of-lyons]
+       06-02 Three Lessons
+06-09  St Columba, abbot of Iona  [columba]
+       06-09 Nine Lessons
+06-10  St Margaret, queen of Scotland, widow  [margaret-of-scotland]
+       06-10 Three Lessons
+06-13  St Anthony of Padua, confessor  [anthony-of-padua]
+       06-13 Three Lessons
+06-16  SS Quiricus (Cyriac) and Julitta, martyrs  [quiricus-and-julitta]
+       06-16 Three Lessons
+06-17  St Botulph, abbot  [botulph]
+       06-17 Three Lessons
+07-19  St Vincent de Paul, confessor  [vincent-de-paul]
+       07-19 Three Lessons
+07-29  St Martha of Bethany, virgin  [martha]
+       07-29 Memory
+07-29  St Olaf (Olave), king of Norway and martyr  [olaf]
+       07-29 Three Lessons
+07-31  St Ignatius of Loyola, confessor  [ignatius-of-loyola]
+       07-31 Memory
+08-04  St Dominic, confessor  [dominic]
+       08-04 Three Lessons
+08-12  St Clare of Assisi, virgin  [clare-of-assisi]
+       08-12 Memory
+08-18  St Helena, empress, mother of Constantine  [helena-empress]
+       08-18 Three Lessons
+08-20  St Bernard, abbot of Clairvaux and doctor  [bernard-of-clairvaux]
+       08-20 Nine Lessons
+08-25  St Hilda, abbess of Whitby  [hilda]
+       08-25 Three Lessons
+08-31  St Aidan, bishop of Lindisfarne  [aidan]
+       08-31 Three Lessons
+09-07  Vigil of the Nativity of the B.V.M.  [vigil-bvm-nativity]
+       09-07 Vigil
+09-16  St Ninian, bishop of Candida Casa (Galloway)  [ninian]
+       09-16 Memory
+10-02  Holy Guardian Angels  [guardian-angels]
+       10-02 Nine Lessons
+10-04  St Francis of Assisi  [francis-of-assisi]
+       10-04 Nine Lessons
+10-06  St Bruno, founder of the Carthusians  [bruno]
+       10-06 Memory
+10-11  St Ethelburga, abbess of Barking  [ethelburga-of-barking]
+       10-11 Three Lessons
+10-12  St Wilfrid, archbishop of York  [wilfrid]
+       10-12 Three Lessons
+10-15  St Teresa of Avila, virgin  [teresa-of-avila]
+       10-15 Three Lessons
+11-15  St Gertrude the Great (of Helfta), virgin  [gertrude-the-great]
+       11-15 Memory
+11-17  St Gregory Thaumaturgus, bishop of Neocaesarea  [gregory-thaumaturgus]
+       11-17 Memory
+11-19  St Elizabeth of Hungary, widow  [elizabeth-of-hungary]
+       11-19 Three Lessons
+11-24  St John of the Cross, confessor and doctor  [john-of-the-cross]
+       11-24 Three Lessons
+12-03  St Birinus, bishop of Dorchester  [birinus]
+       12-03 Nine Lessons
+12-03  St Francis Xavier, confessor  [francis-xavier]
+       12-03 Memory
+12-04  St John of Damascus, confessor and doctor  [john-of-damascus]
+       12-04 Memory
+
+SUBTRACTED from Sarum 1531 (114)
+--------------------
+01-14  St Felix (of Nola), priest and martyr  [felix-of-nola]
+       01-14 iii lectiones
+01-15  St Maurus, abbot  [maurus]
+       01-15 iii lectiones
+01-16  St Marcellus I, pope and martyr  [marcellus-pope]
+       01-16 iii lectiones
+01-17  St Sulpicius, bishop (of Bourges) and confessor  [sulpicius-of-bourges]
+       01-17 iii lectiones
+01-22  St Anastasius (the Persian), martyr  [anastasius-the-persian]
+       01-22 no rank given
+01-25  St Praejectus (Prix), bishop and martyr  [praejectus]
+       01-25 Memoria
+01-27  St Julian, bishop (of Le Mans) and confessor  [julian-of-le-mans]
+       01-27 Invitatorium duplex, iii lectiones cum nocturno
+01-28  St Agnes, second feast (28 Jan)  [agnes-second]
+       01-28 Invitatorium duplex, iii lectiones
+01-30  St Bathild, queen  [bathild]
+       01-30 iii lectiones
+02-06  St Amand, bishop  [amand]
+       02-06 ix lectiones
+02-16  St Juliana, virgin and martyr  [juliana-of-nicomedia]
+       02-16 Invitatorium duplex, iii lectiones
+02-22  Chair of St Peter at Antioch (22 Feb; medieval "Cathedra S. Petri")  [peter-chair-antioch]
+       02-22 Invitatorium triplex, ix lectiones
+03-27  The Resurrection of the Lord (historical date, 27 Mar)  [resurrection-historical]
+       03-27 Festum principale, iii lectiones ?
+04-14  SS Tiburtius, Valerian and Maximus, martyrs  [tiburtius-valerian-and-maximus]
+       04-14 iii lectiones
+04-28  St Vitalis (of Ravenna), martyr  [vitalis-of-ravenna]
+       04-28 iii lectiones cum regimine chori
+04-30  St Erkenwald, bishop of London  [erkenwald]
+       04-30 Inferius duplex, iii lectiones (?) ?
+05-03  SS Alexander I, pope, Eventius and Theodulus, martyrs  [alexander-eventius-and-theodulus]
+       05-03 Memoria
+05-09  Translation of St Nicholas  [nicholas-of-myra-translation]
+       05-09 Cum regimine chori (?) ?
+05-10  SS Gordian and Epimachus, martyrs  [gordian-and-epimachus]
+       05-10 iii lectiones
+05-12  SS Nereus and Achilleus, martyrs  [nereus-and-achilleus]
+       05-12 iii lectiones
+05-19  St Pudentiana (Potentiana), virgin  [pudentiana]
+       05-19 Memoria
+05-25  St Urban I, pope and martyr  [urban-i]
+       05-25 Mediae lectiones
+05-28  St Germanus, bishop of Paris  [germanus-of-paris]
+       05-28 iii lectiones
+05-31  St Petronilla, virgin  [petronilla]
+       05-31 iii lectiones cum nocturno
+06-02  SS Marcellinus and Peter, martyrs  [marcellinus-and-peter]
+       06-02 Invitatorium duplex, iii lectiones
+06-08  St Gildard, bishop  [gildard]
+       06-08 iii lectiones
+06-08  St Medard, bishop  [medard]
+       06-08 iii lectiones
+06-09  Translation of St Edmund (Rich) of Abingdon, archbishop of Canterbury  [edmund-of-canterbury-translation]
+       06-09 Invitatorium triplex, iii lectiones
+06-12  SS Basilides, Cyrinus, Nabor and Nazarius, martyrs  [basilides-cyrinus-nabor-and-nazarius]
+       06-12 Invitatorium duplex, iii lectiones
+06-15  St Crescentia, martyr (with Vitus and Modestus)  [crescentia]
+       06-15 Invitatorium duplex, iii lectiones
+06-15  SS Vitus and Modestus, martyrs  [vitus-and-modestus]
+       06-15 Invitatorium duplex, iii lectiones
+06-16  Translation of St Richard, bishop of Chichester  [richard-of-chichester-translation]
+       06-16 ix lectiones
+06-18  SS Mark and Marcellian, martyrs  [mark-and-marcellian]
+       06-18 Invitatorium duplex, iii lectiones
+06-23  St Etheldreda (Audrey), virgin, abbess of Ely  [etheldreda]
+       06-23 iii lectiones cum nocturno
+06-26  SS John and Paul, martyrs  [john-and-paul]
+       06-26 Invitatorium duplex, iii lectiones
+06-28  St Leo (II), pope and confessor  [leo-ii]
+       06-28 iii lectiones cum nocturno
+07-09  SS Processus and Martinian, martyrs  [processus-and-martinian]
+       07-09 Memoria
+07-09  Octave Day of the Visitation  [octave-day-bvm-visitation]
+       07-09 Invitatorium triplex, ix lectiones
+07-09  St Swithun, bishop of Winchester (deposition)  [swithun]
+       07-09 Memoria
+07-10  The Seven Holy Brothers, martyrs  [seven-brothers]
+       07-10 Invitatorium duplex, iii lectiones
+07-16  Translation of St Osmund  [osmund-translation]
+       07-16 ix lectiones (?) ?
+07-17  St Kenelm, king and martyr  [kenelm]
+       07-17 Invitatorium duplex, iii lectiones
+07-18  St Arnulf, bishop and martyr  [arnulf-bishop-martyr]
+       07-18 iii lectiones
+07-21  St Praxedes, virgin  [praxedes]
+       07-21 iii lectiones
+07-22  St Wandrille, abbot  [wandrille]
+       07-22 Memoria
+07-23  St Apollinaris, bishop of Ravenna and martyr  [apollinaris-of-ravenna]
+       07-23 iii lectiones
+07-24  St Christina, virgin and martyr  [christina]
+       07-24 iii lectiones cum nocturno
+07-25  St Christopher, martyr  [christopher]
+       07-25 Memoria
+07-25  St Cucufas (Cucuphas), martyr  [cucufas]
+       07-25 Memoria
+07-26  The Seven Sleepers, martyrs  [seven-sleepers]
+       07-26 Memoria; 07-27 Invitatorium duplex, iii lectiones
+07-28  St Pantaleon, martyr  [pantaleon]
+       07-28 Memoria
+07-28  St Samson, bishop and confessor  [samson-of-dol]
+       07-28 Invitatorium duplex, iii lectiones
+07-29  SS Felix (II), Simplicius, Faustinus and Beatrice, martyrs  [felix-simplicius-faustinus-and-beatrice]
+       07-29 Invitatorium duplex, iii lectiones
+07-30  SS Abdon and Sennen, martyrs  [abdon-and-sennen]
+       07-30 Invitatorium duplex, iii lectiones
+08-02  St Stephen I, pope and martyr  [stephen-i-pope]
+       08-02 Invitatorium duplex, iii lectiones
+08-03  Finding (Invention) of St Stephen, protomartyr  [stephen-protomartyr-invention]
+       08-03 ix lectiones, expositio nulla
+08-05  Our Lady of the Snows  [bvm-snows]
+       08-05 no rank given
+08-06  SS Sixtus II, pope, Felicissimus and Agapitus, martyrs  [sixtus-ii-felicissimus-and-agapitus]
+       08-06 Memoria
+08-08  SS Cyriacus, Largus and Smaragdus (Cyriacus and companions), martyrs  [cyriacus-largus-and-smaragdus]
+       08-08 Invitatorium duplex, iii lectiones
+08-09  St Romanus, martyr (9 Aug)  [romanus-martyr]
+       08-09 iii lectiones cum nocturno
+08-09  Vigil of St Laurence  [vigil-laurence]
+       08-09 Vigilia
+08-11  St Tiburtius, martyr (11 Aug)  [tiburtius-martyr]
+       08-11 Invitatorium duplex, iii lectiones
+08-13  St Hippolytus and companions, martyrs (13 Aug)  [hippolytus-of-rome]
+       08-13 Invitatorium duplex, iii lectiones
+08-14  St Eusebius, priest and confessor (of Rome, 14 Aug)  [eusebius-of-rome]
+       08-14 no rank given
+08-17  Octave Day of St Laurence  [octave-day-laurence]
+       08-17 no rank given
+08-18  St Agapitus, martyr (of Praeneste, 18 Aug)  [agapitus-of-praeneste]
+       08-18 Memoria
+08-19  St Magnus, martyr (19 Aug)  [magnus-martyr]
+       08-19 Memoria
+08-22  St Symphorian, martyr  [symphorian]
+       08-22 Memoria
+08-22  St Timothy, martyr at Rome (22 Aug)  [timothy-martyr-rome]
+       08-22 Memoria
+08-23  SS Timothy and Apollinaris, martyrs (of Reims, 23 Aug)  [timothy-and-apollinaris-of-reims]
+       08-23 iii lectiones cum nocturno
+08-24  St Ouen (Audoenus), bishop of Rouen  [ouen]
+       08-24 Memoria
+08-27  St Rufus, martyr (27 Aug)  [rufus-martyr]
+       08-27 Invitatorium duplex, iii lectiones
+08-28  St Hermes, martyr  [hermes]
+       08-28 Memoria tantum
+08-29  St Sabina, martyr  [sabina]
+       08-29 Memoria
+08-30  SS Felix and Adauctus, martyrs  [felix-and-adauctus]
+       08-30 Invitatorium duplex, iii lectiones
+08-31  St Cuthburga, virgin  [cuthburga]
+       08-31 Invitatorium duplex, iii lectiones
+09-01  St Priscus, martyr  [priscus]
+       09-01 Mediae lectiones
+09-03  Ordination of St Gregory the Great  [gregory-the-great-ordination]
+       09-03 ix lectiones (?) ?
+09-05  St Bertin, abbot  [bertin]
+       09-05 iii lectiones cum nocturno
+09-09  St Gorgonius, martyr  [gorgonius]
+       09-09 Memoria tantum
+09-11  SS Protus and Hyacinth, martyrs  [protus-and-hyacinth]
+       09-11 Memoria tantum
+09-16  St Euphemia, virgin and martyr  [euphemia]
+       09-16 Mediae lectiones
+09-16  SS Lucy and Geminianus, martyrs (16 Sep)  [lucy-and-geminianus]
+       09-16 Mediae lectiones
+09-21  St Laud, bishop of Coutances  [laud-of-coutances]
+       09-21 Memoria
+09-25  St Firmin, bishop and martyr  [firmin-of-amiens]
+       09-25 iii lectiones
+09-26  SS Cyprian (of Antioch) and Justina, martyrs  [cyprian-and-justina]
+       09-26 Invitatorium duplex, iii lectiones
+10-01  St Melor, martyr  [melor]
+       10-01 Mediae lectiones
+10-02  St Leger (Leodegar), bishop and martyr  [leger]
+       10-02 iii lectiones
+10-02  St Thomas (Cantilupe) of Hereford, bishop  [thomas-of-hereford]
+       10-02 ix lectiones (?) ?
+10-06  Translation of St Hugh of Lincoln  [hugh-of-lincoln-translation]
+       10-06 no rank given (?) ?
+10-07  SS Marcellus and Apuleius, martyrs  [marcellus-and-apuleius]
+       10-07 Invitatorium duplex, iii lectiones
+10-07  St Mark, pope and confessor  [mark-pope]
+       10-07 Invitatorium duplex, iii lectiones
+10-10  St Gereon and companions, martyrs  [gereon-and-companions]
+       10-10 iii lectiones
+10-11  SS Nicasius, Quirinus and Scubiculus, martyrs  [nicasius-and-companions]
+       10-11 Invitatorium duplex, iii lectiones
+10-14  St Callistus I, pope and martyr  [callistus-pope]
+       10-14 Invitatorium duplex, iii lectiones
+10-15  St Wulfram, bishop of Sens  [wulfram]
+       10-15 ix lectiones
+10-16  St Michael in Monte Tumba  [michael-in-monte-tumba]
+       10-16 Invitatorium triplex, ix lectiones, expositio nulla
+10-18  St Justus, martyr (of Beauvais)  [justus-of-beauvais]
+       10-18 Memoria
+10-21  St Ursula and the Eleven Thousand Virgins, martyrs  [eleven-thousand-virgins]
+       10-21 Invitatorium duplex, iii lectiones
+10-23  St Romanus, archbishop of Rouen  [romanus-of-rouen]
+       10-23 iii lectiones cum nocturno
+10-25  Translation of St John of Beverley  [john-of-beverley-translation]
+       10-25 Mediae lectiones
+10-31  St Quentin, martyr  [quentin]
+       10-31 iii lectiones cum nocturno
+11-08  The Four Crowned Martyrs  [four-crowned-martyrs]
+       11-08 Invitatorium duplex, iii lectiones
+11-09  St Theodore (Tiro), martyr  [theodore-of-amasea]
+       11-09 iii lectiones
+11-11  St Menas, martyr  [menas]
+       11-11 Memoria
+11-15  Within the octave of St Martin  [within-octave-martin]
+       11-15 Mediae lectiones
+11-17  St Anianus, bishop of Orleans  [anianus]
+       11-17 Memoria et mediae lectiones
+11-18  Octave day of St Martin  [octave-day-martin]
+       11-18 Invitatorium duplex, iii lectiones
+11-23  St Felicity of Rome, martyr (mother of the seven brothers)  [felicity-of-rome]
+       11-23 Memoria
+11-24  St Chrysogonus, martyr  [chrysogonus]
+       11-24 iii lectiones
+11-26  St Linus, pope and martyr  [linus]
+       11-26 iii lectiones
+11-29  St Saturninus, martyr  [saturninus]
+       11-29 iii lectiones cum nocturno
+11-29  St Sisinnius, martyr  [sisinnius]
+       11-29 iii lectiones cum nocturno
+12-31  Vigil of the Circumcision  [vigil-lord-circumcision]
+       12-31 Vigilia
+
+MOVED (2)
+--------------------
+02-06  St Vedast (Vaast), bishop of Arras  [vedast]
+       Sarum 1531: 02-06 ix lectiones; 10-01 ix lectiones  ->  Palmer 1930: 10-01 Nine Lessons
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       Sarum 1531: 06-01 iii lectiones; 09-15 Memoria ?  ->  Palmer 1930: 06-01 Three Lessons
+
+TIER CHANGED (12)
+--------------------
+05-07  St John of Beverley, bishop of York  [john-of-beverley]
+       Sarum 1531: 05-07 iii lectiones cum regimine chori [middle]  ->  Palmer 1930: 05-07 Three Lessons [minor]
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       Sarum 1531: 06-01 iii lectiones; 09-15 Memoria ? [commemoration/minor]  ->  Palmer 1930: 06-01 Three Lessons [minor]
+06-20  Translation of St Edward, king (of the West Saxons) and martyr  [edward-king-martyr-translation]
+       Sarum 1531: 06-20 ix lectiones [middle]  ->  Palmer 1930: 06-20 Three Lessons [minor]
+07-07  Translation of St Thomas of Canterbury  [thomas-becket-translation]
+       Sarum 1531: 07-07 Minus duplex, ix lectiones [major]  ->  Palmer 1930: 07-07 Nine Lessons [middle]
+07-11  Translation of St Benedict, abbot  [benedict-translation]
+       Sarum 1531: 07-11 ix lectiones [middle]  ->  Palmer 1930: 07-11 Three Lessons [minor]
+07-15  Translation of St Swithun  [swithun-translation]
+       Sarum 1531: 07-15 ix lectiones [middle]  ->  Palmer 1930: 07-15 Three Lessons [minor]
+07-20  St Margaret of Antioch, virgin and martyr  [margaret-of-antioch]
+       Sarum 1531: 07-20 ix lectiones [middle]  ->  Palmer 1930: 07-20 Three Lessons [minor]
+08-01  The Holy Maccabees, martyrs  [holy-maccabees]
+       Sarum 1531: 08-01 no rank given [unranked]  ->  Palmer 1930: 08-01 Memory [commemoration]
+09-04  Translation of St Cuthbert  [cuthbert-translation]
+       Sarum 1531: 09-04 ix lectiones [middle]  ->  Palmer 1930: 09-04 Three Lessons [minor]
+09-15  Octave day of the Nativity of the B.V.M.  [octave-day-bvm-nativity]
+       Sarum 1531: 09-15 Invitatorium triplex ? [middle]  ->  Palmer 1930: 09-15 no rank given [unranked]
+10-13  Translation of St Edward the Confessor, king  [edward-the-confessor-translation]
+       Sarum 1531: 10-13 Inferius duplex, ix lectiones, expositio nulla [major]  ->  Palmer 1930: 10-13 Nine Lessons [middle]
+11-14  Translation of St Erkenwald, bishop of London  [erkenwald-translation]
+       Sarum 1531: 11-14 ix lectiones (?) ? [middle]  ->  Palmer 1930: 11-14 Three Lessons [minor]

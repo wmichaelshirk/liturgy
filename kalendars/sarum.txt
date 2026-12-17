@@ -1,0 +1,348 @@
+Kalendar: The Use of Sarum (Breviarium ad usum Sarum, Paris: Chevallon & Regnault, 1531, as edited by Procter & Wordsworth, 1882)
+Sources: F. Procter and C. Wordsworth (eds.), Breviarium ad usum insignis ecclesiae Sarum, juxta editionem maximam pro Claudio Chevallon et Francisco Regnault A.D. MDXXXI, Fasciculus I (Cambridge, 1882), "Kalendarium", unnumbered pp. after the Monitum (page images and OCR) -- https://archive.org/details/breviariumadusum01cath ; cross-checked for the grades of the doubles against A. Harford Pearson, The Sarum Missal in English (London, 1884), "General Rubrics", I "Of Doubles", pp. xxxvii-xl -- https://archive.org/details/sarummissalinen00unkngoog
+Ranks: Duplex festum principale / Festum principale — principal double, the highest grade
+       Majus duplex — greater double
+       Minus duplex — lesser double
+       Inferius duplex — inferior double, the lowest grade of double
+       Festum duplex cum regimine chori, iii lectiones — "double feast with rulers of the choir, three lessons"; printed only for St George (23 Apr)
+       ix lectiones — simple feast of nine lessons (with rulers of the choir); "expositio nulla" = no homily on the Gospel at Matins
+       Invitatorium triplex / duplex / simplex — the invitatory at Matins sung by three, two or one; triplex days have a third ruler of the choir; printed with the number of lessons
+       iii lectiones cum regimine chori — three lessons with rulers of the choir
+       iii lectiones cum nocturno — three lessons, with a full nocturn of psalms
+       iii lectiones — feast of three lessons
+       Mediae lectiones — the middle (second-nocturn) lessons are of this saint, inside another feast's office
+       Memoria / Memoria tantum — memorial (commemoration) only
+       Vigilia — vigil, printed without a rank
+       no rank given — the name is printed in the Kalendar with no grade
+
+JANUARY
+01  Circumcisio Domini (The Circumcision of the Lord)  [Minus duplex, ix lectiones]
+02  Octava S. Stephani (Octave of St Stephen)  [Invitatorium duplex, iii lectiones cum regimine chori]
+03  Octava S. Johannis (Octave of St John)  [Invitatorium duplex, iii lectiones cum regimine chori]
+04  Octava Innocentium (Octave of the Holy Innocents)  [Invitatorium duplex, iii lectiones cum regimine chori]
+05  Vigilia (Vigil of the Epiphany)  [Vigilia]
+05  Octava S. Thomae (Octave of St Thomas of Canterbury)  [Memoria tantum]
+05  S. Edwardi regis et confessoris (St Edward, King and Confessor)  [Memoria]
+06  Epiphania Domini (The Epiphany of the Lord)  [Duplex festum principale, ix lectiones]
+08  Luciani presbyteri sociorumque ejus martyrum (St Lucian, priest, and his companions, martyrs)  [Memoria tantum]
+13  Octava Epiphaniae (Octave of the Epiphany)  [ix lectiones]
+13  S. Hilarii (St Hilary)  [Mediae lectiones]
+14  S. Felicis presbyteri et martyris (St Felix, priest and martyr)  [iii lectiones]
+15  Mauri abbatis et confessoris (St Maurus, abbot and confessor)  [iii lectiones]
+16  Marcelli papae et martyris (St Marcellus, pope and martyr)  [iii lectiones]
+17  Sulpicii episcopi et confessoris (St Sulpicius, bishop and confessor)  [iii lectiones]
+18  Priscae virginis et martyris (St Prisca, virgin and martyr)  [iii lectiones]
+19  Wulstani episcopi et confessoris (St Wulfstan, bishop and confessor)  [ix lectiones]
+20  Fabiani et Sebastiani martyrum (SS Fabian and Sebastian, martyrs)  [ix lectiones, expositio nulla]
+21  Agnetis virginis et martyris (St Agnes, virgin and martyr)  [ix lectiones, expositio nulla]
+22  Vincentii levitae et martyris (St Vincent, deacon and martyr)  [ix lectiones, expositio nulla]
+22  et Anastasii (and St Anastasius)  [no rank given]
+25  Conversio Pauli (The Conversion of St Paul)  [Invitatorium triplex, ix lectiones]
+25  S. Praejecti (St Praejectus)  [Memoria]
+27  Juliani episcopi et confessoris (St Julian, bishop and confessor)  [Invitatorium duplex, iii lectiones cum nocturno]
+28  Agnetis secundo (St Agnes, the second feast)  [Invitatorium duplex, iii lectiones]
+30  Batildis reginae virginis non martyris (St Bathild, queen, virgin not martyr)  [iii lectiones]
+
+FEBRUARY
+01  Brigidae virginis non martyris (St Bridget, virgin not martyr)  [iii lectiones]
+02  Purificatio Beatae Mariae Virginis (The Purification of the Blessed Virgin Mary)  [Majus duplex, ix lectiones]
+03  Blasii episcopi et martyris (St Blaise, bishop and martyr)  [Invitatorium duplex, iii lectiones]
+05  Agathae virginis et martyris (St Agatha, virgin and martyr)  [ix lectiones, expositio nulla]
+06  Vedasti et Amandi episcoporum et confessorum (SS Vedast and Amand, bishops and confessors)  [ix lectiones]
+10  Scolasticae virginis non martyris (St Scholastica, virgin not martyr)  [iii lectiones]
+14  Valentini martyris (St Valentine, martyr)  [iii lectiones]
+16  Julianae virginis et martyris (St Juliana, virgin and martyr)  [Invitatorium duplex, iii lectiones]
+22  Cathedra S. Petri (The Chair of St Peter)  [Invitatorium triplex, ix lectiones]
+24  Mathiae apostoli (St Matthias, Apostle)  [Inferius duplex, ix lectiones]
+
+MARCH
+01  Davidis episcopi et confessoris (St David, bishop and confessor)  [ix lectiones]
+02  Ceddae episcopi et confessoris (St Chad, bishop and confessor)  [ix lectiones]
+07  Perpetuae et Felicitatis martyrum (SS Perpetua and Felicity, martyrs)  [iii lectiones]
+12  Gregorii papae (St Gregory, pope)  [Inferius duplex, ix lectiones, expositio nulla]
+18  Edwardi regis et martyris (St Edward, King and Martyr)  [ix lectiones, expositio nulla]
+20  Cuthberti episcopi et confessoris (St Cuthbert, bishop and confessor)  [ix lectiones, expositio nulla]
+21  Benedicti abbatis (St Benedict, abbot)  [ix lectiones, expositio nulla]
+25  Annunciatio dominica (The Annunciation of the Lord)  [Minus duplex, ix lectiones]
+27  Resurrectio Domini (The Resurrection of the Lord, historical date)  [Festum principale, iii lectiones]
+
+APRIL
+03  Richardi episcopi et confessoris (St Richard, bishop and confessor)  [ix lectiones]
+04  Ambrosii (St Ambrose)  [Inferius duplex cum regimine chori, ix lectiones]
+14  Tiburtii et Valeriani martyrum (SS Tiburtius and Valerian, martyrs)  [iii lectiones]
+19  Alphegi archiepiscopi et martyris (St Alphege, archbishop and martyr)  [iii lectiones]
+23  Georgii martyris (St George, martyr)  [Festum duplex cum regimine chori, iii lectiones]
+25  Marci evangelistae (St Mark, Evangelist)  [Inferius duplex, iii lectiones cum regimine chori]
+28  Vitalis martyris (St Vitalis, martyr)  [iii lectiones cum regimine chori]
+30  Erkenwaldi episcopi et confessoris (St Erkenwald, bishop and confessor)  [Inferius duplex, iii lectiones (?)]
+
+MAY
+01  Philippi et Jacobi (SS Philip and James, Apostles)  [Inferius duplex cum regimine chori, iii lectiones]
+03  Inventio Crucis (The Finding of the Holy Cross)  [Minus duplex cum regimine chori, iii lectiones]
+03  Alexandri, Eventii et Theodoli martyrum (SS Alexander, Eventius and Theodulus, martyrs)  [Memoria]
+06  Johannis ante Portam Latinam (St John before the Latin Gate)  [Invitatorium triplex, iii lectiones cum regimine chori]
+07  Johannis de Beverlaco (St John of Beverley)  [iii lectiones cum regimine chori]
+09  Translatio S. Nicholai episcopi (Translation of St Nicholas, bishop)  [Cum regimine chori (?)]
+10  Gordiani et Epimachi martyrum (SS Gordian and Epimachus, martyrs)  [iii lectiones]
+12  Nerei et Achillei et Pancratii martyrum (SS Nereus, Achilleus and Pancras, martyrs)  [iii lectiones]
+19  Dunstani archiepiscopi et confessoris (St Dunstan, archbishop and confessor)  [iii lectiones cum regimine chori, expositio nulla]
+19  S. Potentianae virginis et martyris (St Pudentiana, virgin and martyr)  [Memoria]
+25  Aldelmi episcopi et confessoris (St Aldhelm, bishop and confessor)  [ix lectiones]
+25  S. Urbani (St Urban)  [Mediae lectiones]
+26  Augustini episcopi et confessoris, Anglorum apostoli (St Augustine of Canterbury, bishop and confessor, Apostle of the English)  [Inferius duplex, ix lectiones]
+28  Germani episcopi et confessoris (St Germanus of Paris, bishop and confessor)  [iii lectiones]
+31  Petronillae virginis non martyris (St Petronilla, virgin not martyr)  [iii lectiones cum nocturno]
+
+JUNE
+01  Nichomedis martyris (St Nicomedes, martyr)  [iii lectiones]
+02  Marcellini et Petri martyrum (SS Marcellinus and Peter, martyrs)  [Invitatorium duplex, iii lectiones]
+05  Bonifacii episcopi sociorumque ejus martyrum (St Boniface, bishop, and his companions, martyrs)  [Invitatorium duplex, iii lectiones]
+08  Medardi et Gildardi episcoporum et confessorum (SS Medard and Gildard, bishops and confessors)  [iii lectiones]
+09  Translatio Edmundi archiepiscopi et confessoris (Translation of St Edmund of Canterbury, archbishop and confessor)  [Invitatorium triplex, iii lectiones]
+11  Barnabae apostoli (St Barnabas, Apostle)  [Invitatorium triplex, ix lectiones]
+12  Basilidis, Cirini, Naboris, Nazarii martyrum (SS Basilides, Cyrinus, Nabor and Nazarius, martyrs)  [Invitatorium duplex, iii lectiones]
+14  Basilii episcopi et confessoris (St Basil, bishop and confessor)  [iii lectiones]
+15  Viti, Modesti et Crescentiae martyrum (SS Vitus, Modestus and Crescentia, martyrs)  [Invitatorium duplex, iii lectiones]
+16  Translatio S. Richardi episcopi et confessoris (Translation of St Richard, bishop and confessor)  [ix lectiones]
+18  Marci et Marcelliani martyrum (SS Mark and Marcellian, martyrs)  [Invitatorium duplex, iii lectiones]
+19  Gervasii et Prothasii martyrum (SS Gervase and Protase, martyrs)  [Invitatorium duplex, iii lectiones]
+20  Translatio S. Edwardi regis et martyris (Translation of St Edward, King and Martyr)  [ix lectiones]
+22  Albani martyris (St Alban, martyr)  [ix lectiones, expositio nulla]
+23  Etheldredae virginis non martyris (St Etheldreda, virgin not martyr)  [iii lectiones cum nocturno]
+23  Vigilia (Vigil of the Nativity of St John the Baptist)  [Vigilia]
+24  Nativitas S. Johannis Baptistae (The Nativity of St John the Baptist)  [Minus duplex, ix lectiones]
+26  Johannis et Pauli martyrum (SS John and Paul, martyrs)  [Invitatorium duplex, iii lectiones]
+28  Leonis papae et confessoris (St Leo, pope and confessor)  [iii lectiones cum nocturno]
+28  Vigilia (Vigil of SS Peter and Paul)  [Vigilia]
+29  Apostolorum Petri et Pauli (SS Peter and Paul, Apostles)  [Minus duplex, ix lectiones]
+30  Commemoratio S. Pauli (The Commemoration of St Paul)  [Invitatorium triplex, ix lectiones]
+
+JULY
+01  Octava S. Johannis Baptistae (Octave of St John the Baptist)  [Invitatorium duplex, iii lectiones]
+02  Festum Visitationis B. Mariae Virginis (The Visitation of the Blessed Virgin Mary)  [Majus duplex, ix lectiones]
+04  Translatio et Ordinatio S. Martini episcopi (Translation and Ordination of St Martin, bishop)  [ix lectiones]
+06  Octava apostolorum Petri et Pauli (Octave of SS Peter and Paul)  [Invitatorium triplex, ix lectiones]
+07  Translatio Thomae archiepiscopi (Translation of St Thomas of Canterbury, archbishop)  [Minus duplex, ix lectiones]
+09  Octava S. Mariae virginis (Octave of the Visitation of the Blessed Virgin Mary)  [Invitatorium triplex, ix lectiones]
+09  Processi et Martiniani, et Swithuni (SS Processus and Martinian; St Swithun)  [Memoria]
+10  SS. Septem Fratrum martyrum (The Seven Brothers, martyrs)  [Invitatorium duplex, iii lectiones]
+11  Translatio S. Benedicti abbatis (Translation of St Benedict, abbot)  [ix lectiones]
+15  Translatio Swithini sociorumque ejus episcoporum et confessorum (Translation of St Swithun and his companions, bishops and confessors)  [ix lectiones]
+16  Translatio S. Osmundi episcopi et confessoris (Translation of St Osmund, bishop and confessor)  [ix lectiones (?)]
+17  Kenelmi regis et martyris (St Kenelm, king and martyr)  [Invitatorium duplex, iii lectiones]
+18  Arnulphi episcopi et martyris (St Arnulf, bishop and martyr)  [iii lectiones]
+20  Margaretae virginis et martyris (St Margaret, virgin and martyr)  [ix lectiones]
+21  Praxedis virginis (St Praxedes, virgin)  [iii lectiones]
+22  Mariae Magdalenae (St Mary Magdalene)  [Invitatorium triplex, ix lectiones]
+22  S. Wandragesilli (St Wandrille)  [Memoria]
+23  Apollinaris episcopi et martyris (St Apollinaris, bishop and martyr)  [iii lectiones]
+24  Christinae virginis et martyris (St Christina, virgin and martyr)  [iii lectiones cum nocturno]
+24  Vigilia (Vigil of St James)  [Vigilia]
+25  Jacobi apostoli (St James, Apostle)  [Inferius duplex, ix lectiones]
+25  Christofori et Cucufati martyrum (SS Christopher and Cucuphas, martyrs)  [Memoria]
+26  Annae matris B. Mariae Virginis (St Anne, mother of the Blessed Virgin Mary)  [Invitatorium triplex, ix lectiones]
+26  Septem Dormientium (The Seven Sleepers)  [Memoria]
+27  SS. Septem Dormientium martyrum (The Seven Sleepers, martyrs)  [Invitatorium duplex, iii lectiones]
+28  Sansonis episcopi et confessoris (St Samson, bishop and confessor)  [Invitatorium duplex, iii lectiones]
+28  S. Panthaleonis (St Pantaleon)  [Memoria]
+29  Felicis, Simplicii, Faustini et Beatricis martyrum (SS Felix, Simplicius, Faustinus and Beatrice, martyrs)  [Invitatorium duplex, iii lectiones]
+30  Abdon et Sennes martyrum (SS Abdon and Sennen, martyrs)  [Invitatorium duplex, iii lectiones]
+31  Germani Autissiodorensis episcopi et confessoris (St Germanus of Auxerre, bishop and confessor)  [Invitatorium simplex, iii lectiones]
+
+AUGUST
+01  Ad Vincula S. Petri (St Peter's Chains)  [Invitatorium triplex, ix lectiones]
+01  SS. Machabaeorum (The Holy Maccabees)  [no rank given]
+02  Stephani papae et martyris (St Stephen, pope and martyr)  [Invitatorium duplex, iii lectiones]
+03  Inventio S. Stephani prothomartyris sociorumque ejus (The Finding of St Stephen, protomartyr, and his companions)  [ix lectiones, expositio nulla]
+05  Oswaldi regis et martyris (St Oswald, king and martyr)  [Invitatorium duplex, iii lectiones]
+05  Mariae de Nivibus (St Mary of the Snows)  [no rank given]
+06  Transfiguratio Domini nostri Jesu Christi (The Transfiguration of our Lord Jesus Christ)  [Minus duplex, ix lectiones]
+06  Sixti, Felicissimi et Agapiti martyrum (SS Sixtus, Felicissimus and Agapitus, martyrs)  [Memoria]
+07  Festum dulcissimi Nominis Jesu (The Most Sweet Name of Jesus)  [Majus duplex, ix lectiones]
+08  Ciriaci sociorumque ejus martyrum (St Cyriacus and his companions, martyrs)  [Invitatorium duplex, iii lectiones]
+09  Romani martyris (St Romanus, martyr)  [iii lectiones cum nocturno]
+09  Vigilia (Vigil of St Lawrence)  [Vigilia]
+10  Laurentii martyris (St Lawrence, martyr)  [Invitatorium triplex, ix lectiones]
+11  Tiburtii martyris (St Tiburtius, martyr)  [Invitatorium duplex, iii lectiones]
+13  Ipoliti sociorumque ejus martyrum (St Hippolytus and his companions, martyrs)  [Invitatorium duplex, iii lectiones]
+14  Octava Nominis Jesu (Octave of the Name of Jesus)  [Invitatorium triplex, ix lectiones]
+14  Eusebii presbyteri (St Eusebius, priest)  [no rank given]
+14  Vigilia (Vigil of the Assumption)  [Vigilia]
+15  Assumptio B. Mariae virginis (The Assumption of the Blessed Virgin Mary)  [Festum majus duplex et principale, ix lectiones]
+17  Octava S. Laurentii (Octave of St Lawrence)  [no rank given]
+18  Agapiti martyris (St Agapitus, martyr)  [Memoria]
+19  Magni martyris (St Magnus, martyr)  [Memoria]
+22  Octava Assumptionis B. Mariae (Octave of the Assumption)  [Invitatorium triplex, ix lectiones]
+22  Timothei et Symphoriani (SS Timothy and Symphorian)  [Memoria]
+23  Thimotei et Apollinaris martyrum (SS Timothy and Apollinaris, martyrs)  [iii lectiones cum nocturno]
+23  Vigilia (Vigil of St Bartholomew)  [Vigilia]
+24  Bartholomei apostoli (St Bartholomew, Apostle)  [Inferius duplex, ix lectiones, expositio nulla]
+24  S. Audoeni (St Ouen)  [Memoria]
+27  Ruffi martyris (St Rufus, martyr)  [Invitatorium duplex, iii lectiones]
+28  Augustini episcopi et doctoris (St Augustine of Hippo, bishop and doctor)  [Inferius duplex, ix lectiones]
+28  Hermetis (St Hermes)  [Memoria tantum]
+29  Decollatio S. Johannis Baptistae (The Beheading of St John the Baptist)  [Invitatorium triplex, ix lectiones]
+29  S. Sabinae (St Sabina)  [Memoria]
+30  Felicis et Adaucti martyrum (SS Felix and Adauctus, martyrs)  [Invitatorium duplex, iii lectiones]
+31  Cuthburgae virginis non martyris (St Cuthburga, virgin not martyr)  [Invitatorium duplex, iii lectiones]
+
+SEPTEMBER
+01  Egidii abbatis (St Giles, abbot)  [ix lectiones]
+01  S. Prisci (St Priscus)  [Mediae lectiones]
+03  Ordinatio S. Gregorii papae (The Ordination of St Gregory, pope)  [ix lectiones (?)]
+04  Translatio S. Cuthberti episcopi et confessoris (Translation of St Cuthbert, bishop and confessor)  [ix lectiones]
+05  Bertini abbatis et confessoris (St Bertin, abbot and confessor)  [iii lectiones cum nocturno]
+08  Nativitas B. Mariae (The Nativity of the Blessed Virgin Mary)  [Majus duplex, ix lectiones]
+09  Gorgonii martyris (St Gorgonius, martyr)  [Memoria tantum]
+11  SS. Prothi et Jacincti martyrum (SS Protus and Hyacinth, martyrs)  [Memoria tantum]
+14  Exaltatio S. Crucis (The Exaltation of the Holy Cross)  [Minus duplex, ix lectiones, expositio nulla]
+14  Cornelii et Cypriani martyrum (SS Cornelius and Cyprian, martyrs)  [Memoria]
+15  Octava Nativitatis Mariae (Octave of the Nativity of the Blessed Virgin Mary)  [Invitatorium triplex]
+15  S. Nichomedis (St Nicomedes)  [Memoria]
+16  Edithae virginis non martyris (St Edith, virgin not martyr)  [ix lectiones, expositio nulla]
+16  S. Eufemiae, Luciae et Geminiani (SS Euphemia, Lucy and Geminianus)  [Mediae lectiones]
+17  Lamberti episcopi et martyris (St Lambert, bishop and martyr)  [iii lectiones]
+20  Vigilia (Vigil of St Matthew)  [Vigilia]
+21  Mathei apostoli et evangelistae (St Matthew, Apostle and Evangelist)  [Inferius duplex, ix lectiones]
+21  S. Laudi (St Laud)  [Memoria]
+22  Mauricii sociorumque ejus martyrum (St Maurice and his companions, martyrs)  [ix lectiones, expositio nulla]
+23  Teclae virginis non martyris (St Thecla, virgin not martyr)  [iii lectiones cum nocturno]
+25  Firmini episcopi et martyris (St Firmin, bishop and martyr)  [iii lectiones]
+26  Cipriani et Justinae martyrum (SS Cyprian and Justina, martyrs)  [Invitatorium duplex, iii lectiones]
+27  Cosmae et Damiani fratrum martyrum (SS Cosmas and Damian, brothers, martyrs)  [Invitatorium duplex, iii lectiones]
+29  Michaelis archangeli (St Michael the Archangel)  [Inferius duplex, ix lectiones]
+30  Hieronymi presbyteri et doctoris (St Jerome, priest and doctor)  [Inferius duplex, ix lectiones]
+
+OCTOBER
+01  Remigii sociorumque ejus Germani, Vedasti et Bavonis episcoporum et confessorum (SS Remigius, Germanus, Vedast and Bavo, bishops and confessors)  [ix lectiones]
+01  S. Melori martyris (St Melor, martyr)  [Mediae lectiones]
+02  Leodegarii episcopi et martyris (St Leger, bishop and martyr)  [iii lectiones]
+02  Thomae Herfordensis episcopi (St Thomas of Hereford, bishop)  [ix lectiones (?)]
+06  Translatio S. Hugonis (Translation of St Hugh of Lincoln)  [no rank given (?)]
+06  Fidis virginis et martyris (St Faith, virgin and martyr)  [iii lectiones]
+07  Marci, Marcelli et Apuleii martyrum (SS Mark, Marcellus and Apuleius, martyrs)  [Invitatorium duplex, iii lectiones]
+09  Dionysii sociorumque ejus Rustici et Eleutherii martyrum (SS Denis, Rusticus and Eleutherius, martyrs)  [ix lectiones, expositio nulla]
+10  Gereonis sociorumque ejus martyrum (St Gereon and his companions, martyrs)  [iii lectiones]
+11  Nichasii sociorumque ejus Quirini et Scuviculi martyrum (SS Nicasius, Quirinus and Scubiculus, martyrs)  [Invitatorium duplex, iii lectiones]
+13  Translatio S. Edwardi regis et confessoris (Translation of St Edward, King and Confessor)  [Inferius duplex, ix lectiones, expositio nulla]
+14  Calixti papae et martyris (St Callistus, pope and martyr)  [Invitatorium duplex, iii lectiones]
+15  Vulfranni episcopi et confessoris (St Wulfram, bishop and confessor)  [ix lectiones]
+16  Michaelis in Monte Tumba (St Michael in Monte Tumba)  [Invitatorium triplex, ix lectiones, expositio nulla]
+17  Translatio S. Etheldredae virginis non martyris (Translation of St Etheldreda, virgin not martyr)  [ix lectiones]
+18  Lucae evangelistae (St Luke, Evangelist)  [Inferius duplex, ix lectiones]
+18  S. Justi martyris (St Justus, martyr)  [Memoria]
+19  Depositio Fredeswidae virginis non martyris (Deposition of St Frideswide, virgin not martyr)  [ix lectiones]
+21  Undecim milium virginum (The Eleven Thousand Virgins)  [Invitatorium duplex, iii lectiones]
+23  Romani archiepiscopi et confessoris (St Romanus, archbishop and confessor)  [iii lectiones cum nocturno]
+25  Crispini et Crispiniani martyrum (SS Crispin and Crispinian, martyrs)  [ix lectiones]
+25  S. Johannis Beverlaci (St John of Beverley)  [Mediae lectiones]
+27  Vigilia (Vigil of SS Simon and Jude)  [Vigilia]
+28  Apostolorum Symonis et Judae (SS Simon and Jude, Apostles)  [Inferius duplex, ix lectiones]
+31  Quintini martyris (St Quentin, martyr)  [iii lectiones cum nocturno]
+31  Vigilia (Vigil of All Saints)  [Vigilia]
+
+NOVEMBER
+01  Festivitas Omnium Sanctorum (All Saints)  [Majus duplex, ix lectiones]
+02  Commemoratio Animarum (The Commemoration of All Souls)  [ix lectiones]
+03  Wenefredae virginis et martyris (St Winifred, virgin and martyr)  [ix lectiones]
+06  Leonardi abbatis et confessoris (St Leonard, abbot and confessor)  [ix lectiones]
+08  Quatuor Coronatorum martyrum (The Four Crowned Martyrs)  [Invitatorium duplex, iii lectiones]
+09  Theodori martyris (St Theodore, martyr)  [iii lectiones]
+11  Martini episcopi et confessoris (St Martin, bishop and confessor)  [Invitatorium triplex, ix lectiones, expositio nulla]
+11  S. Mennae (St Menas)  [Memoria]
+13  Bricii episcopi et confessoris (St Brice, bishop and confessor)  [Invitatorium duplex, iii lectiones]
+14  Translatio Erkenwaldi episcopi et confessoris (Translation of St Erkenwald, bishop and confessor)  [ix lectiones (?)]
+15  Machuti episcopi et confessoris (St Malo, bishop and confessor)  [ix lectiones, expositio nulla]
+15  S. Martini (St Martin, within his octave)  [Mediae lectiones]
+16  Depositio Edmundi Cantuariensis archiepiscopi (Deposition of St Edmund of Canterbury, archbishop)  [Invitatorium triplex, ix lectiones, expositio nulla]
+17  Hugonis episcopi et confessoris (St Hugh of Lincoln, bishop and confessor)  [ix lectiones, expositio nulla]
+17  S. Aniani (St Anianus)  [Memoria et mediae lectiones]
+18  Octava S. Martini (Octave of St Martin)  [Invitatorium duplex, iii lectiones]
+20  Edmundi regis et martyris (St Edmund, king and martyr)  [ix lectiones, expositio nulla]
+22  S. Caeciliae virginis et martyris (St Cecilia, virgin and martyr)  [ix lectiones, expositio nulla]
+23  Clementis papae et martyris (St Clement, pope and martyr)  [ix lectiones]
+23  S. Felicitatis (St Felicity)  [Memoria]
+24  Grisogoni martyris (St Chrysogonus, martyr)  [iii lectiones]
+25  Katherinae virginis et martyris (St Katherine, virgin and martyr)  [ix lectiones, expositio nulla]
+26  Lini papae et martyris (St Linus, pope and martyr)  [iii lectiones]
+29  Saturnini et Sisinnii martyrum (SS Saturninus and Sisinnius, martyrs)  [iii lectiones cum nocturno]
+29  Vigilia (Vigil of St Andrew)  [Vigilia]
+30  Andreae apostoli (St Andrew, Apostle)  [Inferius duplex, ix lectiones]
+
+DECEMBER
+04  Depositio S. Osmundi episcopi et confessoris (Deposition of St Osmund, bishop and confessor)  [ix lectiones]
+06  Nicolai episcopi et confessoris (St Nicholas, bishop and confessor)  [Invitatorium triplex, ix lectiones, expositio nulla]
+07  Octava S. Andreae (Octave of St Andrew)  [Invitatorium duplex, iii lectiones]
+08  Conceptio B. Mariae virginis (The Conception of the Blessed Virgin Mary)  [Minus duplex, ix lectiones]
+13  Luciae virginis et martyris (St Lucy, virgin and martyr)  [ix lectiones, expositio nulla]
+20  Vigilia (Vigil of St Thomas the Apostle)  [Vigilia]
+21  Thomae apostoli (St Thomas, Apostle)  [Inferius duplex, ix lectiones, expositio nulla]
+24  Vigilia (Vigil of the Nativity of the Lord)  [Vigilia]
+25  Nativitas Domini nostri Jesu Christi (The Nativity of our Lord Jesus Christ)  [Festum principale duplex, ix lectiones]
+26  Stephani prothomartyris (St Stephen, protomartyr)  [Minus duplex, ix lectiones]
+27  Johannis apostoli et evangelistae (St John, Apostle and Evangelist)  [Minus duplex, ix lectiones]
+28  SS. Innocentium martyrum (The Holy Innocents, martyrs)  [Minus duplex, ix lectiones]
+29  Thomae archiepiscopi et martyris (St Thomas of Canterbury, archbishop and martyr)  [Minus duplex, ix lectiones]
+31  Silvestri papae et confessoris (St Sylvester, pope and confessor)  [ix lectiones]
+31  Vigilia (Vigil of the Circumcision)  [Vigilia]
+
+Notes:
+- Text and ranks are taken from the Kalendarium of Procter & Wordsworth, read from the archive.org page images (scan leaves n24-n35), with the OCR used only as a guide. The editors print the Chevallon-Regnault Paris Breviary of 1531 in ordinary type. Two other kinds of matter are marked off. (a) Words in square brackets without a date are, by the editors' Monitum, supplied from the Sanctorale of the same 1531 edition. (b) Names in small type are additions taken mostly from Maskell's 1530 Enchiridion, and also from the Kalendars of the Missals of 1514, 1521 and 1533, the 1546 Horae and Douce ms. 275. Bracketed matter dated 1519, 1526 or 1556 comes from those other breviaries. This file lists the 1531 ordinary-type entries. Undated bracketed memorials and words are folded in silently: the memorials on 3 May, 9 Jul, 25 Jul, 26 Jul, 28 Jul, 1 Aug (Maccabees), 6 Aug, 22 Aug, 14 Sep and 21 Sep; "et Ordinatio" (4 Jul); "Autissiodorensis" (31 Jul); the companions' names on 1, 9 and 11 Oct; "Depositio" (19 Oct, 16 Nov); St Anianus (17 Nov); the lessons on St Lucy and St Geminianus (16 Sep); and "expositio nulla" where the edition gives it in brackets or as a footnote (applied to most such entries, but not to 11 Jun or 22 Jul). Small-type and dated additions are left out. Separating ordinary from small type was done by eye from the page images.
+- Ranks are given as the Kalendar words them. Lesson counts and invitatory grades are kept, because the 1531 Kalendar gives no single grade word below the doubles. "Ix lectionum" is normalised to "ix lectiones". Simple nine-lesson feasts always had rulers of the choir, so "cum regimine chori" is not printed for them. Several entries print only an invitatory grade with no lesson count, or no rank at all; these are given as printed.
+- Ranks for which Procter & Wordsworth print or bracket words that are not plain 1531 Kalendar text:
+  25 Dec reads "festum principale [duplex]".
+  15 Aug reads "festum [majus duplex et] principale".
+  6 Dec has its "[ix lectiones]" in brackets.
+  1 Jan has its "[D.]" (also on 25 Jan and 5 Nov), which is left unexplained there. It is probably a "dies [Aegyptiacus]" mark and is omitted.
+- Entries marked "non Sarum" (diocesan or synodal feasts, not general Sarum use), all printed in ordinary type:
+  30 Apr St Erkenwald: "[Synodale London.]", "inferius duplex, iii lectiones", with "Quaere servitium hujus festi immediate post translationem ejusdem non Sarum", and not mentioned in the 1519 and 1526 breviaries.
+  9 May Translation of St Nicholas: "cum regimine chori non Sarum" ("sinodale in dyocesi", 1519 and 1526); no lesson count is printed.
+  16 Jul Translation of St Osmund: "non Sarum [Synodale tantum]".
+  3 Sep Ordination of St Gregory: "si de eo non fit in Quadragesima, ix lectiones, non Sarum".
+  2 Oct St Thomas of Hereford: "non Sarum [sed synodale], ix lectiones. Mediae lectiones de S. Leodegario". When Thomas is kept, St Leger is reduced to the middle lessons.
+  14 Nov Translation of St Erkenwald: "ix lectionum, non Sarum [sed sinodale London.]".
+  These entries are marked (?) only to flag that they are local, not that the reading is doubtful.
+- 6 Oct: "[Translatio S. Hugonis ubi celebratur]" is bracketed, with no rank given.
+- 27 Mar "Resurrectio Domini, festum principale, iii lectiones" is printed as a fixed Kalendar entry. It marks the traditional historical date of the Resurrection and is not Easter Day, which is moveable.
+- 2 Feb Purification adds "[nulla memoria]". 2 Jul Visitation adds "[Sarum, nulla memoria]" (SS Processus and Martinian, 1521 and 1526; St Swithun, 1521). 6 Jul adds "[de Visitatione memoria]". 9 Jul "Octava S. Mariae virginis" is the octave of the Visitation.
+- The Kalendar's footnote to May reads: "Quando festum S. Dunstani, aut S. Aldelmi, aut S. Augustini, aut S. Barnabae apostoli, ante Penthecosten evenerit, fiant tres lectiones cum regimine chori: si vero post Penthecosten, fiant ix lectiones." The ranks given here for 19, 25 and 26 May and 11 Jun are as printed against the day. The ranks of 11 Jul (St Benedict), 20 Jun, 4 Sep and 3 Sep also carry Lenten or Eastertide conditions.
+- 21 Jul is printed "Praxedis virginis et [l. non] martyris", that is, the editors correct it to "virgin not martyr".
+- Moveable observances noted in the Kalendar are omitted:
+  Translation of St Chad, on the Sunday before the Ascension (14 May: "non Sarum [sed synodale]", iii lectiones cum regimine chori).
+  Festum Reliquiarum, on the first Sunday after 7 Jul (ix lectiones).
+  Dedication of a church, on the first Sunday of October (a manuscript rule of c. 1536).
+  Computistical matter is also omitted: claves, Sol in ..., the beginnings of the seasons, golden numbers, "Primum/Ultimum Pascha" and the like, as are the monthly verses.
+- Vigils printed in ordinary type are listed as given above. Vigils found only in 1519 (7 Sep) or in 1530 and 1546 (23 Feb, 24 Mar, 28 Sep) are omitted. The 31 Dec "[Vigilia.]" is bracketed in the edition.
+- Variant ranks from other printed breviaries, as noted by Procter & Wordsworth, are not used here:
+  6 Feb Vedast and Amand: "iii lectiones" in 1519 and 1526.
+  14 Apr Tiburtius and Valerian: "Invitatorium duplex" in 1519.
+  19 Apr Alphege and 12 May Nereus: invitatorium duplex in 1519 and 1526.
+  25 Jul St James: "iii lectiones" in 1519 and 1526.
+  17 Aug Octave of St Lawrence: "memoria tantum" in 1519 and 1526.
+  21 Oct Eleven Thousand Virgins: "ix lectiones" in 1526.
+- Cross-check with Pearson's 1884 list of Sarum doubles (taken from the Sarum Breviary, Tractatus and Missal):
+  The principal doubles (Christmas, Epiphany, Assumption) agree.
+  The greater doubles (Purification, Visitation, Name of Jesus, Nativity of the BVM, All Saints) agree.
+  The lesser doubles (the three days after Christmas, Circumcision, Annunciation, Finding of the Cross, Nativity of St John the Baptist, SS Peter and Paul, Transfiguration, Exaltation of the Cross, Conception of the BVM) agree.
+  Most inferior doubles agree (Andrew, Thomas the Apostle, Matthias, Mark, Philip and James, James, Bartholomew, Matthew, Luke, Simon and Jude, Gregory, Ambrose, the two Augustines, Michael, Jerome, Translation of St Edward).
+  Pearson differs from the 1531 Kalendar in a few places:
+    He calls St Thomas of Canterbury an inferior double; the Kalendar gives minus duplex for both 29 Dec and 7 Jul.
+    He includes St George among the inferior doubles; the Kalendar prints "festum duplex cum regimine chori, iii lectiones".
+    He calls the Chair of St Peter (22 Feb) an inferior double; the Kalendar gives "invitatorium triplex, ix lectiones".
+    He calls All Souls (2 Nov) an inferior double; the Kalendar gives only "ix lectiones".
+  These four should be checked against Palmer.
+- Small-type additions omitted (not in the 1531 Kalendar; each is a name only, with no rank). They are listed here for checking against Palmer:
+  Jan: 7 Felix and Januarius; 9 Jodocus; 10 Paul the first hermit; 11 Ignatius; 12 Archadius; 17 Anthony (1514, 1521); 23 Emerentiana; 24 Timothy; 26 Polycarp; 29 Valerius; 31 Saturninus and Victor.
+  Feb: 4 Gilbert; 7 Angulus; 8 Paul, Lucius; 9 Apollonia; 11 Translation of Frideswide (1521), Euphrasia (1530); 12 Eulalia; 13 Wulfran; 15 Faustinus and Jovita; 17 Polychronius; 18 Simeon; 19 Sabinus and Julian; 20 Mildred; 21 Sixty-nine Martyrs; 23 Polycarp; 25 Finding of St Paul; 26 Alexander; 27 Augustine; 28 Oswald.
+  Mar: 3 Maurinus and Asterius; 4 Adrian; 5 Phocas and Eusebius; 6 Victor and Victorinus; 8 Felix; 9 Forty Martyrs; 10 Agape; 11 Quirinus and Candidus; 14 Peter; 15 Longinus; 17 Patrick (1514, 1521), Gertrude (1530); 19 Joseph (1530, 1546); 22 Aphrodisius; 23 Theodore; 24 Agapitus; 26 Castor; 28 Dorothy; 29 Victorinus; 30 Quirinus; 31 Aldhelm and Sabina.
+  Apr: 1 Theodora; 2 Mary of Egypt; 3 Pancras; 5 Martianus; 6 Sixtus; 7 Euphemia; 8 Hegesippus; 9 Perpetuus; 10 Seven Virgins; 11 Guthlac; 12 Julius; 13 Euphemia; 15 Oswald; 16 Isidore; 17 Anicetus; 18 Eleutherius and Anthia; 20 Victor; 21 Simon; 22 Soter; 24 Wilfrid; 26 Cletus; 27 Anastasius; 29 Peter of Milan.
+  May: 2 Athanasius; 4 Crown of Thorns; 5 Godard; 8 Apparition of St Michael; 11 Anthony; 13 Servatius; 14 Boniface; 15 Isidore; 16 Brendan; 17 Translation of Bernard; 18 Dioscorus; 20 Bernardine, Ethelbert; 21 Helena; 22 Julia; 23 Desiderius; 24 St Saviour (1514), Translation of Francis (1530); 27 Bede; 29 Coronis; 30 Felix, Hubert.
+  Jun: 3 Erasmus; 4 Petroc; 6 Melon; 7 Translation of Wulfstan; 8 William; 10 Translation of Yvo; 17 Botolph; 21 Walburga; 25 Translation of Eligius; 27 Crescens.
+  Jul: 3 Translation of Thomas the Apostle; 5 Zoe; 8 Grimbald; 9 Cyril; 12 Nabor and Felix; 13 Privatus; 14 Divisio Apostolorum; 19 Rufina and Justina.
+  Aug: 4 Justin; 12 Clare; 16 Roch, Arnulf; 20 Louis, Philibert, Bernard; 21 Bernard; 25 Louis of France, Genesius; 26 Severinus.
+  Sep: 2 Antoninus (Chrysostom, 1546); 6 Eugenius; 7 Evurtius; 10 Silvius; 12 Martinian; 13 Maurice; 18 Victor and Corona; 19 Januarius; 20 Eustace; 24 Andochius; 28 Exuperius.
+  Oct: 3 Candidus; 4 Francis; 5 Apollinaris; 8 Pelagia; 12 Wilfrid; 20 Austreberta; 22 Mary Salome; 24 Maglorius; 26 Evaristus and Amandus; 27 Florentius; 29 Narcissus; 30 Germanus of Capua.
+  Nov: 4 Amantius and Vitalis; 5 Letus; 7 Willibrord; 10 Martin, pope; 12 Paternus; 19 Elizabeth; 21 Presentation of the BVM; 27 Agricola and Vitalis; 28 Rufus.
+  Dec: 1 Eligius; 2 Libanus; 3 Barbara; 5 Sabbas; 9 Cyprian; 10 Eulalia; 11 Damasus; 12 Paul; 15 Valerius; 17 Lazarus; 18 Gratian; 19 Venisia; 20 Julius; 22 Thirty Martyrs; 23 Victoria; 24 Forty Virgins; 30 Translation of James.
+- Latin spellings are kept as printed: Epyphania, Mathiae, Ipoliti, Thimotei, Symonis, Nichomedis, Grisogoni and so on. "Oct." / "Octa." is expanded to "Octava", "Epyph." to "Epiphaniae", and "virg." and "mart." are expanded. English glosses are the compiler's own.
+- Not consulted: Dickinson's Missale (1861-83), Frere's Use of Sarum, and Palmer's Diurnal. Palmer may follow a different printed edition, so expect small differences, especially among the small-type names and the diocesan ("non Sarum") feasts.

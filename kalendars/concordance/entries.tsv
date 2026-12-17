@@ -1,0 +1,2106 @@
+id	book	date	name	rank	tier	flag
+1570:0001	1570	01-01	In Circumcisione Domini (Circumcision of the Lord)	Duplex	major	
+1570:0002	1570	01-02	In Octava S. Stephani Protomartyris (Octave of St Stephen, Protomartyr)	Duplex	major	
+1570:0003	1570	01-03	In Octava S. Joannis Apostoli et Evangelistæ (Octave of St John, Apostle and Evangelist)	Duplex	major	
+1570:0004	1570	01-04	In Octava Ss. Innocentium (Octave of the Holy Innocents)	Duplex	major	
+1570:0005	1570	01-05	In Vigilia Epiphaniæ (Vigil of the Epiphany)	Semiduplex	middle	
+1570:0006	1570	01-06	In Epiphania Domini (Epiphany of the Lord)	Duplex	major	
+1570:0007	1570	01-07	Secunda die infra Octavam Epiphaniæ (Second day within the Octave of the Epiphany)	Semiduplex	middle	
+1570:0008	1570	01-08	Tertia die infra Octavam Epiphaniæ (Third day within the Octave of the Epiphany)	Semiduplex	middle	
+1570:0009	1570	01-09	Quarta die infra Octavam Epiphaniæ (Fourth day within the Octave of the Epiphany)	Semiduplex	middle	
+1570:0010	1570	01-10	Quinta die infra Octavam Epiphaniæ (Fifth day within the Octave of the Epiphany)	Semiduplex	middle	
+1570:0011	1570	01-11	Sexta die infra Octavam Epiphaniæ (Sixth day within the Octave of the Epiphany)	Semiduplex	middle	
+1570:0012	1570	01-11	S. Hygini Papæ et Martyris (St Hyginus, Pope and Martyr)	Commemoratio	commemoration	
+1570:0013	1570	01-12	Septima die infra Octavam Epiphaniæ (Seventh day within the Octave of the Epiphany)	Semiduplex	middle	
+1570:0014	1570	01-13	In Octava Epiphaniæ (Octave Day of the Epiphany)	Duplex	major	
+1570:0015	1570	01-14	S. Hilarii Episcopi Confessoris (St Hilary, Bishop and Confessor)	Semiduplex	middle	
+1570:0016	1570	01-14	S. Felicis Presbyteri et Martyris (St Felix, Priest and Martyr)	Commemoratio	commemoration	
+1570:0017	1570	01-15	S. Pauli Primi Eremitæ et Confessoris (St Paul the First Hermit, Confessor)	Semiduplex	middle	
+1570:0018	1570	01-15	S. Mauri Abbatis (St Maurus, Abbot)	Commemoratio	commemoration	
+1570:0019	1570	01-16	S. Marcelli Papæ et Martyris (St Marcellus, Pope and Martyr)	Semiduplex	middle	
+1570:0020	1570	01-17	S. Antonii Abbatis (St Anthony, Abbot)	Duplex	major	
+1570:0021	1570	01-18	Cathedræ S. Petri Romæ (Chair of St Peter at Rome)	Duplex	major	
+1570:0022	1570	01-18	S. Priscæ Virginis et Martyris (St Prisca, Virgin and Martyr)	Commemoratio	commemoration	
+1570:0023	1570	01-19	Ss. Marii, Marthæ, Audifacis et Abachum Martyrum (Sts Marius, Martha, Audifax and Abachum, Martyrs)	Simplex	minor	
+1570:0024	1570	01-20	Ss. Fabiani et Sebastiani Martyrum (Sts Fabian and Sebastian, Martyrs)	Duplex	major	
+1570:0025	1570	01-21	S. Agnetis Virginis et Martyris (St Agnes, Virgin and Martyr)	Duplex	major	
+1570:0026	1570	01-22	Ss. Vincentii et Anastasii Martyrum (Sts Vincent and Anastasius, Martyrs)	Semiduplex	middle	
+1570:0027	1570	01-23	S. Emerentianæ Virginis et Martyris (St Emerentiana, Virgin and Martyr)	Simplex	minor	
+1570:0028	1570	01-24	S. Timothei Episcopi et Martyris (St Timothy, Bishop and Martyr)	Simplex	minor	
+1570:0029	1570	01-25	In Conversione S. Pauli Apostoli (Conversion of St Paul, Apostle)	Duplex	major	
+1570:0030	1570	01-26	S. Polycarpi Episcopi et Martyris (St Polycarp, Bishop and Martyr)	Simplex	minor	
+1570:0031	1570	01-27	S. Joannis Chrysostomi Episcopi Confessoris et Ecclesiæ Doctoris (St John Chrysostom, Bishop, Confessor and Doctor)	Duplex	major	
+1570:0032	1570	01-28	S. Agnetis Virginis et Martyris secundo (St Agnes, Virgin and Martyr, the second time)	Simplex	minor	
+1570:0033	1570	02-01	S. Ignatii Episcopi et Martyris (St Ignatius, Bishop and Martyr)	Semiduplex	middle	
+1570:0034	1570	02-02	In Purificatione Beatæ Mariæ Virginis (Purification of the Blessed Virgin Mary)	Duplex	major	
+1570:0035	1570	02-03	S. Blasii Episcopi et Martyris (St Blaise, Bishop and Martyr)	Simplex	minor	
+1570:0036	1570	02-05	S. Agathæ Virginis et Martyris (St Agatha, Virgin and Martyr)	Semiduplex	middle	
+1570:0037	1570	02-06	S. Dorotheæ Virginis et Martyris (St Dorothy, Virgin and Martyr)	Simplex	minor	
+1570:0038	1570	02-09	S. Apolloniæ Virginis et Martyris (St Apollonia, Virgin and Martyr)	Simplex	minor	
+1570:0039	1570	02-14	S. Valentini Presbyteri et Martyris (St Valentine, Priest and Martyr)	Simplex	minor	
+1570:0040	1570	02-15	Ss. Faustini et Jovitæ Martyrum (Sts Faustinus and Jovita, Martyrs)	Simplex	minor	
+1570:0041	1570	02-18	S. Simeonis Episcopi et Martyris (St Simeon, Bishop and Martyr)	Simplex	minor	
+1570:0042	1570	02-22	In Cathedra S. Petri Apostoli Antiochiæ (Chair of St Peter at Antioch)	Duplex	major	
+1570:0043	1570	02-23	In Vigilia S. Matthiæ Apostoli (Vigil of St Matthias, Apostle)	Vigilia	vigil/fast	
+1570:0044	1570	02-24	S. Matthiæ Apostoli (St Matthias, Apostle)	Duplex	major	
+1570:0045	1570	03-07	S. Thomæ de Aquino Confessoris (St Thomas Aquinas, Confessor)	Duplex	major	
+1570:0046	1570	03-07	Ss. Perpetuæ et Felicitatis Martyrum (Sts Perpetua and Felicity, Martyrs)	Commemoratio	commemoration	
+1570:0047	1570	03-09	Ss. Quadraginta Martyrum (The Forty Holy Martyrs)	Semiduplex	middle	
+1570:0048	1570	03-12	S. Gregorii Papæ Confessoris et Ecclesiæ Doctoris (St Gregory, Pope, Confessor and Doctor)	Duplex	major	
+1570:0049	1570	03-19	S. Joseph Sponsi B. M. V. Confessoris (St Joseph, Spouse of the B.V.M., Confessor)	Duplex	major	
+1570:0050	1570	03-21	S. Benedicti Abbatis (St Benedict, Abbot)	Duplex	major	
+1570:0051	1570	03-25	In Annuntiatione Beatæ Mariæ Virginis (Annunciation of the Blessed Virgin Mary)	Duplex	major	
+1570:0052	1570	04-11	S. Leonis I Papæ Confessoris (St Leo I, Pope and Confessor)	Duplex	major	
+1570:0053	1570	04-14	Ss. Tiburtii, Valeriani et Maximi Martyrum (Sts Tiburtius, Valerian and Maximus, Martyrs)	Simplex	minor	
+1570:0054	1570	04-17	S. Aniceti Papæ et Martyris (St Anicetus, Pope and Martyr)	Simplex	minor	
+1570:0055	1570	04-22	Ss. Soteris et Caji Summorum Pontificum et Martyrum (Sts Soter and Caius, Popes and Martyrs)	Semiduplex	middle	
+1570:0056	1570	04-23	S. Georgii Martyris (St George, Martyr)	Semiduplex	middle	
+1570:0057	1570	04-25	S. Marci Evangelistæ (St Mark, Evangelist)	Duplex	major	
+1570:0058	1570	04-26	Ss. Cleti et Marcellini Summorum Pontificum et Martyrum (Sts Cletus and Marcellinus, Popes and Martyrs)	Semiduplex	middle	
+1570:0059	1570	04-28	S. Vitalis Martyris (St Vitalis, Martyr)	Simplex	minor	
+1570:0060	1570	05-01	Ss. Philippi et Jacobi Apostolorum (Sts Philip and James, Apostles)	Duplex	major	
+1570:0061	1570	05-02	S. Athanasii Episcopi Confessoris et Ecclesiæ Doctoris (St Athanasius, Bishop, Confessor and Doctor)	Duplex	major	
+1570:0062	1570	05-03	In Inventione Sanctæ Crucis (Finding of the Holy Cross)	Duplex	major	
+1570:0063	1570	05-03	Ss. Alexandri Papæ, Eventii et Theoduli Martyrum, ac Juvenalis Episcopi et Confessoris (Sts Alexander, Pope, Eventius and Theodulus, Martyrs, and Juvenal, Bishop and Confessor)	Commemoratio	commemoration	
+1570:0064	1570	05-04	S. Monicæ Viduæ (St Monica, Widow)	Simplex	minor	
+1570:0065	1570	05-06	S. Joannis Apostoli ante Portam Latinam (St John the Apostle before the Latin Gate)	Duplex	major	
+1570:0066	1570	05-08	In Apparitione S. Michaëlis Archangeli (Apparition of St Michael the Archangel)	Duplex	major	
+1570:0067	1570	05-09	S. Gregorii Nazianzeni Episcopi et Confessoris (St Gregory Nazianzen, Bishop and Confessor)	Duplex	major	
+1570:0068	1570	05-10	Ss. Gordiani et Epimachi Martyrum (Sts Gordian and Epimachus, Martyrs)	Simplex	minor	
+1570:0069	1570	05-12	Ss. Nerei, Achillei et Domitillæ Virginis, atque Pancratii Martyrum (Sts Nereus, Achilleus and Domitilla, Virgin, and Pancras, Martyrs)	Simplex	minor	
+1570:0070	1570	05-14	S. Bonifatii Martyris (St Boniface, Martyr)	Simplex	minor	
+1570:0071	1570	05-19	S. Pudentianæ Virginis (St Pudentiana, Virgin)	Simplex	minor	
+1570:0072	1570	05-25	S. Urbani Papæ et Martyris (St Urban, Pope and Martyr)	Simplex	minor	
+1570:0073	1570	05-26	S. Eleutherii Papæ et Martyris (St Eleutherius, Pope and Martyr)	Simplex	minor	
+1570:0074	1570	05-27	S. Joannis Papæ et Martyris (St John, Pope and Martyr)	Simplex	minor	
+1570:0075	1570	05-30	S. Felicis Papæ et Martyris (St Felix, Pope and Martyr)	Simplex	minor	
+1570:0076	1570	05-31	S. Petronillæ Virginis (St Petronilla, Virgin)	Simplex	minor	
+1570:0077	1570	06-02	Ss. Marcellini, Petri atque Erasmi Martyrum (Sts Marcellinus, Peter and Erasmus, Martyrs)	Simplex	minor	
+1570:0078	1570	06-09	Ss. Primi et Feliciani Martyrum (Sts Primus and Felician, Martyrs)	Simplex	minor	
+1570:0079	1570	06-11	S. Barnabæ Apostoli (St Barnabas, Apostle)	Duplex	major	
+1570:0080	1570	06-12	Ss. Basilidis, Cyrini, Naboris et Nazarii Martyrum (Sts Basilides, Cyrinus, Nabor and Nazarius, Martyrs)	Simplex	minor	
+1570:0081	1570	06-14	S. Basilii Magni Episcopi Confessoris et Ecclesiæ Doctoris (St Basil the Great, Bishop, Confessor and Doctor)	Duplex	major	
+1570:0082	1570	06-15	Ss. Viti, Modesti atque Crescentiæ Martyrum (Sts Vitus, Modestus and Crescentia, Martyrs)	Simplex	minor	
+1570:0083	1570	06-18	Ss. Marci et Marcelliani Martyrum (Sts Mark and Marcellian, Martyrs)	Simplex	minor	
+1570:0084	1570	06-19	Ss. Gervasii et Protasii Martyrum (Sts Gervase and Protase, Martyrs)	Simplex	minor	
+1570:0085	1570	06-20	S. Silverii Papæ et Martyris (St Silverius, Pope and Martyr)	Simplex	minor	
+1570:0086	1570	06-22	S. Paulini Episcopi et Confessoris (St Paulinus, Bishop and Confessor)	Simplex	minor	
+1570:0087	1570	06-23	In Vigilia S. Joannis Baptistæ (Vigil of St John the Baptist)	Vigilia	vigil/fast	
+1570:0088	1570	06-24	In Nativitate S. Joannis Baptistæ (Nativity of St John the Baptist)	Duplex	major	
+1570:0089	1570	06-25	Secunda die infra Octavam Nativitatis S. Joannis Baptistæ (Second day within the Octave of St John the Baptist)	Semiduplex	middle	
+1570:0090	1570	06-26	Ss. Joannis et Pauli Martyrum (Sts John and Paul, Martyrs)	Semiduplex	middle	
+1570:0091	1570	06-26	Tertia die infra Octavam Nativitatis S. Joannis Baptistæ (Third day within the Octave of St John the Baptist)	Commemoratio	commemoration	
+1570:0092	1570	06-27	Quarta die infra Octavam Nativitatis S. Joannis Baptistæ (Fourth day within the Octave of St John the Baptist)	Semiduplex	middle	
+1570:0093	1570	06-28	S. Leonis II Papæ et Confessoris (St Leo II, Pope and Confessor)	Semiduplex	middle	
+1570:0094	1570	06-28	In Vigilia Ss. Petri et Pauli Apostolorum (Vigil of Sts Peter and Paul, Apostles)	Commemoratio	commemoration	
+1570:0095	1570	06-28	Quinta die infra Octavam Nativitatis S. Joannis Baptistæ (Fifth day within the Octave of St John the Baptist)	Commemoratio	commemoration	
+1570:0096	1570	06-29	Ss. Apostolorum Petri et Pauli (Sts Peter and Paul, Apostles)	Duplex	major	
+1570:0097	1570	06-30	In Commemoratione S. Pauli Apostoli (Commemoration of St Paul, Apostle)	Duplex	major	
+1570:0098	1570	06-30	Septima die infra Octavam Nativitatis S. Joannis Baptistæ (Seventh day within the Octave of St John the Baptist)	Commemoratio	commemoration	
+1570:0099	1570	07-01	In Octava S. Joannis Baptistæ (Octave Day of St John the Baptist)	Duplex	major	
+1570:0100	1570	07-01	Tertia die infra Octavam Ss. Apostolorum Petri et Pauli (Third day within the Octave of Sts Peter and Paul)	Commemoratio	commemoration	
+1570:0101	1570	07-02	In Visitatione Beatæ Mariæ Virginis (Visitation of the Blessed Virgin Mary)	Duplex	major	
+1570:0102	1570	07-02	Quarta die infra Octavam Ss. Apostolorum Petri et Pauli (Fourth day within the Octave of Sts Peter and Paul)	Commemoratio	commemoration	
+1570:0103	1570	07-02	Ss. Processi et Martiniani Martyrum (Sts Processus and Martinian, Martyrs)	Commemoratio	commemoration	
+1570:0104	1570	07-03	Quinta die infra Octavam Ss. Apostolorum Petri et Pauli (Fifth day within the Octave of Sts Peter and Paul)	Semiduplex	middle	
+1570:0105	1570	07-04	Sexta die infra Octavam Ss. Apostolorum Petri et Pauli (Sixth day within the Octave of Sts Peter and Paul)	Semiduplex	middle	
+1570:0106	1570	07-05	Septima die infra Octavam Ss. Apostolorum Petri et Pauli (Seventh day within the Octave of Sts Peter and Paul)	Semiduplex	middle	
+1570:0107	1570	07-06	In Octava Ss. Apostolorum Petri et Pauli (Octave Day of Sts Peter and Paul)	Duplex	major	
+1570:0108	1570	07-10	Ss. Septem Fratrum Martyrum, ac Rufinæ et Secundæ Virginum et Martyrum (The Seven Holy Brothers, Martyrs, and Sts Rufina and Secunda, Virgins and Martyrs)	Semiduplex	middle	
+1570:0109	1570	07-11	S. Pii Papæ et Martyris (St Pius, Pope and Martyr)	Simplex	minor	
+1570:0110	1570	07-12	Ss. Naboris et Felicis Martyrum (Sts Nabor and Felix, Martyrs)	Simplex	minor	
+1570:0111	1570	07-13	S. Anacleti Papæ et Martyris (St Anacletus, Pope and Martyr)	Semiduplex	middle	
+1570:0112	1570	07-14	S. Bonaventuræ Episcopi Confessoris (St Bonaventure, Bishop and Confessor)	Semiduplex	middle	
+1570:0113	1570	07-17	S. Alexii Confessoris (St Alexius, Confessor)	Simplex	minor	
+1570:0114	1570	07-18	Ss. Symphorosæ et Septem Filiorum Martyrum (St Symphorosa and her Seven Sons, Martyrs)	Simplex	minor	
+1570:0115	1570	07-20	S. Margaritæ Virginis et Martyris (St Margaret, Virgin and Martyr)	Simplex	minor	
+1570:0116	1570	07-21	S. Praxedis Virginis (St Praxedes, Virgin)	Simplex	minor	
+1570:0117	1570	07-22	S. Mariæ Magdalenæ (St Mary Magdalene)	Duplex	major	
+1570:0118	1570	07-23	S. Apollinaris Episcopi et Martyris (St Apollinaris, Bishop and Martyr)	Semiduplex	middle	
+1570:0119	1570	07-24	In Vigilia S. Jacobi Apostoli (Vigil of St James, Apostle)	Vigilia	vigil/fast	
+1570:0120	1570	07-24	S. Christinæ Virginis et Martyris (St Christina, Virgin and Martyr)	Commemoratio	commemoration	
+1570:0121	1570	07-25	S. Jacobi Apostoli (St James, Apostle)	Duplex	major	
+1570:0122	1570	07-25	S. Christophori Martyris (St Christopher, Martyr)	Commemoratio	commemoration	
+1570:0123	1570	07-27	S. Pantaleonis Martyris (St Pantaleon, Martyr)	Simplex	minor	
+1570:0124	1570	07-28	Ss. Nazarii et Celsi Martyrum, Victoris Papæ et Martyris, ac Innocentii Papæ et Confessoris (Sts Nazarius and Celsus, Martyrs, Victor, Pope and Martyr, and Innocent, Pope and Confessor)	Semiduplex	middle	
+1570:0125	1570	07-29	S. Marthæ Virginis (St Martha, Virgin)	Semiduplex	middle	
+1570:0126	1570	07-29	Ss. Felicis, Simplicii, Faustini et Beatricis Martyrum (Sts Felix, Simplicius, Faustinus and Beatrice, Martyrs)	Commemoratio	commemoration	
+1570:0127	1570	07-30	Ss. Abdon et Sennen Martyrum (Sts Abdon and Sennen, Martyrs)	Simplex	minor	
+1570:0128	1570	08-01	S. Petri ad Vincula (St Peter's Chains)	Duplex	major	
+1570:0129	1570	08-01	Ss. Martyrum Machabæorum (The Holy Machabees, Martyrs)	Commemoratio	commemoration	
+1570:0130	1570	08-02	S. Stephani Papæ et Martyris (St Stephen, Pope and Martyr)	Simplex	minor	
+1570:0131	1570	08-03	In Inventione S. Stephani Protomartyris (Finding of St Stephen, Protomartyr)	Semiduplex	middle	
+1570:0132	1570	08-04	S. Dominici Confessoris (St Dominic, Confessor)	Duplex	major	
+1570:0133	1570	08-05	Sanctæ Mariæ ad Nives (Our Lady of the Snows)	Duplex	major	
+1570:0134	1570	08-06	In Transfiguratione Domini Nostri Jesu Christi (Transfiguration of Our Lord Jesus Christ)	Duplex	major	
+1570:0135	1570	08-06	Ss. Xysti Papæ, Felicissimi et Agapiti Martyrum (Sts Sixtus, Pope, Felicissimus and Agapitus, Martyrs)	Commemoratio	commemoration	
+1570:0136	1570	08-07	S. Donati Episcopi et Martyris (St Donatus, Bishop and Martyr)	Simplex	minor	
+1570:0137	1570	08-08	Ss. Cyriaci, Largi et Smaragdi Martyrum (Sts Cyriacus, Largus and Smaragdus, Martyrs)	Semiduplex	middle	
+1570:0138	1570	08-09	In Vigilia S. Laurentii Martyris (Vigil of St Laurence, Martyr)	Vigilia	vigil/fast	
+1570:0139	1570	08-09	S. Romani Martyris (St Romanus, Martyr)	Commemoratio	commemoration	
+1570:0140	1570	08-10	S. Laurentii Martyris (St Laurence, Martyr)	Duplex	major	
+1570:0141	1570	08-11	Secunda die infra Octavam S. Laurentii (Second day within the Octave of St Laurence)	Semiduplex	middle	
+1570:0142	1570	08-11	Ss. Tiburtii et Susannæ Virginis, Martyrum (Sts Tiburtius and Susanna, Virgin, Martyrs)	Commemoratio	commemoration	
+1570:0143	1570	08-12	Tertia die infra Octavam S. Laurentii (Third day within the Octave of St Laurence)	Semiduplex	middle	
+1570:0144	1570	08-12	S. Claræ Virginis (St Clare, Virgin)	Commemoratio	commemoration	
+1570:0145	1570	08-13	Quarta die infra Octavam S. Laurentii (Fourth day within the Octave of St Laurence)	Semiduplex	middle	
+1570:0146	1570	08-13	Ss. Hippolyti et Cassiani Martyrum (Sts Hippolytus and Cassian, Martyrs)	Commemoratio	commemoration	
+1570:0147	1570	08-14	Quinta die infra Octavam S. Laurentii (Fifth day within the Octave of St Laurence)	Semiduplex	middle	
+1570:0148	1570	08-14	In Vigilia Assumptionis Beatæ Mariæ Virginis (Vigil of the Assumption of the B.V.M.)	Commemoratio	commemoration	
+1570:0149	1570	08-14	S. Eusebii Confessoris (St Eusebius, Confessor)	Commemoratio	commemoration	
+1570:0150	1570	08-15	In Assumptione Beatæ Mariæ Virginis (Assumption of the Blessed Virgin Mary)	Duplex	major	
+1570:0151	1570	08-16	Secunda die infra Octavam Assumptionis B. M. V. (Second day within the Octave of the Assumption)	Semiduplex	middle	
+1570:0152	1570	08-16	Septima die infra Octavam S. Laurentii (Seventh day within the Octave of St Laurence)	Commemoratio	commemoration	
+1570:0153	1570	08-17	In Octava S. Laurentii Martyris (Octave Day of St Laurence, Martyr)	Duplex	major	
+1570:0154	1570	08-17	Tertia die infra Octavam Assumptionis B. M. V. (Third day within the Octave of the Assumption)	Commemoratio	commemoration	
+1570:0155	1570	08-18	Quarta die infra Octavam Assumptionis B. M. V. (Fourth day within the Octave of the Assumption)	Semiduplex	middle	
+1570:0156	1570	08-18	S. Agapiti Martyris (St Agapitus, Martyr)	Commemoratio	commemoration	
+1570:0157	1570	08-19	Quinta die infra Octavam Assumptionis B. M. V. (Fifth day within the Octave of the Assumption)	Semiduplex	middle	
+1570:0158	1570	08-20	S. Bernardi Abbatis (St Bernard, Abbot)	Duplex	major	
+1570:0159	1570	08-20	Sexta die infra Octavam Assumptionis B. M. V. (Sixth day within the Octave of the Assumption)	Commemoratio	commemoration	
+1570:0160	1570	08-21	Septima die infra Octavam Assumptionis B. M. V. (Seventh day within the Octave of the Assumption)	Semiduplex	middle	
+1570:0161	1570	08-22	In Octava Assumptionis Beatæ Mariæ Virginis (Octave Day of the Assumption of the B.V.M.)	Duplex	major	
+1570:0162	1570	08-22	Ss. Timothei, Hippolyti et Symphoriani Martyrum (Sts Timothy, Hippolytus and Symphorian, Martyrs)	Commemoratio	commemoration	
+1570:0163	1570	08-23	In Vigilia S. Bartholomæi Apostoli (Vigil of St Bartholomew, Apostle)	Vigilia	vigil/fast	
+1570:0164	1570	08-24	S. Bartholomæi Apostoli (St Bartholomew, Apostle)	Duplex	major	
+1570:0165	1570	08-25	S. Ludovici Regis Franciæ Confessoris (St Louis, King of France, Confessor)	Simplex	minor	
+1570:0166	1570	08-26	S. Zephyrini Papæ et Martyris (St Zephyrinus, Pope and Martyr)	Simplex	minor	
+1570:0167	1570	08-28	S. Augustini Episcopi Confessoris et Ecclesiæ Doctoris (St Augustine, Bishop, Confessor and Doctor)	Duplex	major	
+1570:0168	1570	08-28	S. Hermetis Martyris (St Hermes, Martyr)	Commemoratio	commemoration	
+1570:0169	1570	08-29	In Decollatione S. Joannis Baptistæ (Beheading of St John the Baptist)	Duplex	major	
+1570:0170	1570	08-29	S. Sabinæ Martyris (St Sabina, Martyr)	Commemoratio	commemoration	
+1570:0171	1570	08-30	Ss. Felicis et Adaucti Martyrum (Sts Felix and Adauctus, Martyrs)	Simplex	minor	
+1570:0172	1570	09-01	S. Ægidii Abbatis (St Giles, Abbot)	Simplex	minor	
+1570:0173	1570	09-01	Ss. Duodecim Fratrum Martyrum (The Twelve Holy Brothers, Martyrs)	Commemoratio	commemoration	
+1570:0174	1570	09-08	In Nativitate Beatæ Mariæ Virginis (Nativity of the Blessed Virgin Mary)	Duplex	major	
+1570:0175	1570	09-08	S. Hadriani Martyris (St Adrian, Martyr)	Commemoratio	commemoration	
+1570:0176	1570	09-09	Secunda die infra Octavam Nativitatis B. M. V. (Second day within the Octave of the Nativity of the B.V.M.)	Semiduplex	middle	
+1570:0177	1570	09-09	S. Gorgonii Martyris (St Gorgonius, Martyr)	Commemoratio	commemoration	
+1570:0178	1570	09-10	Tertia die infra Octavam Nativitatis B. M. V. (Third day within the Octave of the Nativity of the B.V.M.)	Semiduplex	middle	
+1570:0179	1570	09-11	Quarta die infra Octavam Nativitatis B. M. V. (Fourth day within the Octave of the Nativity of the B.V.M.)	Semiduplex	middle	
+1570:0180	1570	09-11	Ss. Proti et Hyacinthi Martyrum (Sts Protus and Hyacinth, Martyrs)	Commemoratio	commemoration	
+1570:0181	1570	09-12	Quinta die infra Octavam Nativitatis B. M. V. (Fifth day within the Octave of the Nativity of the B.V.M.)	Semiduplex	middle	
+1570:0182	1570	09-13	Sexta die infra Octavam Nativitatis B. M. V. (Sixth day within the Octave of the Nativity of the B.V.M.)	Semiduplex	middle	
+1570:0183	1570	09-14	In Exaltatione Sanctæ Crucis (Exaltation of the Holy Cross)	Duplex	major	
+1570:0184	1570	09-14	Septima die infra Octavam Nativitatis B. M. V. (Seventh day within the Octave of the Nativity of the B.V.M.)	Commemoratio	commemoration	
+1570:0185	1570	09-15	In Octava Nativitatis Beatæ Mariæ Virginis (Octave Day of the Nativity of the B.V.M.)	Duplex	major	
+1570:0186	1570	09-15	S. Nicomedis Martyris (St Nicomedes, Martyr)	Commemoratio	commemoration	
+1570:0187	1570	09-16	Ss. Cornelii Papæ et Cypriani Episcopi, Martyrum (Sts Cornelius, Pope, and Cyprian, Bishop, Martyrs)	Semiduplex	middle	
+1570:0188	1570	09-16	Ss. Euphemiæ, Luciæ et Geminiani Martyrum (Sts Euphemia, Lucy and Geminianus, Martyrs)	Commemoratio	commemoration	
+1570:0189	1570	09-20	In Vigilia S. Matthæi Apostoli (Vigil of St Matthew, Apostle)	Vigilia	vigil/fast	
+1570:0190	1570	09-20	Ss. Eustachii et Sociorum Martyrum (Sts Eustace and Companions, Martyrs)	Commemoratio	commemoration	
+1570:0191	1570	09-21	S. Matthæi Apostoli et Evangelistæ (St Matthew, Apostle and Evangelist)	Duplex	major	
+1570:0192	1570	09-22	Ss. Mauritii et Sociorum Martyrum (Sts Maurice and Companions, Martyrs)	Simplex	minor	
+1570:0193	1570	09-23	S. Lini Papæ et Martyris (St Linus, Pope and Martyr)	Semiduplex	middle	
+1570:0194	1570	09-23	S. Theclæ Virginis et Martyris (St Thecla, Virgin and Martyr)	Commemoratio	commemoration	
+1570:0195	1570	09-26	Ss. Cypriani et Justinæ Martyrum (Sts Cyprian and Justina, Martyrs)	Simplex	minor	
+1570:0196	1570	09-27	Ss. Cosmæ et Damiani Martyrum (Sts Cosmas and Damian, Martyrs)	Semiduplex	middle	
+1570:0197	1570	09-29	In Dedicatione S. Michaëlis Archangeli (Dedication of St Michael the Archangel)	Duplex	major	
+1570:0198	1570	09-30	S. Hieronymi Presbyteri Confessoris et Ecclesiæ Doctoris (St Jerome, Priest, Confessor and Doctor)	Duplex	major	
+1570:0199	1570	10-01	S. Remigii Episcopi et Confessoris (St Remigius, Bishop and Confessor)	Simplex	minor	
+1570:0200	1570	10-04	S. Francisci Confessoris (St Francis, Confessor)	Duplex	major	
+1570:0201	1570	10-07	S. Marci Papæ et Confessoris (St Mark, Pope and Confessor)	Simplex	minor	
+1570:0202	1570	10-07	Ss. Sergii, Bacchi, Marcelli et Apulei Martyrum (Sts Sergius, Bacchus, Marcellus and Apuleius, Martyrs)	Commemoratio	commemoration	
+1570:0203	1570	10-09	Ss. Dionysii Episcopi, Rustici et Eleutherii Martyrum (Sts Denis, Bishop, Rusticus and Eleutherius, Martyrs)	Semiduplex	middle	
+1570:0204	1570	10-14	S. Callisti Papæ et Martyris (St Callistus, Pope and Martyr)	Semiduplex	middle	
+1570:0205	1570	10-18	S. Lucæ Evangelistæ (St Luke, Evangelist)	Duplex	major	
+1570:0206	1570	10-21	S. Hilarionis Abbatis (St Hilarion, Abbot)	Simplex	minor	
+1570:0207	1570	10-21	Ss. Ursulæ et Sociarum Virginum et Martyrum (Sts Ursula and Companions, Virgins and Martyrs)	Commemoratio	commemoration	
+1570:0208	1570	10-25	Ss. Chrysanthi et Dariæ Martyrum (Sts Chrysanthus and Daria, Martyrs)	Simplex	minor	
+1570:0209	1570	10-26	S. Evaristi Papæ et Martyris (St Evaristus, Pope and Martyr)	Simplex	minor	
+1570:0210	1570	10-27	In Vigilia Ss. Simonis et Judæ Apostolorum (Vigil of Sts Simon and Jude, Apostles)	Vigilia	vigil/fast	
+1570:0211	1570	10-28	Ss. Simonis et Judæ Apostolorum (Sts Simon and Jude, Apostles)	Duplex	major	
+1570:0212	1570	10-31	In Vigilia Omnium Sanctorum (Vigil of All Saints)	Vigilia	vigil/fast	
+1570:0213	1570	11-01	Omnium Sanctorum (All Saints)	Duplex	major	
+1570:0214	1570	11-01	S. Cæsarii Martyris (St Caesarius, Martyr) (?)	Commemoratio	commemoration	?
+1570:0215	1570	11-02	Secunda die infra Octavam Omnium Sanctorum (Second day within the Octave of All Saints)	Semiduplex	middle	
+1570:0216	1570	11-02	In Commemoratione Omnium Fidelium Defunctorum (Commemoration of All the Faithful Departed) (?)	Duplex	major	?
+1570:0217	1570	11-03	Tertia die infra Octavam Omnium Sanctorum (Third day within the Octave of All Saints)	Semiduplex	middle	
+1570:0218	1570	11-04	Quarta die infra Octavam Omnium Sanctorum (Fourth day within the Octave of All Saints)	Semiduplex	middle	
+1570:0219	1570	11-04	Ss. Vitalis et Agricolæ Martyrum (Sts Vitalis and Agricola, Martyrs)	Commemoratio	commemoration	
+1570:0220	1570	11-05	Quinta die infra Octavam Omnium Sanctorum (Fifth day within the Octave of All Saints)	Semiduplex	middle	
+1570:0221	1570	11-06	Sexta die infra Octavam Omnium Sanctorum (Sixth day within the Octave of All Saints)	Semiduplex	middle	
+1570:0222	1570	11-07	Septima die infra Octavam Omnium Sanctorum (Seventh day within the Octave of All Saints)	Semiduplex	middle	
+1570:0223	1570	11-08	In Octava Omnium Sanctorum (Octave Day of All Saints)	Duplex	major	
+1570:0224	1570	11-08	Ss. Quatuor Coronatorum Martyrum (The Four Crowned Martyrs)	Commemoratio	commemoration	
+1570:0225	1570	11-09	In Dedicatione Basilicæ Ss. Salvatoris (Dedication of the Basilica of the Most Holy Saviour)	Duplex	major	
+1570:0226	1570	11-09	S. Theodori Martyris (St Theodore, Martyr)	Commemoratio	commemoration	
+1570:0227	1570	11-10	Ss. Tryphonis, Respicii et Nymphæ Virginis, Martyrum (Sts Tryphon, Respicius and Nympha, Virgin, Martyrs)	Simplex	minor	
+1570:0228	1570	11-11	S. Martini Episcopi et Confessoris (St Martin, Bishop and Confessor)	Duplex	major	
+1570:0229	1570	11-11	S. Mennæ Martyris (St Menas, Martyr)	Commemoratio	commemoration	
+1570:0230	1570	11-12	S. Martini Papæ et Martyris (St Martin, Pope and Martyr)	Semiduplex	middle	
+1570:0231	1570	11-17	S. Gregorii Thaumaturgi Episcopi et Confessoris (St Gregory Thaumaturgus, Bishop and Confessor)	Simplex	minor	
+1570:0232	1570	11-18	In Dedicatione Basilicarum Ss. Apostolorum Petri et Pauli (Dedication of the Basilicas of Sts Peter and Paul)	Duplex	major	
+1570:0233	1570	11-19	S. Pontiani Papæ et Martyris (St Pontian, Pope and Martyr)	Simplex	minor	
+1570:0234	1570	11-22	S. Cæciliæ Virginis et Martyris (St Cecilia, Virgin and Martyr)	Semiduplex	middle	
+1570:0235	1570	11-23	S. Clementis Papæ et Martyris (St Clement, Pope and Martyr)	Semiduplex	middle	
+1570:0236	1570	11-23	S. Felicitatis Martyris (St Felicity, Martyr)	Commemoratio	commemoration	
+1570:0237	1570	11-24	S. Chrysogoni Martyris (St Chrysogonus, Martyr)	Simplex	minor	
+1570:0238	1570	11-25	S. Catharinæ Virginis et Martyris (St Catherine, Virgin and Martyr)	Duplex	major	
+1570:0239	1570	11-26	S. Petri Alexandrini Episcopi et Martyris (St Peter of Alexandria, Bishop and Martyr)	Simplex	minor	
+1570:0240	1570	11-29	In Vigilia S. Andreæ Apostoli (Vigil of St Andrew, Apostle)	Vigilia	vigil/fast	
+1570:0241	1570	11-29	S. Saturnini Martyris (St Saturninus, Martyr)	Commemoratio	commemoration	
+1570:0242	1570	11-30	S. Andreæ Apostoli (St Andrew, Apostle)	Duplex	major	
+1570:0243	1570	12-02	S. Bibianæ Virginis et Martyris (St Bibiana, Virgin and Martyr)	Simplex	minor	
+1570:0244	1570	12-04	S. Barbaræ Virginis et Martyris (St Barbara, Virgin and Martyr)	Commemoratio	commemoration	
+1570:0245	1570	12-05	S. Sabbæ Abbatis (St Sabbas, Abbot)	Commemoratio	commemoration	
+1570:0246	1570	12-06	S. Nicolai Episcopi et Confessoris (St Nicholas, Bishop and Confessor)	Semiduplex	middle	
+1570:0247	1570	12-07	S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris (St Ambrose, Bishop, Confessor and Doctor)	Duplex	major	
+1570:0248	1570	12-08	In Conceptione Beatæ Mariæ Virginis (Conception of the Blessed Virgin Mary)	Duplex	major	
+1570:0249	1570	12-10	S. Melchiadis Papæ et Martyris (St Melchiades, Pope and Martyr)	Commemoratio	commemoration	
+1570:0250	1570	12-11	S. Damasi Papæ et Confessoris (St Damasus, Pope and Confessor)	Semiduplex	middle	
+1570:0251	1570	12-13	S. Luciæ Virginis et Martyris (St Lucy, Virgin and Martyr)	Duplex	major	
+1570:0252	1570	12-20	In Vigilia S. Thomæ Apostoli (Vigil of St Thomas, Apostle)	Vigilia	vigil/fast	
+1570:0253	1570	12-21	S. Thomæ Apostoli (St Thomas, Apostle)	Duplex	major	
+1570:0254	1570	12-24	In Vigilia Nativitatis Domini (Vigil of the Nativity of the Lord) (?)	Duplex	major	?
+1570:0255	1570	12-25	In Nativitate Domini (Nativity of the Lord)	Duplex	major	
+1570:0256	1570	12-26	S. Stephani Protomartyris (St Stephen, Protomartyr)	Duplex	major	
+1570:0257	1570	12-27	S. Joannis Apostoli et Evangelistæ (St John, Apostle and Evangelist)	Duplex	major	
+1570:0258	1570	12-28	Ss. Innocentium (The Holy Innocents)	Duplex	major	
+1570:0259	1570	12-29	S. Thomæ Episcopi et Martyris (St Thomas of Canterbury, Bishop and Martyr)	Semiduplex	middle	
+1570:0260	1570	12-30	De Octava Nativitatis Domini (Of the Octave of the Nativity) (?)	Semiduplex	middle	?
+1570:0261	1570	12-31	S. Silvestri Papæ et Confessoris (St Sylvester, Pope and Confessor)	Duplex	major	
+humbert:0262	humbert	01-01	Circumcisio domini (Circumcision of the Lord)	Duplex	major	
+humbert:0263	humbert	01-02	Octava sancti Stephani (Octave of St Stephen)	no rank given	unranked	
+humbert:0264	humbert	01-03	Octava sancti Johannis (Octave of St John)	no rank given	unranked	
+humbert:0265	humbert	01-04	Octava sanctorum Innocentum (Octave of the Holy Innocents)	no rank given	unranked	
+humbert:0266	humbert	01-06	Epiphania domini (Epiphany of the Lord)	Totum duplex	major	
+humbert:0267	humbert	01-10	Pauli heremite (Paul the Hermit)	Memoria	commemoration	
+humbert:0268	humbert	01-13	Octava Epiphanie (Octave of the Epiphany)	Simplex	middle	
+humbert:0269	humbert	01-13	Hilarii et Remigii episcoporum (Hilary and Remigius, bishops)	Memoria	commemoration	
+humbert:0270	humbert	01-14	Felicis presbyteri et confessoris (Felix, priest and confessor)	III lectiones	minor	
+humbert:0271	humbert	01-15	Mauri abbatis (Maurus, abbot)	III lectiones	minor	
+humbert:0272	humbert	01-16	Marcelli pape et martyris (Marcellus, pope and martyr)	III lectiones	minor	
+humbert:0273	humbert	01-17	Antonii abbatis (Anthony, abbot)	III lectiones	minor	
+humbert:0274	humbert	01-18	Prisce virginis et martyris (Prisca, virgin and martyr)	III lectiones	minor	
+humbert:0275	humbert	01-20	Fabiani et Sebastiani martyrum (Fabian and Sebastian, martyrs)	Simplex	middle	
+humbert:0276	humbert	01-21	Agnetis virginis et martyris (Agnes, virgin and martyr)	Simplex	middle	
+humbert:0277	humbert	01-22	Vincentii martyris (Vincent, martyr)	Semiduplex	middle	
+humbert:0278	humbert	01-23	Emerentiane virginis et martyris (Emerentiana, virgin and martyr)	Memoria	commemoration	
+humbert:0279	humbert	01-25	Conversio sancti Pauli (Conversion of St Paul)	Semiduplex	middle	
+humbert:0280	humbert	01-27	Juliani episcopi et confessoris (Julian, bishop and confessor)	Memoria	commemoration	
+humbert:0281	humbert	01-28	"Agnetis secundo (St Agnes ""for the second time"")"	III lectiones	minor	
+humbert:0282	humbert	02-01	Ignatii episcopi et martyris (Ignatius, bishop and martyr)	Memoria	commemoration	
+humbert:0283	humbert	02-02	Purificatio sancte Marie virginis (Purification of the Virgin St Mary)	Totum duplex	major	
+humbert:0284	humbert	02-03	Blasii episcopi et martyris (Blaise, bishop and martyr)	III lectiones	minor	
+humbert:0285	humbert	02-04	Anniversarium patrum et matrum (Anniversary of the fathers and mothers [of the friars])	no rank given	unranked	
+humbert:0286	humbert	02-05	Agathe virginis et martyris (Agatha, virgin and martyr)	Simplex	middle	
+humbert:0287	humbert	02-06	Vedasti et Amandi episcoporum (Vaast and Amand, bishops)	Memoria	commemoration	
+humbert:0288	humbert	02-10	Scholastice virginis (Scholastica, virgin)	Memoria	commemoration	
+humbert:0289	humbert	02-14	Valentini martyris (Valentine, martyr)	III lectiones	minor	
+humbert:0290	humbert	02-22	Cathedra sancti Petri (Chair of St Peter)	Simplex	middle	
+humbert:0291	humbert	02-24	Mathie apostoli (Matthias, apostle)	Semiduplex	middle	
+humbert:0292	humbert	03-01	Albini episcopi et confessoris (Albinus, bishop and confessor)	Memoria	commemoration	
+humbert:0293	humbert	03-12	Gregorii pape et confessoris (Gregory, pope and confessor)	Simplex	middle	
+humbert:0294	humbert	03-21	Benedicti abbatis (Benedict, abbot)	Simplex	middle	
+humbert:0295	humbert	03-25	Annunciatio dominica (Annunciation of the Lord)	Totum duplex	major	
+humbert:0296	humbert	04-04	Ambrosii episcopi et confessoris (Ambrose, bishop and confessor)	Simplex	middle	
+humbert:0297	humbert	04-14	Tyburtii, Valeriani et Maximi martyrum (Tiburtius, Valerian and Maximus, martyrs)	III lectiones	minor	
+humbert:0298	humbert	04-23	Georgii martyris (George, martyr)	Simplex	middle	
+humbert:0299	humbert	04-25	Marci evangeliste (Mark, evangelist)	Semiduplex	middle	
+humbert:0300	humbert	04-28	Vitalis martyris (Vitalis, martyr)	III lectiones	minor	
+humbert:0301	humbert	04-29	Beati Petri martyris de ordine Praedicatorum (Blessed Peter Martyr of the Order of Preachers)	Totum duplex	major	
+humbert:0302	humbert	05-01	Philippi et Iacobi apostolorum (Philip and James, apostles)	Semiduplex	middle	
+humbert:0303	humbert	05-03	Inventio sancte Crucis (Finding of the Holy Cross)	Semiduplex	middle	
+humbert:0304	humbert	05-03	Alexandri, Eventii et Theodoli martyrum (Alexander, Eventius and Theodulus, martyrs)	Memoria	commemoration	
+humbert:0305	humbert	05-04	Festum Corone Domini (Feast of the Crown [of Thorns] of the Lord)	Simplex	middle	
+humbert:0306	humbert	05-06	Johannis ante portam Latinam (John before the Latin Gate)	Semiduplex	middle	
+humbert:0307	humbert	05-10	Gordiani et Epimachi martyrum (Gordian and Epimachus, martyrs)	III lectiones	minor	
+humbert:0308	humbert	05-12	Nerei, Achillei et Pancratii martyrum (Nereus, Achilleus and Pancras, martyrs)	III lectiones	minor	
+humbert:0309	humbert	05-19	Potentiane virginis (Potentiana [Pudentiana], virgin)	Memoria	commemoration	
+humbert:0310	humbert	05-23	Translatio beati Dominici (Translation of Blessed Dominic)	Totum duplex	major	
+humbert:0311	humbert	05-25	Urbani pape et martyris (Urban, pope and martyr)	III lectiones	minor	
+humbert:0312	humbert	05-31	Petronille virginis (Petronilla, virgin)	Memoria	commemoration	
+humbert:0313	humbert	06-02	Marcellini et Petri martyrum (Marcellinus and Peter, martyrs)	III lectiones	minor	
+humbert:0314	humbert	06-08	Medardi episcopi et confessoris (Medard, bishop and confessor)	Memoria	commemoration	
+humbert:0315	humbert	06-09	Primi et Feliciani martyrum (Primus and Felician, martyrs)	III lectiones	minor	
+humbert:0316	humbert	06-11	Barnabe apostoli (Barnabas, apostle)	Semiduplex	middle	
+humbert:0317	humbert	06-12	Basilidis, Cyrini, Naboris et Nazarii martyrum (Basilides, Cyrinus, Nabor and Nazarius, martyrs)	III lectiones	minor	
+humbert:0318	humbert	06-15	Viti et Modesti martyrum (Vitus and Modestus, martyrs)	Memoria	commemoration	
+humbert:0319	humbert	06-16	Quirici et Julitte martyrum (Quiricus and Julitta, martyrs)	Memoria	commemoration	
+humbert:0320	humbert	06-18	Marci et Marcelliani martyrum (Mark and Marcellian, martyrs)	III lectiones	minor	
+humbert:0321	humbert	06-19	Gervasii et Prothasii martyrum (Gervase and Protase, martyrs)	Simplex	middle	
+humbert:0322	humbert	06-23	Vigilia (Vigil of Nativity of St John the Baptist)	Vigilia	vigil/fast	
+humbert:0323	humbert	06-24	Nativitas sancti Johannis Baptiste (Nativity of St John the Baptist)	Duplex	major	
+humbert:0324	humbert	06-26	Johannis et Pauli martyrum (John and Paul, martyrs)	Simplex	middle	
+humbert:0325	humbert	06-28	Leonis pape et confessoris (Leo, pope and confessor)	Memoria	commemoration	
+humbert:0326	humbert	06-28	Vigilia (Vigil of SS Peter and Paul)	Vigilia	vigil/fast	
+humbert:0327	humbert	06-29	Apostolorum Petri et Pauli (Apostles Peter and Paul)	Duplex	major	
+humbert:0328	humbert	06-30	Commemoratio sancti Pauli (Commemoration of St Paul)	Semiduplex	middle	
+humbert:0329	humbert	07-01	Octava sancti Johannis Baptiste (Octave of St John the Baptist)	Simplex	middle	
+humbert:0330	humbert	07-02	Processi et Martiniani martyrum (Processus and Martinian, martyrs)	Memoria	commemoration	
+humbert:0331	humbert	07-06	Octava apostolorum Petri et Pauli (Octave of the Apostles Peter and Paul)	Simplex	middle	
+humbert:0332	humbert	07-10	Septem fratrum (The Seven Brothers)	III lectiones	minor	
+humbert:0333	humbert	07-20	Margarete virginis et martyris (Margaret, virgin and martyr)	Simplex	middle	
+humbert:0334	humbert	07-21	Praxedis virginis (Praxedes, virgin)	III lectiones	minor	
+humbert:0335	humbert	07-22	Marie Magdalene (Mary Magdalene)	Semiduplex	middle	
+humbert:0336	humbert	07-23	Apollinaris episcopi et martyris (Apollinaris, bishop and martyr)	III lectiones	minor	
+humbert:0337	humbert	07-24	Christine virginis et martyris (Christina, virgin and martyr)	Memoria	commemoration	
+humbert:0338	humbert	07-25	Iacobi apostoli (James, apostle)	Semiduplex	middle	
+humbert:0339	humbert	07-25	Cristofori et Cucufatis martyrum (Christopher and Cucufas, martyrs)	Memoria	commemoration	
+humbert:0340	humbert	07-28	Nazarii, Celsi et Pantaleonis martyrum (Nazarius, Celsus and Pantaleon, martyrs)	III lectiones	minor	
+humbert:0341	humbert	07-29	Felicis, Simplicii, Faustini et Beatricis martyrum (Felix, Simplicius, Faustinus and Beatrice, martyrs)	III lectiones	minor	
+humbert:0342	humbert	07-30	Abdon et Sennen martyrum (Abdon and Sennen, martyrs)	III lectiones	minor	
+humbert:0343	humbert	07-31	Germani episcopi et confessoris (Germanus [of Auxerre], bishop and confessor)	III lectiones	minor	
+humbert:0344	humbert	08-01	Ad vincula sancti Petri (St Peter's Chains)	Simplex	middle	
+humbert:0345	humbert	08-01	Sanctorum Machabeorum martyrum (Holy Maccabees, martyrs)	Memoria	commemoration	
+humbert:0346	humbert	08-02	Stephani pape et martyris (Stephen, pope and martyr)	III lectiones	minor	
+humbert:0347	humbert	08-03	Inventio sancti Stephani (Finding of the body of St Stephen)	Simplex	middle	
+humbert:0348	humbert	08-05	Beati Dominici confessoris (Blessed Dominic, confessor)	Totum duplex	major	
+humbert:0349	humbert	08-06	Sixti pape, Felicissimi et Agapiti martyrum (Pope Sixtus, Felicissimus and Agapitus, martyrs)	Memoria	commemoration	
+humbert:0350	humbert	08-07	Donati episcopi et martyris (Donatus, bishop and martyr)	Memoria	commemoration	
+humbert:0351	humbert	08-08	Cyriaci sociorumque eius martyrum (Cyriacus and his companions, martyrs)	Memoria	commemoration	
+humbert:0352	humbert	08-09	Vigilia (Vigil of St Lawrence)	Vigilia	vigil/fast	
+humbert:0353	humbert	08-10	Laurentii martyris (Lawrence, martyr)	Semiduplex	middle	
+humbert:0354	humbert	08-11	Tiburtii martyris (Tiburtius, martyr)	Memoria	commemoration	
+humbert:0355	humbert	08-12	Octava sancti Dominici (Octave of St Dominic)	Simplex	middle	
+humbert:0356	humbert	08-13	Hippolyti sociorumque eius (Hippolytus and his companions)	Simplex	middle	
+humbert:0357	humbert	08-14	Eusebii presbyteri et confessoris (Eusebius, priest and confessor)	Memoria	commemoration	
+humbert:0358	humbert	08-14	Vigilia (Vigil of the Assumption)	Vigilia	vigil/fast	
+humbert:0359	humbert	08-15	Assumptio beate Marie virginis (Assumption of the Blessed Virgin Mary)	Totum duplex	major	
+humbert:0360	humbert	08-17	Octava sancti Laurentii (Octave of St Lawrence)	Simplex	middle	
+humbert:0361	humbert	08-18	Agapiti martyris (Agapitus, martyr)	Memoria	commemoration	
+humbert:0362	humbert	08-20	Bernardi abbatis (Bernard, abbot)	Simplex	middle	
+humbert:0363	humbert	08-22	Octava sancte Marie (Octave of St Mary [the Assumption])	Simplex	middle	
+humbert:0364	humbert	08-22	Timothei et Symphoriani martyrum (Timothy and Symphorian, martyrs)	Memoria	commemoration	
+humbert:0365	humbert	08-24	Bartholomei apostoli (Bartholomew, apostle)	Semiduplex	middle	
+humbert:0366	humbert	08-27	Rufi martyris (Rufus, martyr)	Memoria	commemoration	
+humbert:0367	humbert	08-28	Augustini episcopi et confessoris (Augustine, bishop and confessor)	Totum duplex	major	
+humbert:0368	humbert	08-29	Decollatio sancti Johannis Baptiste (Beheading of St John the Baptist)	Simplex	middle	
+humbert:0369	humbert	08-29	Sabine martyris (Sabina, martyr)	Memoria	commemoration	
+humbert:0370	humbert	08-30	Felicis et Adaucti martyrum (Felix and Adauctus, martyrs)	Memoria	commemoration	
+humbert:0371	humbert	09-01	Egidii abbatis (Giles, abbot)	Memoria	commemoration	
+humbert:0372	humbert	09-04	Octava sancti Augustini (Octave of St Augustine)	Simplex	middle	
+humbert:0373	humbert	09-04	Marcelli martyris (Marcellus, martyr)	Memoria	commemoration	
+humbert:0374	humbert	09-05	Anniversarium familiarium et benefactorum ordinis nostri (Anniversary of the familiares and benefactors of our Order)	no rank given	unranked	
+humbert:0375	humbert	09-08	Nativitas sancte Marie virginis (Nativity of the Virgin St Mary)	Totum duplex	major	
+humbert:0376	humbert	09-09	Gorgonii martyris (Gorgonius, martyr)	Memoria	commemoration	
+humbert:0377	humbert	09-11	Prothi et Iacinthi martyrum (Protus and Hyacinth, martyrs)	Memoria	commemoration	
+humbert:0378	humbert	09-14	Exaltatio sancte Crucis (Exaltation of the Holy Cross)	Semiduplex	middle	
+humbert:0379	humbert	09-14	Cornelii et Cipriani martyrum (Cornelius and Cyprian, martyrs)	Memoria	commemoration	
+humbert:0380	humbert	09-15	Octava sancte Marie (Octave of St Mary [the Nativity])	Simplex	middle	
+humbert:0381	humbert	09-15	Nicomedis martyris (Nicomedes, martyr)	Memoria	commemoration	
+humbert:0382	humbert	09-16	Eufemie virginis et martyris (Euphemia, virgin and martyr)	III lectiones	minor	
+humbert:0383	humbert	09-17	Lamberti episcopi et martyris (Lambert, bishop and martyr)	Memoria	commemoration	
+humbert:0384	humbert	09-20	Vigilia (Vigil of St Matthew)	Vigilia	vigil/fast	
+humbert:0385	humbert	09-21	Mathei apostoli et evangeliste (Matthew, apostle and evangelist)	Semiduplex	middle	
+humbert:0386	humbert	09-22	Mauritii sociorumque eius martyrum (Maurice and his companions, martyrs)	Simplex	middle	
+humbert:0387	humbert	09-27	Cosme et Damiani martyrum (Cosmas and Damian, martyrs)	Simplex	middle	
+humbert:0388	humbert	09-29	Michaelis archangeli (Michael the Archangel)	Duplex	major	
+humbert:0389	humbert	09-30	Iheronimi presbyteri et confessoris (Jerome, priest and confessor)	Simplex	middle	
+humbert:0390	humbert	10-01	Remigii episcopi et confessoris (Remigius, bishop and confessor)	III lectiones	minor	
+humbert:0391	humbert	10-02	Leodegarii episcopi et martyris (Leodegar, bishop and martyr)	Memoria	commemoration	
+humbert:0392	humbert	10-04	Francisci confessoris (Francis, confessor)	Simplex	middle	
+humbert:0393	humbert	10-07	Marci pape et confessoris (Mark, pope and confessor)	III lectiones	minor	
+humbert:0394	humbert	10-07	Sergii et Bacchi, Marcelli et Apuleii martyrum (Sergius and Bacchus, Marcellus and Apuleius, martyrs)	Memoria	commemoration	
+humbert:0395	humbert	10-09	Dionisii sociorumque eius martyrum (Denis and his companions, martyrs)	Simplex	middle	
+humbert:0396	humbert	10-10	Anniversarium omnium fratrum ordinis nostri (Anniversary of all the brethren of our Order)	no rank given	unranked	
+humbert:0397	humbert	10-14	Calixti pape et martyris (Callistus, pope and martyr)	Memoria	commemoration	
+humbert:0398	humbert	10-18	Luce evangeliste (Luke, evangelist)	Semiduplex	middle	
+humbert:0399	humbert	10-21	Undecim milium virginum et martyrum (Eleven Thousand Virgins and Martyrs)	Memoria	commemoration	
+humbert:0400	humbert	10-25	Crispini et Crispiniani martyrum (Crispin and Crispinian, martyrs)	Memoria	commemoration	
+humbert:0401	humbert	10-27	Vigilia (Vigil of SS Simon and Jude)	Vigilia	vigil/fast	
+humbert:0402	humbert	10-28	Symonis et Iude apostolorum (Simon and Jude, apostles)	Semiduplex	middle	
+humbert:0403	humbert	10-31	Quintini martyris (Quentin, martyr)	Memoria	commemoration	
+humbert:0404	humbert	10-31	Vigilia (Vigil of All Saints)	Vigilia	vigil/fast	
+humbert:0405	humbert	11-01	Festivitas omnium sanctorum (Festivity of All Saints)	Totum duplex	major	
+humbert:0406	humbert	11-02	Commemoratio omnium fidelium defunctorum (Commemoration of all the Faithful Departed)	no rank given	unranked	
+humbert:0407	humbert	11-08	Quatuor coronatorum martyrum (The Four Crowned Martyrs)	III lectiones	minor	
+humbert:0408	humbert	11-09	Theodori martyris (Theodore, martyr)	III lectiones	minor	
+humbert:0409	humbert	11-11	Martini episcopi et confessoris (Martin, bishop and confessor)	Semiduplex	middle	
+humbert:0410	humbert	11-11	Menne martyris (Mennas, martyr)	Memoria	commemoration	
+humbert:0411	humbert	11-13	Britii episcopi et confessoris (Brice, bishop and confessor)	Memoria	commemoration	
+humbert:0412	humbert	11-18	Octava sancti Martini (Octave of St Martin)	Simplex	middle	
+humbert:0413	humbert	11-19	Sancte Elysabeth (St Elizabeth [of Hungary])	Memoria	commemoration	
+humbert:0414	humbert	11-22	Cecilie virginis et martyris (Cecilia, virgin and martyr)	Simplex	middle	
+humbert:0415	humbert	11-23	Clementis pape et martyris (Clement, pope and martyr)	Simplex	middle	
+humbert:0416	humbert	11-24	Crisogoni martyris (Chrysogonus, martyr)	Memoria	commemoration	
+humbert:0417	humbert	11-25	Katherine virginis et martyris (Catherine, virgin and martyr)	Semiduplex	middle	
+humbert:0418	humbert	11-27	Vitalis et Agricole martyrum (Vitalis and Agricola, martyrs)	Memoria	commemoration	
+humbert:0419	humbert	11-29	Saturnini martyris (Saturninus, martyr)	Memoria	commemoration	
+humbert:0420	humbert	11-29	Vigilia (Vigil of St Andrew)	Vigilia	vigil/fast	
+humbert:0421	humbert	11-30	Andree apostoli (Andrew, apostle)	Semiduplex	middle	
+humbert:0422	humbert	12-06	Nicholai episcopi (Nicholas, bishop)	Semiduplex	middle	
+humbert:0423	humbert	12-07	Octava sancti Andree (Octave of St Andrew)	Memoria	commemoration	
+humbert:0424	humbert	12-11	Damasi pape et confessoris (Damasus, pope and confessor)	Memoria	commemoration	
+humbert:0425	humbert	12-13	Lucie virginis et martyris (Lucy, virgin and martyr)	Simplex	middle	
+humbert:0426	humbert	12-21	Thome apostoli (Thomas, apostle)	Semiduplex	middle	
+humbert:0427	humbert	12-24	Vigilia (Vigil of Christmas)	Vigilia	vigil/fast	
+humbert:0428	humbert	12-25	Nativitas domini nostri Ihesu Christi (Nativity of our Lord Jesus Christ)	Totum duplex	major	
+humbert:0429	humbert	12-26	Stephani prothomartyris (Stephen the Protomartyr)	Totum duplex	major	
+humbert:0430	humbert	12-27	Johannis apostoli et evangeliste (John, apostle and evangelist)	Totum duplex	major	
+humbert:0431	humbert	12-28	Sanctorum Innocentium (Holy Innocents)	Simplex	middle	
+humbert:0432	humbert	12-29	Thome episcopi et martyris (Thomas [Becket], bishop and martyr)	Simplex	middle	
+humbert:0433	humbert	12-31	Silvestri pape et confessoris (Sylvester, pope and confessor)	Simplex	middle	
+1662:0434	1662	01-01	The Circumcision of our Lord	Red-letter	major	
+1662:0435	1662	01-06	The Epiphany of our Lord	Red-letter	major	
+1662:0436	1662	01-08	Lucian, Priest and Martyr	Black-letter	minor	
+1662:0437	1662	01-13	Hilary, Bishop and Confessor	Black-letter	minor	
+1662:0438	1662	01-18	Prisca, Roman Virgin and Martyr	Black-letter	minor	
+1662:0439	1662	01-20	Fabian, Bishop of Rome and Martyr	Black-letter	minor	
+1662:0440	1662	01-21	Agnes, Roman Virgin and Martyr	Black-letter	minor	
+1662:0441	1662	01-22	Vincent, Spanish Deacon and Martyr	Black-letter	minor	
+1662:0442	1662	01-25	The Conversion of St. Paul	Red-letter	major	
+1662:0443	1662	01-30	King Charles, Martyr	State	unranked	
+1662:0444	1662	02-01	Fast	Fast	vigil/fast	
+1662:0445	1662	02-02	Purification of Mary the Blessed Virgin	Red-letter	major	
+1662:0446	1662	02-03	Blasius, Bishop and Martyr	Black-letter	minor	
+1662:0447	1662	02-05	Agatha, a Sicilian Virgin and Martyr	Black-letter	minor	
+1662:0448	1662	02-14	Valentine, Bishop and Martyr	Black-letter	minor	
+1662:0449	1662	02-23	Fast	Fast	vigil/fast	
+1662:0450	1662	02-24	St. Matthias, Apostle and Martyr	Red-letter	major	
+1662:0451	1662	03-01	David, Archbishop of Menevia	Black-letter	minor	
+1662:0452	1662	03-02	Cedde, or Chad, Bishop of Litchfield	Black-letter	minor	
+1662:0453	1662	03-07	Perpetua, Mauritanian Martyr	Black-letter	minor	
+1662:0454	1662	03-12	Gregory the Great, Bishop of Rome and Confessor	Black-letter	minor	
+1662:0455	1662	03-18	Edward, King of the West Saxons	Black-letter	minor	
+1662:0456	1662	03-21	Benedict, Abbot	Black-letter	minor	
+1662:0457	1662	03-24	Fast	Fast	vigil/fast	
+1662:0458	1662	03-25	Annunciation of the Blessed Virgin Mary	Red-letter	major	
+1662:0459	1662	04-03	Richard, Bishop of Chichester	Black-letter	minor	
+1662:0460	1662	04-04	St. Ambrose, Bishop of Milan	Black-letter	minor	
+1662:0461	1662	04-19	Alphege, Archbishop of Canterbury	Black-letter	minor	
+1662:0462	1662	04-23	St. George, Martyr	Black-letter	minor	
+1662:0463	1662	04-25	St. Mark, Evangelist and Martyr	Red-letter	major	
+1662:0464	1662	05-01	St. Philip and St. James, Apostles and Martyrs	Red-letter	major	
+1662:0465	1662	05-03	Invention of the Cross	Black-letter	minor	
+1662:0466	1662	05-06	St. John Evangelist ante Portam Latinam	Black-letter	minor	
+1662:0467	1662	05-19	Dunstan, Archbishop of Canterbury	Black-letter	minor	
+1662:0468	1662	05-26	Augustine, first Archbishop of Canterbury	Black-letter	minor	
+1662:0469	1662	05-27	Venerable Bede, Presbyter	Black-letter	minor	
+1662:0470	1662	05-29	King Charles II, Nativity and Return	State	unranked	
+1662:0471	1662	06-01	Nicomede, Roman Priest and Martyr	Black-letter	minor	
+1662:0472	1662	06-05	Boniface, Bishop of Mentz and Martyr	Black-letter	minor	
+1662:0473	1662	06-11	St. Barnabas, Apostle and Martyr	Red-letter	major	
+1662:0474	1662	06-17	St. Alban, Martyr	Black-letter	minor	
+1662:0475	1662	06-20	Translation of Edward, King of the West Saxons	Black-letter	minor	
+1662:0476	1662	06-23	Fast	Fast	vigil/fast	
+1662:0477	1662	06-24	Nativity of St. John Baptist	Red-letter	major	
+1662:0478	1662	06-28	Fast	Fast	vigil/fast	
+1662:0479	1662	06-29	St. Peter, Apostle and Martyr	Red-letter	major	
+1662:0480	1662	07-02	Visitation of the Blessed Virgin Mary	Black-letter	minor	
+1662:0481	1662	07-04	Translation of St. Martin, Bishop and Confessor	Black-letter	minor	
+1662:0482	1662	07-15	Swithun, Bishop of Winchester, Translation	Black-letter	minor	
+1662:0483	1662	07-20	Margaret, Virgin and Martyr at Antioch	Black-letter	minor	
+1662:0484	1662	07-22	St. Mary Magdalen	Black-letter	minor	
+1662:0485	1662	07-24	Fast	Fast	vigil/fast	
+1662:0486	1662	07-25	St. James, Apostle and Martyr	Red-letter	major	
+1662:0487	1662	07-26	St. Anne, Mother to the Blessed Virgin Mary	Black-letter	minor	
+1662:0488	1662	08-01	Lammas Day	Black-letter	minor	
+1662:0489	1662	08-06	Transfiguration of our Lord	Black-letter	minor	
+1662:0490	1662	08-07	Name of Jesus	Black-letter	minor	
+1662:0491	1662	08-10	St. Laurence, Archdeacon of Rome and Martyr	Black-letter	minor	
+1662:0492	1662	08-23	Fast	Fast	vigil/fast	
+1662:0493	1662	08-24	St. Bartholomew, Apostle and Martyr	Red-letter	major	
+1662:0494	1662	08-28	St. Augustine, Bishop of Hippo, Confessor and Doctor	Black-letter	minor	
+1662:0495	1662	08-29	Beheading of St. John Baptist	Black-letter	minor	
+1662:0496	1662	09-01	Giles, Abbot and Confessor	Black-letter	minor	
+1662:0497	1662	09-07	Enurchus, Bishop of Orleans	Black-letter	minor	
+1662:0498	1662	09-08	Nativity of the Blessed Virgin Mary	Black-letter	minor	
+1662:0499	1662	09-14	Holy Cross Day	Black-letter	minor	
+1662:0500	1662	09-17	Lambert, Bishop and Martyr	Black-letter	minor	
+1662:0501	1662	09-20	Fast	Fast	vigil/fast	
+1662:0502	1662	09-21	St. Matthew, Apostle and Evangelist	Red-letter	major	
+1662:0503	1662	09-26	St. Cyprian, Archbishop of Carthage and Martyr	Black-letter	minor	
+1662:0504	1662	09-29	St. Michael and all Angels	Red-letter	major	
+1662:0505	1662	09-30	St. Jerome, Priest, Confessor and Doctor	Black-letter	minor	
+1662:0506	1662	10-01	Remigius, Bishop of Rheims	Black-letter	minor	
+1662:0507	1662	10-06	Faith, Virgin and Martyr	Black-letter	minor	
+1662:0508	1662	10-09	St. Denys, Areopagite, Bishop and Martyr	Black-letter	minor	
+1662:0509	1662	10-13	Translation of King Edward the Confessor	Black-letter	minor	
+1662:0510	1662	10-17	Etheldreda, Virgin and Abbess of Ely	Black-letter	minor	
+1662:0511	1662	10-18	St. Luke, Evangelist	Red-letter	major	
+1662:0512	1662	10-25	Crispin, Martyr	Black-letter	minor	
+1662:0513	1662	10-27	Fast	Fast	vigil/fast	
+1662:0514	1662	10-28	St. Simon and St. Jude, Apostles and Martyrs	Red-letter	major	
+1662:0515	1662	10-31	Fast	Fast	vigil/fast	
+1662:0516	1662	11-01	All Saints' Day	Red-letter	major	
+1662:0517	1662	11-05	Papists' Conspiracy	State	unranked	
+1662:0518	1662	11-06	Leonard, Confessor	Black-letter	minor	
+1662:0519	1662	11-11	St. Martin, Bishop and Confessor	Black-letter	minor	
+1662:0520	1662	11-13	Britius, Bishop	Black-letter	minor	
+1662:0521	1662	11-15	Machutus, Bishop	Black-letter	minor	
+1662:0522	1662	11-17	Hugh, Bishop of Lincoln	Black-letter	minor	
+1662:0523	1662	11-20	Edmund, King and Martyr	Black-letter	minor	
+1662:0524	1662	11-22	Cecilia, Virgin and Martyr	Black-letter	minor	
+1662:0525	1662	11-23	St. Clement I, Bishop of Rome and Martyr	Black-letter	minor	
+1662:0526	1662	11-25	Catharine, Virgin and Martyr	Black-letter	minor	
+1662:0527	1662	11-29	Fast	Fast	vigil/fast	
+1662:0528	1662	11-30	St. Andrew, Apostle and Martyr	Red-letter	major	
+1662:0529	1662	12-06	Nicolas, Bishop of Myra in Lycia	Black-letter	minor	
+1662:0530	1662	12-08	Conception of the Blessed Virgin Mary	Black-letter	minor	
+1662:0531	1662	12-13	Lucy, Virgin and Martyr	Black-letter	minor	
+1662:0532	1662	12-16	O Sapientia	Black-letter	minor	
+1662:0533	1662	12-20	Fast	Fast	vigil/fast	
+1662:0534	1662	12-21	St. Thomas, Apostle and Martyr	Red-letter	major	
+1662:0535	1662	12-24	Fast	Fast	vigil/fast	
+1662:0536	1662	12-25	Christmas Day	Red-letter	major	
+1662:0537	1662	12-26	St. Stephen, the first Martyr	Red-letter	major	
+1662:0538	1662	12-27	St. John, Apostle and Evangelist	Red-letter	major	
+1662:0539	1662	12-28	Innocents' Day	Red-letter	major	
+1662:0540	1662	12-31	Silvester, Bishop of Rome	Black-letter	minor	
+1912:0541	1912	01-01	The Circumcision of our Lord	Red-letter	major	
+1912:0542	1912	01-06	The Epiphany of our Lord	Red-letter	major	
+1912:0543	1912	01-08	Lucian, Priest and Martyr	Black-letter	minor	
+1912:0544	1912	01-13	Hilary, Bishop and Confessor	Black-letter	minor	
+1912:0545	1912	01-13	Kentigern or Mungo, Bishop of Glasgow	Scottish proper	major	
+1912:0546	1912	01-18	Prisca, Roman Virgin and Martyr	Black-letter	minor	
+1912:0547	1912	01-20	Fabian, Bishop of Rome and Martyr	Black-letter	minor	
+1912:0548	1912	01-21	Agnes, Roman Virgin and Martyr	Black-letter	minor	
+1912:0549	1912	01-22	Vincent, Spanish Deacon and Martyr	Black-letter	minor	
+1912:0550	1912	01-25	The Conversion of Saint Paul	Red-letter	major	
+1912:0551	1912	02-01	Fast	Fast	vigil/fast	
+1912:0552	1912	02-02	The Purification of Mary the Blessed Virgin	Red-letter	major	
+1912:0553	1912	02-03	Blasius, an Armenian Bishop and Martyr	Black-letter	minor	
+1912:0554	1912	02-05	Agatha, a Sicilian Virgin and Martyr	Black-letter	minor	
+1912:0555	1912	02-14	Valentine, Bishop and Martyr	Black-letter	minor	
+1912:0556	1912	02-23	Fast	Fast	vigil/fast	
+1912:0557	1912	02-24	Matthias, Apostle and Martyr	Red-letter	major	
+1912:0558	1912	03-01	David, Archbishop of Menevia	Black-letter	minor	
+1912:0559	1912	03-02	Cedde, or Chad, Bishop of Lichfield	Black-letter	minor	
+1912:0560	1912	03-07	Perpetua, Mauritanian Martyr	Black-letter	minor	
+1912:0561	1912	03-12	Gregory the Great, Bishop of Rome, and Confessor	Black-letter	minor	
+1912:0562	1912	03-17	Patrick, Bishop	Scottish proper	major	
+1912:0563	1912	03-18	Edward, King of the West Saxons	Black-letter	minor	
+1912:0564	1912	03-21	Benedict, Abbot	Black-letter	minor	
+1912:0565	1912	03-24	Fast	Fast	vigil/fast	
+1912:0566	1912	03-25	The Annunciation of Mary	Red-letter	major	
+1912:0567	1912	04-03	Richard, Bishop of Chichester	Black-letter	minor	
+1912:0568	1912	04-04	Ambrose, Bishop of Milan	Black-letter	minor	
+1912:0569	1912	04-19	Alphege, Archbishop of Canterbury	Black-letter	minor	
+1912:0570	1912	04-23	Saint George, Martyr	Black-letter	minor	
+1912:0571	1912	04-25	Saint Mark, Evangelist and Martyr	Red-letter	major	
+1912:0572	1912	05-01	Saint Philip and Saint James, Apostles and Martyrs	Red-letter	major	
+1912:0573	1912	05-03	Invention of the Cross	Black-letter	minor	
+1912:0574	1912	05-06	Saint John, Evangelist, before the Latin Gate	Black-letter	minor	
+1912:0575	1912	05-19	Dunstan, Archbishop of Canterbury	Black-letter	minor	
+1912:0576	1912	05-26	Augustine, the first Archbishop of Canterbury	Black-letter	minor	
+1912:0577	1912	05-27	Venerable Bede, Presbyter	Black-letter	minor	
+1912:0578	1912	06-01	Nicomede, Roman Presbyter and Martyr	Black-letter	minor	
+1912:0579	1912	06-05	Boniface, Bishop of Mentz, and Martyr	Black-letter	minor	
+1912:0580	1912	06-09	Columba, Abbot of Iona	Scottish proper	major	
+1912:0581	1912	06-11	Saint Barnabas, Apostle and Martyr	Red-letter	major	
+1912:0582	1912	06-17	Saint Alban, Martyr	Black-letter	minor	
+1912:0583	1912	06-20	Translation of Edward, King of the West Saxons	Black-letter	minor	
+1912:0584	1912	06-23	Fast	Fast	vigil/fast	
+1912:0585	1912	06-24	The Nativity of Saint John Baptist	Red-letter	major	
+1912:0586	1912	06-28	Fast	Fast	vigil/fast	
+1912:0587	1912	06-29	Saint Peter, Apostle and Martyr	Red-letter	major	
+1912:0588	1912	07-02	Visitation of the Blessed Virgin Mary	Black-letter	minor	
+1912:0589	1912	07-04	Translation of Saint Martin, Bishop and Confessor	Black-letter	minor	
+1912:0590	1912	07-15	Swithun, Bishop of Winchester, Translation	Black-letter	minor	
+1912:0591	1912	07-20	Margaret, Virgin and Martyr at Antioch	Black-letter	minor	
+1912:0592	1912	07-22	Saint Mary Magdalen	Black-letter	minor	
+1912:0593	1912	07-24	Fast	Fast	vigil/fast	
+1912:0594	1912	07-25	Saint James, Apostle and Martyr	Red-letter	major	
+1912:0595	1912	07-26	Saint Anne, Mother to the Blessed Virgin Mary	Black-letter	minor	
+1912:0596	1912	08-01	Lammas Day	Black-letter	minor	
+1912:0597	1912	08-06	The Transfiguration of our Lord	Scottish proper	major	
+1912:0598	1912	08-07	Name of Jesus	Black-letter	minor	
+1912:0599	1912	08-10	Saint Laurence, Archdeacon of Rome, and Martyr	Black-letter	minor	
+1912:0600	1912	08-23	Fast	Fast	vigil/fast	
+1912:0601	1912	08-24	Saint Bartholomew, Apostle and Martyr	Red-letter	major	
+1912:0602	1912	08-28	Saint Augustine, Bishop of Hippo, Confessor, Doctor	Black-letter	minor	
+1912:0603	1912	08-29	Beheading of Saint John Baptist	Black-letter	minor	
+1912:0604	1912	09-01	Giles, Abbot and Confessor	Black-letter	minor	
+1912:0605	1912	09-07	Enurchus (Evurtius), Bishop of Orleans	Black-letter	minor	
+1912:0606	1912	09-08	Nativity of the Blessed Virgin Mary	Black-letter	minor	
+1912:0607	1912	09-14	Holy Cross Day	Black-letter	minor	
+1912:0608	1912	09-16	Ninian, Bishop of Candida Casa	Scottish proper	major	
+1912:0609	1912	09-17	Lambert, Bishop and Martyr	Black-letter	minor	
+1912:0610	1912	09-20	Fast	Fast	vigil/fast	
+1912:0611	1912	09-21	Saint Matthew, Apostle, Evangelist, and Martyr	Red-letter	major	
+1912:0612	1912	09-26	Saint Cyprian, Archbishop of Carthage, and Martyr	Black-letter	minor	
+1912:0613	1912	09-29	Saint Michael and all Angels	Red-letter	major	
+1912:0614	1912	09-30	Saint Jerome, Presbyter, Confessor, and Doctor	Black-letter	minor	
+1912:0615	1912	10-01	Remigius, Bishop of Rheims	Black-letter	minor	
+1912:0616	1912	10-06	Faith, Virgin and Martyr	Black-letter	minor	
+1912:0617	1912	10-09	Saint Denys, Areopagite, Bishop and Martyr	Black-letter	minor	
+1912:0618	1912	10-13	Translation of King Edward Confessor	Black-letter	minor	
+1912:0619	1912	10-17	Etheldreda, Virgin	Black-letter	minor	
+1912:0620	1912	10-18	Saint Luke, Evangelist	Red-letter	major	
+1912:0621	1912	10-25	Crispin, Martyr	Black-letter	minor	
+1912:0622	1912	10-27	Fast	Fast	vigil/fast	
+1912:0623	1912	10-28	Saint Simon and Saint Jude, Apostles and Martyrs	Red-letter	major	
+1912:0624	1912	10-31	Fast	Fast	vigil/fast	
+1912:0625	1912	11-01	All Saints' Day	Red-letter	major	
+1912:0626	1912	11-06	Leonard, Confessor	Black-letter	minor	
+1912:0627	1912	11-11	Saint Martin, Bishop and Confessor	Black-letter	minor	
+1912:0628	1912	11-13	Britius, Bishop	Black-letter	minor	
+1912:0629	1912	11-15	Machutus, Bishop	Black-letter	minor	
+1912:0630	1912	11-16	Margaret, Queen of Scotland	Scottish proper	major	
+1912:0631	1912	11-17	Hugh, Bishop of Lincoln	Black-letter	minor	
+1912:0632	1912	11-20	Edmund, King and Martyr	Black-letter	minor	
+1912:0633	1912	11-22	Cecilia, Virgin and Martyr	Black-letter	minor	
+1912:0634	1912	11-23	Saint Clement I., Bishop of Rome, and Martyr	Black-letter	minor	
+1912:0635	1912	11-25	Catherine, Virgin and Martyr	Black-letter	minor	
+1912:0636	1912	11-29	Fast	Fast	vigil/fast	
+1912:0637	1912	11-30	Saint Andrew, Apostle and Martyr	Red-letter	major	
+1912:0638	1912	12-06	Nicolas, Bishop of Myra in Lycia	Black-letter	minor	
+1912:0639	1912	12-08	Conception of the Blessed Virgin Mary	Black-letter	minor	
+1912:0640	1912	12-13	Lucy, Virgin and Martyr	Black-letter	minor	
+1912:0641	1912	12-16	O Sapientia	Black-letter	minor	
+1912:0642	1912	12-20	Fast	Fast	vigil/fast	
+1912:0643	1912	12-21	Saint Thomas, Apostle and Martyr	Red-letter	major	
+1912:0644	1912	12-24	Fast	Fast	vigil/fast	
+1912:0645	1912	12-25	Christmas-day	Red-letter	major	
+1912:0646	1912	12-26	Saint Stephen, the first Martyr	Red-letter	major	
+1912:0647	1912	12-27	Saint John, Apostle and Evangelist	Red-letter	major	
+1912:0648	1912	12-28	Innocents'-day	Red-letter	major	
+1912:0649	1912	12-31	Silvester, Bishop of Rome	Black-letter	minor	
+1928:0650	1928	01-01	The Circumcision of our Lord	Greater Feast	major	
+1928:0651	1928	01-06	The Epiphany of our Lord	Greater Feast (principal)	major	
+1928:0652	1928	01-13	Hilary, Bishop of Poitiers and Doctor, 368	Lesser Feast	minor	
+1928:0653	1928	01-17	Antony of Egypt, Abbot, 356	Lesser Feast	minor	
+1928:0654	1928	01-19	Wulfstan, Bishop of Worcester, 1095	Lesser Feast	minor	
+1928:0655	1928	01-20	Fabian, Bishop of Rome and Martyr, 250	Lesser Feast	minor	
+1928:0656	1928	01-21	Agnes, Roman Virgin and Martyr, c. 304	Lesser Feast	minor	
+1928:0657	1928	01-22	Vincent, Spanish Deacon and Martyr, c. 304	Lesser Feast	minor	
+1928:0658	1928	01-25	The Conversion of Saint Paul	Greater Feast	major	
+1928:0659	1928	01-26	Polycarp, Bishop of Smyrna and Martyr, c. 155	Lesser Feast	minor	
+1928:0660	1928	01-27	John Chrysostom, Bishop of Constantinople and Doctor, 407	Lesser Feast	minor	
+1928:0661	1928	02-02	The Purification of the Blessed Virgin Mary	Greater Feast	major	
+1928:0662	1928	02-03	Anskar of Sweden, Bishop, 864	Lesser Feast	minor	
+1928:0663	1928	02-24	Saint Matthias, Apostle	Greater Feast	major	
+1928:0664	1928	03-01	David, Bishop of Menevia, 6th century	Lesser Feast	minor	
+1928:0665	1928	03-02	Chad, Bishop of Lichfield, 672	Lesser Feast	minor	
+1928:0666	1928	03-07	Perpetua and her Companions, Carthaginian Martyrs, 203	Lesser Feast	minor	
+1928:0667	1928	03-12	Gregory the Great, Bishop of Rome and Doctor, 604	Lesser Feast	minor	
+1928:0668	1928	03-17	Patrick, of Ireland, Bishop, 461	Lesser Feast	minor	
+1928:0669	1928	03-20	Cuthbert, Bishop of Lindisfarne, 687	Lesser Feast	minor	
+1928:0670	1928	03-21	Benedict, Abbot of Monte Cassino, c. 540	Lesser Feast	minor	
+1928:0671	1928	03-25	The Annunciation of our Lady	Greater Feast	major	
+1928:0672	1928	04-03	Richard, Bishop of Chichester, 1253	Lesser Feast	minor	
+1928:0673	1928	04-04	Ambrose, Bishop of Milan and Doctor, 397	Lesser Feast	minor	
+1928:0674	1928	04-11	Leo the Great, Bishop of Rome and Doctor, 461	Lesser Feast	minor	
+1928:0675	1928	04-19	Alphege, Archbishop of Canterbury and Martyr, 1012	Lesser Feast	minor	
+1928:0676	1928	04-21	Anselm, Archbishop of Canterbury and Doctor, 1109	Lesser Feast	minor	
+1928:0677	1928	04-23	George, Martyr	Lesser Feast	minor	
+1928:0678	1928	04-25	Saint Mark, Evangelist	Greater Feast	major	
+1928:0679	1928	04-30	Catherine of Siena, Virgin, 1380	Lesser Feast	minor	
+1928:0680	1928	05-01	Saint Philip and Saint James, Apostles	Greater Feast	major	
+1928:0681	1928	05-02	Athanasius, Bishop of Alexandria and Doctor, 373	Lesser Feast	minor	
+1928:0682	1928	05-04	Monnica, Matron, 387	Lesser Feast	minor	
+1928:0683	1928	05-06	Saint John Evangelist, ante Portam Latinam (Saint John before the Latin Gate)	Lesser Feast (proper)	minor	
+1928:0684	1928	05-19	Dunstan, Archbishop of Canterbury, 988	Lesser Feast	minor	
+1928:0685	1928	05-25	Aldhelm, Bishop of Sherborne, 709	Lesser Feast	minor	
+1928:0686	1928	05-26	Augustine, first Archbishop of Canterbury, 605	Lesser Feast	minor	
+1928:0687	1928	05-27	The Venerable Bede, of Jarrow, Presbyter and Doctor, 735	Lesser Feast	minor	
+1928:0688	1928	06-05	Boniface, Bishop of Mainz and Martyr, c. 755	Lesser Feast	minor	
+1928:0689	1928	06-09	Columba, Abbot of Iona, 597	Lesser Feast	minor	
+1928:0690	1928	06-11	Saint Barnabas, Apostle	Greater Feast	major	
+1928:0691	1928	06-14	Basil, Bishop of Caesarea in Cappadocia and Doctor, 379	Lesser Feast	minor	
+1928:0692	1928	06-22	Alban, Martyr, c. 304	Lesser Feast	minor	
+1928:0693	1928	06-23	Vigil (of the Nativity of Saint John Baptist)	Vigil	vigil/fast	
+1928:0694	1928	06-24	The Nativity of Saint John Baptist	Greater Feast	major	
+1928:0695	1928	06-28	Irenaeus, Bishop of Lyons and Doctor, c. 202	Lesser Feast	minor	
+1928:0696	1928	06-29	Saint Peter, Apostle and Martyr	Greater Feast	major	
+1928:0697	1928	07-02	The Visitation of the Blessed Virgin Mary	Lesser Feast (proper)	minor	
+1928:0698	1928	07-15	Swithun, Bishop of Winchester, c. 862; translated 971	Lesser Feast	minor	
+1928:0699	1928	07-20	Margaret, Virgin and Martyr at Antioch in Pisidia	Lesser Feast	minor	
+1928:0700	1928	07-22	Saint Mary Magdalen	Greater Feast	major	
+1928:0701	1928	07-25	Saint James the Great, Apostle and Martyr	Greater Feast	major	
+1928:0702	1928	07-26	Anne, Mother to the Blessed Virgin Mary	Lesser Feast	minor	
+1928:0703	1928	08-01	Lammas Day	Memorandum	unranked	
+1928:0704	1928	08-05	Oswald, King of Northumbria and Martyr, 642	Lesser Feast	minor	
+1928:0705	1928	08-06	The Transfiguration of our Lord	Greater Feast	major	
+1928:0706	1928	08-07	The Name of Jesus	Lesser Feast (proper)	minor	
+1928:0707	1928	08-10	Laurence, Deacon at Rome and Martyr, 258	Lesser Feast	minor	
+1928:0708	1928	08-20	Bernard of Clairvaux, Abbot, 1153	Lesser Feast	minor	
+1928:0709	1928	08-24	Saint Bartholomew, Apostle	Greater Feast	major	
+1928:0710	1928	08-28	Augustine, Bishop of Hippo in Africa and Doctor, 430	Lesser Feast	minor	
+1928:0711	1928	08-29	The Beheading of Saint John Baptist	Lesser Feast (proper)	minor	
+1928:0712	1928	08-31	Aidan, Bishop of Lindisfarne, 651	Lesser Feast	minor	
+1928:0713	1928	09-01	Giles of Provence, Abbot, c. 720	Lesser Feast	minor	
+1928:0714	1928	09-08	The Nativity of the Blessed Virgin Mary	Lesser Feast (proper)	minor	
+1928:0715	1928	09-13	Cyprian, Bishop of Carthage and Martyr, 258	Lesser Feast	minor	
+1928:0716	1928	09-14	Holy Cross Day	Lesser Feast (proper)	minor	
+1928:0717	1928	09-16	Ninian, Bishop in Galloway, c. 430	Lesser Feast	minor	
+1928:0718	1928	09-19	Theodore of Tarsus, Archbishop of Canterbury, 690	Lesser Feast	minor	
+1928:0719	1928	09-21	Saint Matthew, Apostle and Evangelist	Greater Feast	major	
+1928:0720	1928	09-29	Saint Michael and All Angels	Greater Feast	major	
+1928:0721	1928	09-30	Jerome, Presbyter and Doctor, 420	Lesser Feast	minor	
+1928:0722	1928	10-01	Remigius, Bishop of Rheims, c. 530	Lesser Feast	minor	
+1928:0723	1928	10-04	Francis of Assisi, 1226	Lesser Feast	minor	
+1928:0724	1928	10-06	Faith of Aquitaine, Virgin and Martyr, c. 304	Lesser Feast	minor	
+1928:0725	1928	10-09	Denys, Bishop and Martyr	Lesser Feast	minor	
+1928:0726	1928	10-13	Edward the King and Confessor, 1066, translated 1163	Lesser Feast	minor	
+1928:0727	1928	10-17	Etheldreda, Queen and Abbess of Ely, 679	Lesser Feast	minor	
+1928:0728	1928	10-18	Saint Luke, Evangelist	Greater Feast	major	
+1928:0729	1928	10-25	Crispin and Crispinian, Martyrs	Lesser Feast	minor	
+1928:0730	1928	10-26	Alfred, King of the West Saxons, 899	Lesser Feast	minor	
+1928:0731	1928	10-28	Saint Simon and Saint Jude, Apostles	Greater Feast	major	
+1928:0732	1928	10-31	Vigil (of All Saints)	Vigil	vigil/fast	
+1928:0733	1928	11-01	All Saints' Day	Greater Feast	major	
+1928:0734	1928	11-02	Commemoration of All Souls	Lesser Feast (proper)	minor	
+1928:0735	1928	11-06	Leonard, Abbot, c. 559	Lesser Feast	minor	
+1928:0736	1928	11-08	Saints, Martyrs, and Doctors of the Church of England	Lesser Feast (proper)	minor	
+1928:0737	1928	11-11	Martin, Bishop of Tours, c. 397	Lesser Feast	minor	
+1928:0738	1928	11-16	Hugh, Bishop of Lincoln, 1200	Lesser Feast	minor	
+1928:0739	1928	11-17	Hilda, Abbess of Whitby, 680	Lesser Feast	minor	
+1928:0740	1928	11-20	Edmund, King of East Anglia and Martyr, 870	Lesser Feast	minor	
+1928:0741	1928	11-22	Cecilia, Virgin and Martyr at Rome, c. 230	Lesser Feast	minor	
+1928:0742	1928	11-23	Clement, Bishop of Rome and Martyr, c. 100	Lesser Feast	minor	
+1928:0743	1928	11-25	Catherine, Virgin and Martyr at Alexandria	Lesser Feast	minor	
+1928:0744	1928	11-29	Vigil (of Saint Andrew)	Vigil	vigil/fast	
+1928:0745	1928	11-30	Saint Andrew, Apostle	Greater Feast	major	
+1928:0746	1928	12-04	Clement of Alexandria, Doctor, c. 210	Lesser Feast	minor	
+1928:0747	1928	12-06	Nicolas, Bishop of Myra in Lycia	Lesser Feast	minor	
+1928:0748	1928	12-08	The Conception of the Blessed Virgin Mary	Lesser Feast (proper)	minor	
+1928:0749	1928	12-16	O Sapientia	Memorandum	unranked	
+1928:0750	1928	12-17	Ignatius, Bishop of Antioch and Martyr in Rome, c. 110	Lesser Feast	minor	
+1928:0751	1928	12-21	Saint Thomas, Apostle	Greater Feast	major	
+1928:0752	1928	12-24	Vigil (of Christmas)	Vigil	vigil/fast	
+1928:0753	1928	12-25	Christmas Day	Greater Feast (principal)	major	
+1928:0754	1928	12-26	Saint Stephen, the first Martyr	Greater Feast	major	
+1928:0755	1928	12-27	Saint John, Apostle and Evangelist	Greater Feast	major	
+1928:0756	1928	12-28	Innocents' Day	Greater Feast	major	
+1929:0757	1929	01-01	The Circumcision of our Lord	Red-letter	major	
+1929:0758	1929	01-06	The Epiphany of our Lord	Red-letter	major	
+1929:0759	1929	01-11	David, King of Scotland and Confessor, 1153	Black-letter	minor	
+1929:0760	1929	01-13	Kentigern or Mungo, Bishop of Glasgow, c. 603	Red-letter	major	
+1929:0761	1929	01-13	Hilary, Bishop of Poitiers, Confessor and Doctor, 368	Black-letter	minor	
+1929:0762	1929	01-17	Antony of Egypt, Abbot and Confessor, 356	Black-letter	minor	
+1929:0763	1929	01-19	Wulfstan, Bishop of Worcester and Confessor, 1095	Black-letter	minor	
+1929:0764	1929	01-20	Fabian, Bishop of Rome and Martyr, 250	Black-letter	minor	
+1929:0765	1929	01-21	Agnes, Roman Virgin and Martyr, c. 304	Black-letter	minor	
+1929:0766	1929	01-22	Vincent, Spanish Deacon and Martyr, c. 304	Black-letter	minor	
+1929:0767	1929	01-24	Saint Timothy	Black-letter	minor	
+1929:0768	1929	01-25	The Conversion of Saint Paul	Red-letter	major	
+1929:0769	1929	01-26	Polycarp, Bishop of Smyrna and Martyr, 155	Black-letter	minor	
+1929:0770	1929	01-27	John Chrysostom, Bishop of Constantinople, Confessor and Doctor, 407	Black-letter	minor	
+1929:0771	1929	01-30	Beheading of King Charles I	Black-letter	minor	
+1929:0772	1929	02-01	Bride, Abbess of Kildare, 523	Black-letter	minor	
+1929:0773	1929	02-02	The Purification of Mary the Blessed Virgin, or Candlemas	Red-letter	major	
+1929:0774	1929	02-06	Saint Titus	Black-letter	minor	
+1929:0775	1929	02-11	Finnian, Bishop of Moville and Confessor, c. 579	Black-letter	minor	
+1929:0776	1929	02-17	Finan, Bishop of Lindisfarne and Confessor, 661	Black-letter	minor	
+1929:0777	1929	02-18	Colman, Bishop of Lindisfarne and Confessor, 676	Black-letter	minor	
+1929:0778	1929	02-24	Saint Matthias, Apostle	Red-letter	major	
+1929:0779	1929	03-01	David, Archbishop of Menevia and Confessor, c. 544	Black-letter	minor	
+1929:0780	1929	03-01	Marnan or Ernin, Bishop and Confessor, c. 625	Black-letter	minor	
+1929:0781	1929	03-02	Chad, Bishop of Lichfield and Confessor, 672	Black-letter	minor	
+1929:0782	1929	03-06	Baldred, Confessor, 608	Black-letter	minor	
+1929:0783	1929	03-07	Perpetua and her Companions, Carthaginian Martyrs, 203	Black-letter	minor	
+1929:0784	1929	03-08	Thomas of Aquinum, Doctor, 1274	Black-letter	minor	
+1929:0785	1929	03-10	Kessog, Bishop and Confessor, c. 700	Black-letter	minor	
+1929:0786	1929	03-12	Gregory the Great, Bishop of Rome, Confessor and Doctor, 604	Black-letter	minor	
+1929:0787	1929	03-17	Patrick of Ireland, Bishop and Confessor, 461	Red-letter	major	
+1929:0788	1929	03-18	Cyril, Bishop of Jerusalem and Confessor, 386	Black-letter	minor	
+1929:0789	1929	03-19	Saint Joseph, Spouse of the Blessed Virgin Mary	Black-letter	minor	
+1929:0790	1929	03-20	Cuthbert, Bishop of Lindisfarne and Confessor, 687	Black-letter	minor	
+1929:0791	1929	03-21	Benedict, Abbot of Monte Cassino and Doctor, c. 540	Black-letter	minor	
+1929:0792	1929	03-25	The Annunciation of our Lady	Red-letter	major	
+1929:0793	1929	04-01	Gilbert, Bishop of Caithness and Confessor, 1245	Black-letter	minor	
+1929:0794	1929	04-04	Ambrose, Bishop of Milan and Doctor, 397	Black-letter	minor	
+1929:0795	1929	04-11	Leo the Great, Bishop of Rome and Doctor, 461	Black-letter	minor	
+1929:0796	1929	04-13	Justin, Martyr, c. 167	Black-letter	minor	
+1929:0797	1929	04-16	Magnus, Earl of Caithness and Orkney, Martyr, c. 1116	Black-letter	minor	
+1929:0798	1929	04-17	Donnan, Abbot and Martyr, c. 617	Black-letter	minor	
+1929:0799	1929	04-19	Alphege, Archbishop of Canterbury and Martyr, 1012	Black-letter	minor	
+1929:0800	1929	04-20	Serf, Bishop and Confessor, c. 500	Black-letter	minor	
+1929:0801	1929	04-21	Maelrubba, Abbot of Applecross and Bangor, Confessor, 722	Black-letter	minor	
+1929:0802	1929	04-21	Anselm, Archbishop of Canterbury and Doctor, 1109	Black-letter	minor	
+1929:0803	1929	04-23	George, Martyr, c. 303	Black-letter	minor	
+1929:0804	1929	04-25	Saint Mark, Evangelist	Red-letter	major	
+1929:0805	1929	04-30	Katharine of Siena, Virgin, 1380	Black-letter	minor	
+1929:0806	1929	05-01	Saint Philip and Saint James, Apostles	Red-letter	major	
+1929:0807	1929	05-02	Athanasius, Bishop of Alexandria, Confessor and Doctor, 373	Black-letter	minor	
+1929:0808	1929	05-04	Monnica, Matron, 387	Black-letter	minor	
+1929:0809	1929	05-06	Saint John Evangelist, ante Portam Latinam	Black-letter, proper	minor	
+1929:0810	1929	05-09	Gregory of Nazianzus, c. 390	Black-letter	minor	
+1929:0811	1929	05-19	Dunstan, Archbishop of Canterbury and Confessor, 988	Black-letter	minor	
+1929:0812	1929	05-25	Aldhelm, Bishop of Sherborne and Confessor, 709	Black-letter	minor	
+1929:0813	1929	05-26	Augustine, first Archbishop of Canterbury and Confessor, 605	Black-letter	minor	
+1929:0814	1929	05-27	Venerable Bede of Jarrow, Presbyter and Doctor, 735	Black-letter	minor	
+1929:0815	1929	06-05	Boniface, Bishop of Mainz and Martyr, c. 755	Black-letter	minor	
+1929:0816	1929	06-09	Columba, Abbot of Iona and Confessor, 597	Red-letter	major	
+1929:0817	1929	06-11	Saint Barnabas, Apostle	Red-letter	major	
+1929:0818	1929	06-12	Ternan, Bishop and Confessor, c. 455	Black-letter	minor	
+1929:0819	1929	06-14	Basil, Bishop of Caesarea in Cappadocia and Doctor, 379	Black-letter	minor	
+1929:0820	1929	06-20	Fillan, Abbot and Confessor, c. 750	Black-letter	minor	
+1929:0821	1929	06-22	Alban, Martyr, c. 304	Black-letter	minor	
+1929:0822	1929	06-24	The Nativity of Saint John Baptist	Red-letter	major	
+1929:0823	1929	06-25	Moluag, Bishop of Lismore and Confessor, c. 592	Black-letter	minor	
+1929:0824	1929	06-28	Irenaeus, Bishop of Lyons and Doctor, 202	Black-letter	minor	
+1929:0825	1929	06-29	Saint Peter, Apostle and Martyr	Red-letter	major	
+1929:0826	1929	07-02	The Visitation of the Blessed Virgin Mary	Black-letter, proper	minor	
+1929:0827	1929	07-06	Palladius, Bishop and Confessor, c. 450	Black-letter	minor	
+1929:0828	1929	07-15	Swithun, Bishop of Winchester and Confessor, c. 862, translated 971	Black-letter	minor	
+1929:0829	1929	07-20	Margaret, Virgin and Martyr, at Antioch in Pisidia	Black-letter	minor	
+1929:0830	1929	07-22	Saint Mary Magdalene	Black-letter, proper	minor	
+1929:0831	1929	07-25	Saint James the Great, Apostle and Martyr	Red-letter	major	
+1929:0832	1929	07-26	Saint Anne, Mother to the Blessed Virgin Mary	Black-letter	minor	
+1929:0833	1929	07-29	Olaf, King and Martyr, 1030	Black-letter	minor	
+1929:0834	1929	08-01	Lammas Day	Black-letter, proper	minor	
+1929:0835	1929	08-05	Oswald, King of Northumbria and Martyr, 642	Black-letter	minor	
+1929:0836	1929	08-06	The Transfiguration of our Lord	Red-letter	major	
+1929:0837	1929	08-07	The Name of Jesus	Black-letter, proper	minor	
+1929:0838	1929	08-10	Laurence, Archdeacon at Rome and Martyr, 258	Black-letter	minor	
+1929:0839	1929	08-15	The Falling Asleep of the Blessed Virgin Mary	Black-letter, proper	minor	
+1929:0840	1929	08-20	Bernard of Clairvaux, Abbot and Doctor, 1153	Black-letter	minor	
+1929:0841	1929	08-24	Saint Bartholomew, Apostle	Red-letter	major	
+1929:0842	1929	08-25	Ebba, Abbess of Coldingham, 683	Black-letter	minor	
+1929:0843	1929	08-28	Augustine, Bishop of Hippo in Africa, Confessor and Doctor, 430	Black-letter	minor	
+1929:0844	1929	08-29	The Beheading of Saint John Baptist	Black-letter, proper	minor	
+1929:0845	1929	08-31	Aidan, Bishop of Lindisfarne and Confessor, 651	Black-letter	minor	
+1929:0846	1929	09-01	Giles of Provence, Abbot and Confessor, c. 720	Black-letter	minor	
+1929:0847	1929	09-08	The Nativity of the Blessed Virgin Mary	Black-letter, proper	minor	
+1929:0848	1929	09-09	Boisil, Prior of Melrose and Confessor, c. 664	Black-letter	minor	
+1929:0849	1929	09-09	Kiaran, Abbot of Clonmacnoise and Confessor, 549	Black-letter	minor	
+1929:0850	1929	09-13	Cyprian, Bishop of Carthage and Martyr, 258	Black-letter	minor	
+1929:0851	1929	09-14	Holy Cross Day	Black-letter, proper	minor	
+1929:0852	1929	09-16	Ninian, Bishop of Candida Casa, c. 430	Red-letter	major	
+1929:0853	1929	09-19	Theodore of Tarsus, Archbishop of Canterbury, Confessor and Doctor, 690	Black-letter	minor	
+1929:0854	1929	09-21	Saint Matthew, Apostle and Evangelist	Red-letter	major	
+1929:0855	1929	09-23	Adamnan, Abbot of Iona and Confessor, 704	Black-letter	minor	
+1929:0856	1929	09-25	Finnbarr, Bishop of Caithness and Sutherland, Confessor	Black-letter	minor	
+1929:0857	1929	09-29	Saint Michael and All Angels	Red-letter	major	
+1929:0858	1929	09-30	Jerome, Presbyter, Confessor and Doctor, 420	Black-letter	minor	
+1929:0859	1929	10-01	Remigius, Bishop of Rheims, c. 530	Black-letter	minor	
+1929:0860	1929	10-04	Francis of Assisi, Confessor, c. 1226	Black-letter	minor	
+1929:0861	1929	10-09	Denys of Paris, Bishop and Martyr	Black-letter	minor	
+1929:0862	1929	10-11	Kenneth or Canice, Abbot and Confessor, 600	Black-letter	minor	
+1929:0863	1929	10-13	Congan, Confessor, c. 735	Black-letter	minor	
+1929:0864	1929	10-13	Edward, King and Confessor, 1066, translated 1163	Black-letter	minor	
+1929:0865	1929	10-17	Etheldreda, Queen, Abbess of Ely, 679	Black-letter	minor	
+1929:0866	1929	10-18	Saint Luke, Evangelist	Red-letter	major	
+1929:0867	1929	10-28	Saint Simon and Saint Jude, Apostles	Red-letter	major	
+1929:0868	1929	11-01	All Saints' Day	Red-letter	major	
+1929:0869	1929	11-02	The Commemoration of All Souls	Black-letter, proper	minor	
+1929:0870	1929	11-06	Leonard, Confessor, c. 559	Black-letter	minor	
+1929:0871	1929	11-08	Saints, Martyrs, and Doctors of Scotland, England, Wales, and Ireland	Black-letter	minor	
+1929:0872	1929	11-08	Gervadius or Gerardine, Confessor, c. 934	Black-letter	minor	
+1929:0873	1929	11-11	Martin, Bishop of Tours and Confessor, c. 397	Black-letter	minor	
+1929:0874	1929	11-12	Machar, Bishop and Confessor, c. 600	Black-letter	minor	
+1929:0875	1929	11-13	Devenic, Confessor, c. 600	Black-letter	minor	
+1929:0876	1929	11-15	Fergus, Bishop and Confessor	Black-letter	minor	
+1929:0877	1929	11-16	Margaret, Queen of Scotland, 1093	Red-letter	major	
+1929:0878	1929	11-17	Hugh, Bishop of Lincoln and Confessor, 1200	Black-letter	minor	
+1929:0879	1929	11-18	Hilda, Abbess of Whitby, 680	Black-letter	minor	
+1929:0880	1929	11-20	Edmund, King of East Anglia and Martyr, 870	Black-letter	minor	
+1929:0881	1929	11-22	Cecilia, Virgin and Martyr at Rome, 230	Black-letter	minor	
+1929:0882	1929	11-23	Clement, Bishop of Rome and Martyr, c. 100	Black-letter	minor	
+1929:0883	1929	11-25	Katharine, Virgin and Martyr, at Alexandria	Black-letter	minor	
+1929:0884	1929	11-30	Saint Andrew, Apostle	Red-letter	major	
+1929:0885	1929	12-04	Clement of Alexandria, Doctor, c. 210	Black-letter	minor	
+1929:0886	1929	12-06	Nicholas, Bishop of Myra in Lycia and Confessor, 4th century	Black-letter	minor	
+1929:0887	1929	12-08	The Conception of the Blessed Virgin Mary	Black-letter, proper	minor	
+1929:0888	1929	12-14	Drostan, Abbot of Deer, c. 600	Black-letter	minor	
+1929:0889	1929	12-16	O Sapientia	Black-letter	minor	
+1929:0890	1929	12-17	Ignatius, Bishop of Antioch and Martyr in Rome, c. 110	Black-letter	minor	
+1929:0891	1929	12-21	Saint Thomas, Apostle	Red-letter	major	
+1929:0892	1929	12-25	Christmas Day	Red-letter	major	
+1929:0893	1929	12-26	Saint Stephen, the first Martyr	Red-letter	major	
+1929:0894	1929	12-27	Saint John, Apostle and Evangelist	Red-letter	major	
+1929:0895	1929	12-28	Innocents' Day	Red-letter	major	
+1954:0896	1954	01-01	The Circumcision of our Lord	Greater Feast	major	
+1954:0897	1954	01-04	Titus	Lesser Feast	minor	
+1954:0898	1954	01-06	The Epiphany	Greater Feast	major	
+1954:0899	1954	01-10	William Laud, Archbishop of Canterbury, 1645	Commemoration	commemoration	
+1954:0900	1954	01-12	Benedict Biscop, Abbot and Confessor, 690	Lesser Feast	minor	
+1954:0901	1954	01-13	Hilary, Bishop of Poitiers and Doctor, 368	Lesser Feast	minor	
+1954:0902	1954	01-17	Antony of Egypt, Abbot, 356	Lesser Feast	minor	
+1954:0903	1954	01-19	Wulfstan, Bishop of Worcester, 1095	Lesser Feast	minor	
+1954:0904	1954	01-20	Fabian and Sebastian, Martyrs, 250	Lesser Feast	minor	
+1954:0905	1954	01-21	Agnes, Roman Virgin and Martyr, c. 304	Lesser Feast	minor	
+1954:0906	1954	01-22	Vincent, Spanish Deacon and Martyr, c. 304	Lesser Feast	minor	
+1954:0907	1954	01-24	Timothy	Lesser Feast	minor	
+1954:0908	1954	01-25	The Conversion of St. Paul	Greater Feast	major	
+1954:0909	1954	01-26	Polycarp, Bishop of Smyrna and Martyr, c. 155	Lesser Feast	minor	
+1954:0910	1954	01-27	John Chrysostom, Bishop of Constantinople and Doctor, 407	Lesser Feast	minor	
+1954:0911	1954	02-02	The Purification of the Blessed Virgin Mary	Greater Feast	major	
+1954:0912	1954	02-03	Anskar of Sweden, Bishop, 864	Lesser Feast	minor	
+1954:0913	1954	02-04	Gilbert of Sempringham, 1189	Lesser Feast	minor	
+1954:0914	1954	02-05	Agatha, Virgin and Martyr, 250	Lesser Feast	minor	
+1954:0915	1954	02-14	Valentine, Martyr, 269	Lesser Feast	minor	
+1954:0916	1954	02-20	African Missionaries and Martyrs	Lesser Feast	minor	
+1954:0917	1954	02-24	St. Matthias, Apostle	Greater Feast	major	
+1954:0918	1954	02-27	George Herbert, Presbyter, 1632	Commemoration	commemoration	
+1954:0919	1954	03-01	David, Bishop of Menevia, 6th century	Lesser Feast	minor	
+1954:0920	1954	03-02	Chad, Bishop of Lichfield, 672	Lesser Feast	minor	
+1954:0921	1954	03-07	Perpetua and her Companions, Carthaginian Martyrs, 203	Lesser Feast	minor	
+1954:0922	1954	03-08	Thomas Aquinas, Doctor, 1274	Lesser Feast	minor	
+1954:0923	1954	03-12	Gregory the Great, Bishop of Rome and Doctor, 604	Lesser Feast	minor	
+1954:0924	1954	03-17	Patrick of Ireland, Bishop, 461	Lesser Feast	minor	
+1954:0925	1954	03-18	Cyril of Jerusalem, Bishop and Confessor, c. 386	Lesser Feast	minor	
+1954:0926	1954	03-19	Joseph, Foster-father of our Lord	Lesser Feast	minor	
+1954:0927	1954	03-19	Thomas Ken, Bishop, 1711	Commemoration	commemoration	
+1954:0928	1954	03-20	Cuthbert, Bishop of Lindisfarne, 687	Lesser Feast	minor	
+1954:0929	1954	03-21	Benedict, Abbot of Monte Cassino, c. 540	Lesser Feast	minor	
+1954:0930	1954	03-25	The Annunciation of the Blessed Virgin Mary	Greater Feast	major	
+1954:0931	1954	03-29	John Keble, Presbyter, 1866	Commemoration	commemoration	
+1954:0932	1954	04-03	Richard, Bishop of Chichester, 1253	Lesser Feast	minor	
+1954:0933	1954	04-04	Ambrose, Bishop of Milan and Doctor, 397	Lesser Feast	minor	
+1954:0934	1954	04-06	William Law, Presbyter, 1761	Commemoration	commemoration	
+1954:0935	1954	04-11	Leo the Great, Bishop of Rome and Doctor, 461	Lesser Feast	minor	
+1954:0936	1954	04-11	George Augustus Selwyn, Bishop, 1878	Commemoration	commemoration	
+1954:0937	1954	04-14	Justin, Martyr and Doctor, c. 165	Lesser Feast	minor	
+1954:0938	1954	04-19	Alphege, Archbishop of Canterbury and Martyr, 1012	Lesser Feast	minor	
+1954:0939	1954	04-21	Anselm, Archbishop of Canterbury and Doctor, 1109	Lesser Feast	minor	
+1954:0940	1954	04-23	George, Martyr	Lesser Feast	minor	
+1954:0941	1954	04-24	Wilfrid of York, Bishop and Confessor, 709	Lesser Feast	minor	
+1954:0942	1954	04-25	St. Mark, Evangelist	Greater Feast	major	
+1954:0943	1954	04-30	Catherine of Siena, Virgin, 1380	Lesser Feast	minor	
+1954:0944	1954	05-01	St. Philip and St. James, Apostles	Greater Feast	major	
+1954:0945	1954	05-02	Athanasius, Bishop of Alexandria and Doctor, 373	Lesser Feast	minor	
+1954:0946	1954	05-04	Monnica, Matron, 387	Lesser Feast	minor	
+1954:0947	1954	05-06	St. John Evangelist, ante Portam Latinam	Lesser Feast	minor	
+1954:0948	1954	05-09	Gregory of Nazianzus, Bishop and Doctor, 390	Lesser Feast	minor	
+1954:0949	1954	05-13	The Martyrs of Uganda, 1886	Commemoration	commemoration	
+1954:0950	1954	05-19	Dunstan, Archbishop of Canterbury, 988	Lesser Feast	minor	
+1954:0951	1954	05-25	Aldhelm, Bishop of Sherborne, 709	Lesser Feast	minor	
+1954:0952	1954	05-26	Augustine, first Archbishop of Canterbury, 605	Lesser Feast	minor	
+1954:0953	1954	05-27	Venerable Bede of Jarrow, Presbyter and Doctor, 735	Lesser Feast	minor	
+1954:0954	1954	05-30	Joan of Arc, 1431	Lesser Feast	minor	
+1954:0955	1954	06-02	Martyrs of Lyons, 177	Lesser Feast	minor	
+1954:0956	1954	06-05	Boniface, Bishop of Mainz and Martyr, c. 755	Lesser Feast	minor	
+1954:0957	1954	06-09	Columba, Abbot of Iona, 597	Lesser Feast	minor	
+1954:0958	1954	06-10	Margaret of Scotland, Queen, 1093	Lesser Feast	minor	
+1954:0959	1954	06-11	St. Barnabas, Apostle	Greater Feast	major	
+1954:0960	1954	06-14	Basil, Bishop of Caesarea in Cappadocia and Doctor, 379	Lesser Feast	minor	
+1954:0961	1954	06-18	Bernard Mizeki, Martyr, 1896	Commemoration	commemoration	
+1954:0962	1954	06-22	Alban, Martyr, c. 304	Lesser Feast	minor	
+1954:0963	1954	06-24	The Nativity of St. John Baptist	Greater Feast	major	
+1954:0964	1954	06-28	Irenaeus, Bishop of Lyons and Doctor, c. 202	Lesser Feast	minor	
+1954:0965	1954	06-29	St. Peter and St. Paul, Apostles and Martyrs	Greater Feast	major	
+1954:0966	1954	07-02	The Visitation of the Blessed Virgin Mary	Lesser Feast	minor	
+1954:0967	1954	07-13	Silas	Lesser Feast	minor	
+1954:0968	1954	07-15	Swithun, Bishop of Winchester, c. 862; translated 971	Lesser Feast	minor	
+1954:0969	1954	07-16	Osmund, Bishop of Salisbury, 1099	Lesser Feast	minor	
+1954:0970	1954	07-20	Margaret, Virgin and Martyr at Antioch in Pisidia	Lesser Feast	minor	
+1954:0971	1954	07-22	St. Mary Magdalene	Greater Feast	major	
+1954:0972	1954	07-25	St. James the Great, Apostle and Martyr	Greater Feast	major	
+1954:0973	1954	07-26	Anne, Mother to the Blessed Virgin Mary	Lesser Feast	minor	
+1954:0974	1954	07-29	William Wilberforce, 1833	Commemoration	commemoration	
+1954:0975	1954	07-30	Mary and Martha of Bethany	Lesser Feast	minor	
+1954:0976	1954	07-31	Germanus and Lupus, Bishops and Confessors	Lesser Feast	minor	
+1954:0977	1954	08-01	St. Peter's Chains	Greater Feast	major	
+1954:0978	1954	08-04	Dominic, Confessor, 1221	Lesser Feast	minor	
+1954:0979	1954	08-05	Oswald, King of Northumbria and Martyr, 642	Lesser Feast	minor	
+1954:0980	1954	08-06	The Transfiguration of our Lord	Greater Feast	major	
+1954:0981	1954	08-07	The Name of Jesus	Lesser Feast	minor	
+1954:0982	1954	08-10	Laurence, Deacon at Rome and Martyr, 258	Lesser Feast	minor	
+1954:0983	1954	08-15	The Falling asleep of the Blessed Virgin Mary	Lesser Feast	minor	
+1954:0984	1954	08-20	Bernard of Clairvaux, Abbot, 1153	Lesser Feast	minor	
+1954:0985	1954	08-24	St. Bartholomew, Apostle	Greater Feast	major	
+1954:0986	1954	08-28	Augustine, Bishop of Hippo in Africa and Doctor, 430	Lesser Feast	minor	
+1954:0987	1954	08-29	The Beheading of St. John Baptist	Lesser Feast	minor	
+1954:0988	1954	08-31	Aidan, Bishop of Lindisfarne, 651	Lesser Feast	minor	
+1954:0989	1954	09-01	Giles of Provence, Abbot, c. 720	Lesser Feast	minor	
+1954:0990	1954	09-01	Robert Gray, Bishop, 1872	Commemoration	commemoration	
+1954:0991	1954	09-08	The Nativity of the Blessed Virgin Mary	Greater Feast	major	
+1954:0992	1954	09-13	Cyprian, Bishop of Carthage and Martyr, 258	Lesser Feast	minor	
+1954:0993	1954	09-14	Holy Cross Day	Lesser Feast	minor	
+1954:0994	1954	09-16	Ninian, Bishop of Galloway, c. 430	Lesser Feast	minor	
+1954:0995	1954	09-17	Lambert, Bishop of Maestricht and Martyr, 709	Lesser Feast	minor	
+1954:0996	1954	09-19	Theodore of Tarsus, Archbishop of Canterbury, 690	Lesser Feast	minor	
+1954:0997	1954	09-20	John Coleridge Patteson, Bishop and Martyr, 1871	Commemoration	commemoration	
+1954:0998	1954	09-21	St. Matthew, Apostle and Evangelist	Greater Feast	major	
+1954:0999	1954	09-25	Lancelot Andrewes, Bishop, 1626	Commemoration	commemoration	
+1954:1000	1954	09-29	St. Michael and All Angels	Greater Feast	major	
+1954:1001	1954	09-30	Jerome, Presbyter and Doctor, 420	Lesser Feast	minor	
+1954:1002	1954	10-01	Remigius, Bishop of Rheims and Confessor, c. 530	Lesser Feast	minor	
+1954:1003	1954	10-04	Francis of Assisi, 1226	Lesser Feast	minor	
+1954:1004	1954	10-06	Faith of Aquitaine, Virgin and Martyr, c. 304	Lesser Feast	minor	
+1954:1005	1954	10-09	Denys, Bishop and Martyr	Lesser Feast	minor	
+1954:1006	1954	10-10	Paulinus, Bishop and Confessor, 644	Lesser Feast	minor	
+1954:1007	1954	10-11	Philip the Deacon	Lesser Feast	minor	
+1954:1008	1954	10-13	Edward the King and Confessor, 1066; translated 1163	Lesser Feast	minor	
+1954:1009	1954	10-16	Henry Martyn, Presbyter, 1812	Commemoration	commemoration	
+1954:1010	1954	10-17	Etheldreda, Queen and Abbess of Ely, 679	Lesser Feast	minor	
+1954:1011	1954	10-18	St. Luke, Evangelist	Greater Feast	major	
+1954:1012	1954	10-19	Frideswide, Virgin, c. 735	Lesser Feast	minor	
+1954:1013	1954	10-23	James, the Lord's Brother	Lesser Feast	minor	
+1954:1014	1954	10-25	Crispin and Crispinian, Martyrs	Lesser Feast	minor	
+1954:1015	1954	10-26	Alfred the Great, King, c. 899	Commemoration	commemoration	
+1954:1016	1954	10-28	St. Simon and St. Jude, Apostles	Greater Feast	major	
+1954:1017	1954	10-29	James Hannington, Bishop and Martyr, 1885	Commemoration	commemoration	
+1954:1018	1954	11-01	All Saints' Day	Greater Feast	major	
+1954:1019	1954	11-02	The Commemoration of All Souls	Lesser Feast	minor	
+1954:1020	1954	11-06	Leonard, Abbot, c. 559	Lesser Feast	minor	
+1954:1021	1954	11-07	Willibrord, Bishop of Utrecht, 738	Lesser Feast	minor	
+1954:1022	1954	11-08	Saints, Martyrs, and Doctors of the Church of England	Lesser Feast	minor	
+1954:1023	1954	11-11	Martin, Bishop of Tours, c. 397	Lesser Feast	minor	
+1954:1024	1954	11-12	Charles Simeon, Presbyter, 1836	Commemoration	commemoration	
+1954:1025	1954	11-16	Edmund, Archbishop of Canterbury, 1240	Lesser Feast	minor	
+1954:1026	1954	11-17	Hugh, Bishop of Lincoln, 1200	Lesser Feast	minor	
+1954:1027	1954	11-18	Hilda, Abbess of Whitby, 680	Lesser Feast	minor	
+1954:1028	1954	11-19	Elizabeth of Hungary, 1231	Lesser Feast	minor	
+1954:1029	1954	11-20	Edmund, King of East Anglia and Martyr, 870	Lesser Feast	minor	
+1954:1030	1954	11-22	Cecilia, Virgin and Martyr at Rome, c. 230	Lesser Feast	minor	
+1954:1031	1954	11-23	Clement, Bishop of Rome and Martyr, c. 100	Lesser Feast	minor	
+1954:1032	1954	11-25	Catherine of Alexandria, Virgin and Martyr	Lesser Feast	minor	
+1954:1033	1954	11-30	St. Andrew, Apostle	Greater Feast	major	
+1954:1034	1954	12-01	Nicholas Ferrar, Deacon, 1637	Commemoration	commemoration	
+1954:1035	1954	12-03	Birinus, Bishop of Dorchester, c. 650	Lesser Feast	minor	
+1954:1036	1954	12-04	Clement of Alexandria, Doctor, c. 210	Lesser Feast	minor	
+1954:1037	1954	12-06	Nicolas, Bishop of Myra in Lycia, 4th century	Lesser Feast	minor	
+1954:1038	1954	12-08	The Conception of the Blessed Virgin Mary	Lesser Feast	minor	
+1954:1039	1954	12-13	Lucy, Virgin and Martyr, 303	Lesser Feast	minor	
+1954:1040	1954	12-16	O Sapientia, the first Advent Anthem	Calendar note	unranked	
+1954:1041	1954	12-17	Ignatius, Bishop of Antioch and Martyr in Rome, c. 110	Lesser Feast	minor	
+1954:1042	1954	12-21	St. Thomas, Apostle	Greater Feast	major	
+1954:1043	1954	12-25	Christmas Day	Greater Feast	major	
+1954:1044	1954	12-26	St. Stephen, the first Martyr	Greater Feast	major	
+1954:1045	1954	12-27	St. John, Apostle and Evangelist	Greater Feast	major	
+1954:1046	1954	12-28	Innocents' Day	Greater Feast	major	
+1954:1047	1954	12-29	Thomas, Archbishop of Canterbury and Martyr, 1170	Lesser Feast	minor	
+sarum:1048	sarum	01-01	Circumcisio Domini (The Circumcision of the Lord)	Minus duplex, ix lectiones	major	
+sarum:1049	sarum	01-02	Octava S. Stephani (Octave of St Stephen)	Invitatorium duplex, iii lectiones cum regimine chori	middle	
+sarum:1050	sarum	01-03	Octava S. Johannis (Octave of St John)	Invitatorium duplex, iii lectiones cum regimine chori	middle	
+sarum:1051	sarum	01-04	Octava Innocentium (Octave of the Holy Innocents)	Invitatorium duplex, iii lectiones cum regimine chori	middle	
+sarum:1052	sarum	01-05	Vigilia (Vigil of the Epiphany)	Vigilia	vigil/fast	
+sarum:1053	sarum	01-05	Octava S. Thomae (Octave of St Thomas of Canterbury)	Memoria tantum	commemoration	
+sarum:1054	sarum	01-05	S. Edwardi regis et confessoris (St Edward, King and Confessor)	Memoria	commemoration	
+sarum:1055	sarum	01-06	Epiphania Domini (The Epiphany of the Lord)	Duplex festum principale, ix lectiones	major	
+sarum:1056	sarum	01-08	Luciani presbyteri sociorumque ejus martyrum (St Lucian, priest, and his companions, martyrs)	Memoria tantum	commemoration	
+sarum:1057	sarum	01-13	Octava Epiphaniae (Octave of the Epiphany)	ix lectiones	middle	
+sarum:1058	sarum	01-13	S. Hilarii (St Hilary)	Mediae lectiones	commemoration	
+sarum:1059	sarum	01-14	S. Felicis presbyteri et martyris (St Felix, priest and martyr)	iii lectiones	minor	
+sarum:1060	sarum	01-15	Mauri abbatis et confessoris (St Maurus, abbot and confessor)	iii lectiones	minor	
+sarum:1061	sarum	01-16	Marcelli papae et martyris (St Marcellus, pope and martyr)	iii lectiones	minor	
+sarum:1062	sarum	01-17	Sulpicii episcopi et confessoris (St Sulpicius, bishop and confessor)	iii lectiones	minor	
+sarum:1063	sarum	01-18	Priscae virginis et martyris (St Prisca, virgin and martyr)	iii lectiones	minor	
+sarum:1064	sarum	01-19	Wulstani episcopi et confessoris (St Wulfstan, bishop and confessor)	ix lectiones	middle	
+sarum:1065	sarum	01-20	Fabiani et Sebastiani martyrum (SS Fabian and Sebastian, martyrs)	ix lectiones, expositio nulla	middle	
+sarum:1066	sarum	01-21	Agnetis virginis et martyris (St Agnes, virgin and martyr)	ix lectiones, expositio nulla	middle	
+sarum:1067	sarum	01-22	Vincentii levitae et martyris (St Vincent, deacon and martyr)	ix lectiones, expositio nulla	middle	
+sarum:1068	sarum	01-22	et Anastasii (and St Anastasius)	no rank given	unranked	
+sarum:1069	sarum	01-25	Conversio Pauli (The Conversion of St Paul)	Invitatorium triplex, ix lectiones	middle	
+sarum:1070	sarum	01-25	S. Praejecti (St Praejectus)	Memoria	commemoration	
+sarum:1071	sarum	01-27	Juliani episcopi et confessoris (St Julian, bishop and confessor)	Invitatorium duplex, iii lectiones cum nocturno	minor	
+sarum:1072	sarum	01-28	Agnetis secundo (St Agnes, the second feast)	Invitatorium duplex, iii lectiones	minor	
+sarum:1073	sarum	01-30	Batildis reginae virginis non martyris (St Bathild, queen, virgin not martyr)	iii lectiones	minor	
+sarum:1074	sarum	02-01	Brigidae virginis non martyris (St Bridget, virgin not martyr)	iii lectiones	minor	
+sarum:1075	sarum	02-02	Purificatio Beatae Mariae Virginis (The Purification of the Blessed Virgin Mary)	Majus duplex, ix lectiones	major	
+sarum:1076	sarum	02-03	Blasii episcopi et martyris (St Blaise, bishop and martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1077	sarum	02-05	Agathae virginis et martyris (St Agatha, virgin and martyr)	ix lectiones, expositio nulla	middle	
+sarum:1078	sarum	02-06	Vedasti et Amandi episcoporum et confessorum (SS Vedast and Amand, bishops and confessors)	ix lectiones	middle	
+sarum:1079	sarum	02-10	Scolasticae virginis non martyris (St Scholastica, virgin not martyr)	iii lectiones	minor	
+sarum:1080	sarum	02-14	Valentini martyris (St Valentine, martyr)	iii lectiones	minor	
+sarum:1081	sarum	02-16	Julianae virginis et martyris (St Juliana, virgin and martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1082	sarum	02-22	Cathedra S. Petri (The Chair of St Peter)	Invitatorium triplex, ix lectiones	middle	
+sarum:1083	sarum	02-24	Mathiae apostoli (St Matthias, Apostle)	Inferius duplex, ix lectiones	major	
+sarum:1084	sarum	03-01	Davidis episcopi et confessoris (St David, bishop and confessor)	ix lectiones	middle	
+sarum:1085	sarum	03-02	Ceddae episcopi et confessoris (St Chad, bishop and confessor)	ix lectiones	middle	
+sarum:1086	sarum	03-07	Perpetuae et Felicitatis martyrum (SS Perpetua and Felicity, martyrs)	iii lectiones	minor	
+sarum:1087	sarum	03-12	Gregorii papae (St Gregory, pope)	Inferius duplex, ix lectiones, expositio nulla	major	
+sarum:1088	sarum	03-18	Edwardi regis et martyris (St Edward, King and Martyr)	ix lectiones, expositio nulla	middle	
+sarum:1089	sarum	03-20	Cuthberti episcopi et confessoris (St Cuthbert, bishop and confessor)	ix lectiones, expositio nulla	middle	
+sarum:1090	sarum	03-21	Benedicti abbatis (St Benedict, abbot)	ix lectiones, expositio nulla	middle	
+sarum:1091	sarum	03-25	Annunciatio dominica (The Annunciation of the Lord)	Minus duplex, ix lectiones	major	
+sarum:1092	sarum	03-27	Resurrectio Domini (The Resurrection of the Lord, historical date)	Festum principale, iii lectiones	major	?
+sarum:1093	sarum	04-03	Richardi episcopi et confessoris (St Richard, bishop and confessor)	ix lectiones	middle	
+sarum:1094	sarum	04-04	Ambrosii (St Ambrose)	Inferius duplex cum regimine chori, ix lectiones	major	
+sarum:1095	sarum	04-14	Tiburtii et Valeriani martyrum (SS Tiburtius and Valerian, martyrs)	iii lectiones	minor	
+sarum:1096	sarum	04-19	Alphegi archiepiscopi et martyris (St Alphege, archbishop and martyr)	iii lectiones	minor	
+sarum:1097	sarum	04-23	Georgii martyris (St George, martyr)	Festum duplex cum regimine chori, iii lectiones	major	
+sarum:1098	sarum	04-25	Marci evangelistae (St Mark, Evangelist)	Inferius duplex, iii lectiones cum regimine chori	major	
+sarum:1099	sarum	04-28	Vitalis martyris (St Vitalis, martyr)	iii lectiones cum regimine chori	middle	
+sarum:1100	sarum	04-30	Erkenwaldi episcopi et confessoris (St Erkenwald, bishop and confessor)	Inferius duplex, iii lectiones (?)	major	?
+sarum:1101	sarum	05-01	Philippi et Jacobi (SS Philip and James, Apostles)	Inferius duplex cum regimine chori, iii lectiones	major	
+sarum:1102	sarum	05-03	Inventio Crucis (The Finding of the Holy Cross)	Minus duplex cum regimine chori, iii lectiones	major	
+sarum:1103	sarum	05-03	Alexandri, Eventii et Theodoli martyrum (SS Alexander, Eventius and Theodulus, martyrs)	Memoria	commemoration	
+sarum:1104	sarum	05-06	Johannis ante Portam Latinam (St John before the Latin Gate)	Invitatorium triplex, iii lectiones cum regimine chori	middle	
+sarum:1105	sarum	05-07	Johannis de Beverlaco (St John of Beverley)	iii lectiones cum regimine chori	middle	
+sarum:1106	sarum	05-09	Translatio S. Nicholai episcopi (Translation of St Nicholas, bishop)	Cum regimine chori (?)	middle	?
+sarum:1107	sarum	05-10	Gordiani et Epimachi martyrum (SS Gordian and Epimachus, martyrs)	iii lectiones	minor	
+sarum:1108	sarum	05-12	Nerei et Achillei et Pancratii martyrum (SS Nereus, Achilleus and Pancras, martyrs)	iii lectiones	minor	
+sarum:1109	sarum	05-19	Dunstani archiepiscopi et confessoris (St Dunstan, archbishop and confessor)	iii lectiones cum regimine chori, expositio nulla	middle	
+sarum:1110	sarum	05-19	S. Potentianae virginis et martyris (St Pudentiana, virgin and martyr)	Memoria	commemoration	
+sarum:1111	sarum	05-25	Aldelmi episcopi et confessoris (St Aldhelm, bishop and confessor)	ix lectiones	middle	
+sarum:1112	sarum	05-25	S. Urbani (St Urban)	Mediae lectiones	commemoration	
+sarum:1113	sarum	05-26	Augustini episcopi et confessoris, Anglorum apostoli (St Augustine of Canterbury, bishop and confessor, Apostle of the English)	Inferius duplex, ix lectiones	major	
+sarum:1114	sarum	05-28	Germani episcopi et confessoris (St Germanus of Paris, bishop and confessor)	iii lectiones	minor	
+sarum:1115	sarum	05-31	Petronillae virginis non martyris (St Petronilla, virgin not martyr)	iii lectiones cum nocturno	minor	
+sarum:1116	sarum	06-01	Nichomedis martyris (St Nicomedes, martyr)	iii lectiones	minor	
+sarum:1117	sarum	06-02	Marcellini et Petri martyrum (SS Marcellinus and Peter, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1118	sarum	06-05	Bonifacii episcopi sociorumque ejus martyrum (St Boniface, bishop, and his companions, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1119	sarum	06-08	Medardi et Gildardi episcoporum et confessorum (SS Medard and Gildard, bishops and confessors)	iii lectiones	minor	
+sarum:1120	sarum	06-09	Translatio Edmundi archiepiscopi et confessoris (Translation of St Edmund of Canterbury, archbishop and confessor)	Invitatorium triplex, iii lectiones	minor	
+sarum:1121	sarum	06-11	Barnabae apostoli (St Barnabas, Apostle)	Invitatorium triplex, ix lectiones	middle	
+sarum:1122	sarum	06-12	Basilidis, Cirini, Naboris, Nazarii martyrum (SS Basilides, Cyrinus, Nabor and Nazarius, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1123	sarum	06-14	Basilii episcopi et confessoris (St Basil, bishop and confessor)	iii lectiones	minor	
+sarum:1124	sarum	06-15	Viti, Modesti et Crescentiae martyrum (SS Vitus, Modestus and Crescentia, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1125	sarum	06-16	Translatio S. Richardi episcopi et confessoris (Translation of St Richard, bishop and confessor)	ix lectiones	middle	
+sarum:1126	sarum	06-18	Marci et Marcelliani martyrum (SS Mark and Marcellian, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1127	sarum	06-19	Gervasii et Prothasii martyrum (SS Gervase and Protase, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1128	sarum	06-20	Translatio S. Edwardi regis et martyris (Translation of St Edward, King and Martyr)	ix lectiones	middle	
+sarum:1129	sarum	06-22	Albani martyris (St Alban, martyr)	ix lectiones, expositio nulla	middle	
+sarum:1130	sarum	06-23	Etheldredae virginis non martyris (St Etheldreda, virgin not martyr)	iii lectiones cum nocturno	minor	
+sarum:1131	sarum	06-23	Vigilia (Vigil of the Nativity of St John the Baptist)	Vigilia	vigil/fast	
+sarum:1132	sarum	06-24	Nativitas S. Johannis Baptistae (The Nativity of St John the Baptist)	Minus duplex, ix lectiones	major	
+sarum:1133	sarum	06-26	Johannis et Pauli martyrum (SS John and Paul, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1134	sarum	06-28	Leonis papae et confessoris (St Leo, pope and confessor)	iii lectiones cum nocturno	minor	
+sarum:1135	sarum	06-28	Vigilia (Vigil of SS Peter and Paul)	Vigilia	vigil/fast	
+sarum:1136	sarum	06-29	Apostolorum Petri et Pauli (SS Peter and Paul, Apostles)	Minus duplex, ix lectiones	major	
+sarum:1137	sarum	06-30	Commemoratio S. Pauli (The Commemoration of St Paul)	Invitatorium triplex, ix lectiones	middle	
+sarum:1138	sarum	07-01	Octava S. Johannis Baptistae (Octave of St John the Baptist)	Invitatorium duplex, iii lectiones	minor	
+sarum:1139	sarum	07-02	Festum Visitationis B. Mariae Virginis (The Visitation of the Blessed Virgin Mary)	Majus duplex, ix lectiones	major	
+sarum:1140	sarum	07-04	Translatio et Ordinatio S. Martini episcopi (Translation and Ordination of St Martin, bishop)	ix lectiones	middle	
+sarum:1141	sarum	07-06	Octava apostolorum Petri et Pauli (Octave of SS Peter and Paul)	Invitatorium triplex, ix lectiones	middle	
+sarum:1142	sarum	07-07	Translatio Thomae archiepiscopi (Translation of St Thomas of Canterbury, archbishop)	Minus duplex, ix lectiones	major	
+sarum:1143	sarum	07-09	Octava S. Mariae virginis (Octave of the Visitation of the Blessed Virgin Mary)	Invitatorium triplex, ix lectiones	middle	
+sarum:1144	sarum	07-09	Processi et Martiniani, et Swithuni (SS Processus and Martinian; St Swithun)	Memoria	commemoration	
+sarum:1145	sarum	07-10	SS. Septem Fratrum martyrum (The Seven Brothers, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1146	sarum	07-11	Translatio S. Benedicti abbatis (Translation of St Benedict, abbot)	ix lectiones	middle	
+sarum:1147	sarum	07-15	Translatio Swithini sociorumque ejus episcoporum et confessorum (Translation of St Swithun and his companions, bishops and confessors)	ix lectiones	middle	
+sarum:1148	sarum	07-16	Translatio S. Osmundi episcopi et confessoris (Translation of St Osmund, bishop and confessor)	ix lectiones (?)	middle	?
+sarum:1149	sarum	07-17	Kenelmi regis et martyris (St Kenelm, king and martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1150	sarum	07-18	Arnulphi episcopi et martyris (St Arnulf, bishop and martyr)	iii lectiones	minor	
+sarum:1151	sarum	07-20	Margaretae virginis et martyris (St Margaret, virgin and martyr)	ix lectiones	middle	
+sarum:1152	sarum	07-21	Praxedis virginis (St Praxedes, virgin)	iii lectiones	minor	
+sarum:1153	sarum	07-22	Mariae Magdalenae (St Mary Magdalene)	Invitatorium triplex, ix lectiones	middle	
+sarum:1154	sarum	07-22	S. Wandragesilli (St Wandrille)	Memoria	commemoration	
+sarum:1155	sarum	07-23	Apollinaris episcopi et martyris (St Apollinaris, bishop and martyr)	iii lectiones	minor	
+sarum:1156	sarum	07-24	Christinae virginis et martyris (St Christina, virgin and martyr)	iii lectiones cum nocturno	minor	
+sarum:1157	sarum	07-24	Vigilia (Vigil of St James)	Vigilia	vigil/fast	
+sarum:1158	sarum	07-25	Jacobi apostoli (St James, Apostle)	Inferius duplex, ix lectiones	major	
+sarum:1159	sarum	07-25	Christofori et Cucufati martyrum (SS Christopher and Cucuphas, martyrs)	Memoria	commemoration	
+sarum:1160	sarum	07-26	Annae matris B. Mariae Virginis (St Anne, mother of the Blessed Virgin Mary)	Invitatorium triplex, ix lectiones	middle	
+sarum:1161	sarum	07-26	Septem Dormientium (The Seven Sleepers)	Memoria	commemoration	
+sarum:1162	sarum	07-27	SS. Septem Dormientium martyrum (The Seven Sleepers, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1163	sarum	07-28	Sansonis episcopi et confessoris (St Samson, bishop and confessor)	Invitatorium duplex, iii lectiones	minor	
+sarum:1164	sarum	07-28	S. Panthaleonis (St Pantaleon)	Memoria	commemoration	
+sarum:1165	sarum	07-29	Felicis, Simplicii, Faustini et Beatricis martyrum (SS Felix, Simplicius, Faustinus and Beatrice, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1166	sarum	07-30	Abdon et Sennes martyrum (SS Abdon and Sennen, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1167	sarum	07-31	Germani Autissiodorensis episcopi et confessoris (St Germanus of Auxerre, bishop and confessor)	Invitatorium simplex, iii lectiones	minor	
+sarum:1168	sarum	08-01	Ad Vincula S. Petri (St Peter's Chains)	Invitatorium triplex, ix lectiones	middle	
+sarum:1169	sarum	08-01	SS. Machabaeorum (The Holy Maccabees)	no rank given	unranked	
+sarum:1170	sarum	08-02	Stephani papae et martyris (St Stephen, pope and martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1171	sarum	08-03	Inventio S. Stephani prothomartyris sociorumque ejus (The Finding of St Stephen, protomartyr, and his companions)	ix lectiones, expositio nulla	middle	
+sarum:1172	sarum	08-05	Oswaldi regis et martyris (St Oswald, king and martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1173	sarum	08-05	Mariae de Nivibus (St Mary of the Snows)	no rank given	unranked	
+sarum:1174	sarum	08-06	Transfiguratio Domini nostri Jesu Christi (The Transfiguration of our Lord Jesus Christ)	Minus duplex, ix lectiones	major	
+sarum:1175	sarum	08-06	Sixti, Felicissimi et Agapiti martyrum (SS Sixtus, Felicissimus and Agapitus, martyrs)	Memoria	commemoration	
+sarum:1176	sarum	08-07	Festum dulcissimi Nominis Jesu (The Most Sweet Name of Jesus)	Majus duplex, ix lectiones	major	
+sarum:1177	sarum	08-08	Ciriaci sociorumque ejus martyrum (St Cyriacus and his companions, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1178	sarum	08-09	Romani martyris (St Romanus, martyr)	iii lectiones cum nocturno	minor	
+sarum:1179	sarum	08-09	Vigilia (Vigil of St Lawrence)	Vigilia	vigil/fast	
+sarum:1180	sarum	08-10	Laurentii martyris (St Lawrence, martyr)	Invitatorium triplex, ix lectiones	middle	
+sarum:1181	sarum	08-11	Tiburtii martyris (St Tiburtius, martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1182	sarum	08-13	Ipoliti sociorumque ejus martyrum (St Hippolytus and his companions, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1183	sarum	08-14	Octava Nominis Jesu (Octave of the Name of Jesus)	Invitatorium triplex, ix lectiones	middle	
+sarum:1184	sarum	08-14	Eusebii presbyteri (St Eusebius, priest)	no rank given	unranked	
+sarum:1185	sarum	08-14	Vigilia (Vigil of the Assumption)	Vigilia	vigil/fast	
+sarum:1186	sarum	08-15	Assumptio B. Mariae virginis (The Assumption of the Blessed Virgin Mary)	Festum majus duplex et principale, ix lectiones	major	
+sarum:1187	sarum	08-17	Octava S. Laurentii (Octave of St Lawrence)	no rank given	unranked	
+sarum:1188	sarum	08-18	Agapiti martyris (St Agapitus, martyr)	Memoria	commemoration	
+sarum:1189	sarum	08-19	Magni martyris (St Magnus, martyr)	Memoria	commemoration	
+sarum:1190	sarum	08-22	Octava Assumptionis B. Mariae (Octave of the Assumption)	Invitatorium triplex, ix lectiones	middle	
+sarum:1191	sarum	08-22	Timothei et Symphoriani (SS Timothy and Symphorian)	Memoria	commemoration	
+sarum:1192	sarum	08-23	Thimotei et Apollinaris martyrum (SS Timothy and Apollinaris, martyrs)	iii lectiones cum nocturno	minor	
+sarum:1193	sarum	08-23	Vigilia (Vigil of St Bartholomew)	Vigilia	vigil/fast	
+sarum:1194	sarum	08-24	Bartholomei apostoli (St Bartholomew, Apostle)	Inferius duplex, ix lectiones, expositio nulla	major	
+sarum:1195	sarum	08-24	S. Audoeni (St Ouen)	Memoria	commemoration	
+sarum:1196	sarum	08-27	Ruffi martyris (St Rufus, martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1197	sarum	08-28	Augustini episcopi et doctoris (St Augustine of Hippo, bishop and doctor)	Inferius duplex, ix lectiones	major	
+sarum:1198	sarum	08-28	Hermetis (St Hermes)	Memoria tantum	commemoration	
+sarum:1199	sarum	08-29	Decollatio S. Johannis Baptistae (The Beheading of St John the Baptist)	Invitatorium triplex, ix lectiones	middle	
+sarum:1200	sarum	08-29	S. Sabinae (St Sabina)	Memoria	commemoration	
+sarum:1201	sarum	08-30	Felicis et Adaucti martyrum (SS Felix and Adauctus, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1202	sarum	08-31	Cuthburgae virginis non martyris (St Cuthburga, virgin not martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1203	sarum	09-01	Egidii abbatis (St Giles, abbot)	ix lectiones	middle	
+sarum:1204	sarum	09-01	S. Prisci (St Priscus)	Mediae lectiones	commemoration	
+sarum:1205	sarum	09-03	Ordinatio S. Gregorii papae (The Ordination of St Gregory, pope)	ix lectiones (?)	middle	?
+sarum:1206	sarum	09-04	Translatio S. Cuthberti episcopi et confessoris (Translation of St Cuthbert, bishop and confessor)	ix lectiones	middle	
+sarum:1207	sarum	09-05	Bertini abbatis et confessoris (St Bertin, abbot and confessor)	iii lectiones cum nocturno	minor	
+sarum:1208	sarum	09-08	Nativitas B. Mariae (The Nativity of the Blessed Virgin Mary)	Majus duplex, ix lectiones	major	
+sarum:1209	sarum	09-09	Gorgonii martyris (St Gorgonius, martyr)	Memoria tantum	commemoration	
+sarum:1210	sarum	09-11	SS. Prothi et Jacincti martyrum (SS Protus and Hyacinth, martyrs)	Memoria tantum	commemoration	
+sarum:1211	sarum	09-14	Exaltatio S. Crucis (The Exaltation of the Holy Cross)	Minus duplex, ix lectiones, expositio nulla	major	
+sarum:1212	sarum	09-14	Cornelii et Cypriani martyrum (SS Cornelius and Cyprian, martyrs)	Memoria	commemoration	
+sarum:1213	sarum	09-15	Octava Nativitatis Mariae (Octave of the Nativity of the Blessed Virgin Mary)	Invitatorium triplex	middle	?
+sarum:1214	sarum	09-15	S. Nichomedis (St Nicomedes)	Memoria	commemoration	?
+sarum:1215	sarum	09-16	Edithae virginis non martyris (St Edith, virgin not martyr)	ix lectiones, expositio nulla	middle	
+sarum:1216	sarum	09-16	S. Eufemiae, Luciae et Geminiani (SS Euphemia, Lucy and Geminianus)	Mediae lectiones	commemoration	
+sarum:1217	sarum	09-17	Lamberti episcopi et martyris (St Lambert, bishop and martyr)	iii lectiones	minor	
+sarum:1218	sarum	09-20	Vigilia (Vigil of St Matthew)	Vigilia	vigil/fast	
+sarum:1219	sarum	09-21	Mathei apostoli et evangelistae (St Matthew, Apostle and Evangelist)	Inferius duplex, ix lectiones	major	
+sarum:1220	sarum	09-21	S. Laudi (St Laud)	Memoria	commemoration	
+sarum:1221	sarum	09-22	Mauricii sociorumque ejus martyrum (St Maurice and his companions, martyrs)	ix lectiones, expositio nulla	middle	
+sarum:1222	sarum	09-23	Teclae virginis non martyris (St Thecla, virgin not martyr)	iii lectiones cum nocturno	minor	
+sarum:1223	sarum	09-25	Firmini episcopi et martyris (St Firmin, bishop and martyr)	iii lectiones	minor	
+sarum:1224	sarum	09-26	Cipriani et Justinae martyrum (SS Cyprian and Justina, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1225	sarum	09-27	Cosmae et Damiani fratrum martyrum (SS Cosmas and Damian, brothers, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1226	sarum	09-29	Michaelis archangeli (St Michael the Archangel)	Inferius duplex, ix lectiones	major	
+sarum:1227	sarum	09-30	Hieronymi presbyteri et doctoris (St Jerome, priest and doctor)	Inferius duplex, ix lectiones	major	
+sarum:1228	sarum	10-01	Remigii sociorumque ejus Germani, Vedasti et Bavonis episcoporum et confessorum (SS Remigius, Germanus, Vedast and Bavo, bishops and confessors)	ix lectiones	middle	
+sarum:1229	sarum	10-01	S. Melori martyris (St Melor, martyr)	Mediae lectiones	commemoration	
+sarum:1230	sarum	10-02	Leodegarii episcopi et martyris (St Leger, bishop and martyr)	iii lectiones	minor	
+sarum:1231	sarum	10-02	Thomae Herfordensis episcopi (St Thomas of Hereford, bishop)	ix lectiones (?)	middle	?
+sarum:1232	sarum	10-06	Translatio S. Hugonis (Translation of St Hugh of Lincoln)	no rank given (?)	unranked	?
+sarum:1233	sarum	10-06	Fidis virginis et martyris (St Faith, virgin and martyr)	iii lectiones	minor	
+sarum:1234	sarum	10-07	Marci, Marcelli et Apuleii martyrum (SS Mark, Marcellus and Apuleius, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1235	sarum	10-09	Dionysii sociorumque ejus Rustici et Eleutherii martyrum (SS Denis, Rusticus and Eleutherius, martyrs)	ix lectiones, expositio nulla	middle	
+sarum:1236	sarum	10-10	Gereonis sociorumque ejus martyrum (St Gereon and his companions, martyrs)	iii lectiones	minor	
+sarum:1237	sarum	10-11	Nichasii sociorumque ejus Quirini et Scuviculi martyrum (SS Nicasius, Quirinus and Scubiculus, martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1238	sarum	10-13	Translatio S. Edwardi regis et confessoris (Translation of St Edward, King and Confessor)	Inferius duplex, ix lectiones, expositio nulla	major	
+sarum:1239	sarum	10-14	Calixti papae et martyris (St Callistus, pope and martyr)	Invitatorium duplex, iii lectiones	minor	
+sarum:1240	sarum	10-15	Vulfranni episcopi et confessoris (St Wulfram, bishop and confessor)	ix lectiones	middle	
+sarum:1241	sarum	10-16	Michaelis in Monte Tumba (St Michael in Monte Tumba)	Invitatorium triplex, ix lectiones, expositio nulla	middle	
+sarum:1242	sarum	10-17	Translatio S. Etheldredae virginis non martyris (Translation of St Etheldreda, virgin not martyr)	ix lectiones	middle	
+sarum:1243	sarum	10-18	Lucae evangelistae (St Luke, Evangelist)	Inferius duplex, ix lectiones	major	
+sarum:1244	sarum	10-18	S. Justi martyris (St Justus, martyr)	Memoria	commemoration	
+sarum:1245	sarum	10-19	Depositio Fredeswidae virginis non martyris (Deposition of St Frideswide, virgin not martyr)	ix lectiones	middle	
+sarum:1246	sarum	10-21	Undecim milium virginum (The Eleven Thousand Virgins)	Invitatorium duplex, iii lectiones	minor	
+sarum:1247	sarum	10-23	Romani archiepiscopi et confessoris (St Romanus, archbishop and confessor)	iii lectiones cum nocturno	minor	
+sarum:1248	sarum	10-25	Crispini et Crispiniani martyrum (SS Crispin and Crispinian, martyrs)	ix lectiones	middle	
+sarum:1249	sarum	10-25	S. Johannis Beverlaci (St John of Beverley)	Mediae lectiones	commemoration	
+sarum:1250	sarum	10-27	Vigilia (Vigil of SS Simon and Jude)	Vigilia	vigil/fast	
+sarum:1251	sarum	10-28	Apostolorum Symonis et Judae (SS Simon and Jude, Apostles)	Inferius duplex, ix lectiones	major	
+sarum:1252	sarum	10-31	Quintini martyris (St Quentin, martyr)	iii lectiones cum nocturno	minor	
+sarum:1253	sarum	10-31	Vigilia (Vigil of All Saints)	Vigilia	vigil/fast	
+sarum:1254	sarum	11-01	Festivitas Omnium Sanctorum (All Saints)	Majus duplex, ix lectiones	major	
+sarum:1255	sarum	11-02	Commemoratio Animarum (The Commemoration of All Souls)	ix lectiones	middle	
+sarum:1256	sarum	11-03	Wenefredae virginis et martyris (St Winifred, virgin and martyr)	ix lectiones	middle	
+sarum:1257	sarum	11-06	Leonardi abbatis et confessoris (St Leonard, abbot and confessor)	ix lectiones	middle	
+sarum:1258	sarum	11-08	Quatuor Coronatorum martyrum (The Four Crowned Martyrs)	Invitatorium duplex, iii lectiones	minor	
+sarum:1259	sarum	11-09	Theodori martyris (St Theodore, martyr)	iii lectiones	minor	
+sarum:1260	sarum	11-11	Martini episcopi et confessoris (St Martin, bishop and confessor)	Invitatorium triplex, ix lectiones, expositio nulla	middle	
+sarum:1261	sarum	11-11	S. Mennae (St Menas)	Memoria	commemoration	
+sarum:1262	sarum	11-13	Bricii episcopi et confessoris (St Brice, bishop and confessor)	Invitatorium duplex, iii lectiones	minor	
+sarum:1263	sarum	11-14	Translatio Erkenwaldi episcopi et confessoris (Translation of St Erkenwald, bishop and confessor)	ix lectiones (?)	middle	?
+sarum:1264	sarum	11-15	Machuti episcopi et confessoris (St Malo, bishop and confessor)	ix lectiones, expositio nulla	middle	
+sarum:1265	sarum	11-15	S. Martini (St Martin, within his octave)	Mediae lectiones	commemoration	
+sarum:1266	sarum	11-16	Depositio Edmundi Cantuariensis archiepiscopi (Deposition of St Edmund of Canterbury, archbishop)	Invitatorium triplex, ix lectiones, expositio nulla	middle	
+sarum:1267	sarum	11-17	Hugonis episcopi et confessoris (St Hugh of Lincoln, bishop and confessor)	ix lectiones, expositio nulla	middle	
+sarum:1268	sarum	11-17	S. Aniani (St Anianus)	Memoria et mediae lectiones	commemoration	
+sarum:1269	sarum	11-18	Octava S. Martini (Octave of St Martin)	Invitatorium duplex, iii lectiones	minor	
+sarum:1270	sarum	11-20	Edmundi regis et martyris (St Edmund, king and martyr)	ix lectiones, expositio nulla	middle	
+sarum:1271	sarum	11-22	S. Caeciliae virginis et martyris (St Cecilia, virgin and martyr)	ix lectiones, expositio nulla	middle	
+sarum:1272	sarum	11-23	Clementis papae et martyris (St Clement, pope and martyr)	ix lectiones	middle	
+sarum:1273	sarum	11-23	S. Felicitatis (St Felicity)	Memoria	commemoration	
+sarum:1274	sarum	11-24	Grisogoni martyris (St Chrysogonus, martyr)	iii lectiones	minor	
+sarum:1275	sarum	11-25	Katherinae virginis et martyris (St Katherine, virgin and martyr)	ix lectiones, expositio nulla	middle	
+sarum:1276	sarum	11-26	Lini papae et martyris (St Linus, pope and martyr)	iii lectiones	minor	
+sarum:1277	sarum	11-29	Saturnini et Sisinnii martyrum (SS Saturninus and Sisinnius, martyrs)	iii lectiones cum nocturno	minor	
+sarum:1278	sarum	11-29	Vigilia (Vigil of St Andrew)	Vigilia	vigil/fast	
+sarum:1279	sarum	11-30	Andreae apostoli (St Andrew, Apostle)	Inferius duplex, ix lectiones	major	
+sarum:1280	sarum	12-04	Depositio S. Osmundi episcopi et confessoris (Deposition of St Osmund, bishop and confessor)	ix lectiones	middle	
+sarum:1281	sarum	12-06	Nicolai episcopi et confessoris (St Nicholas, bishop and confessor)	Invitatorium triplex, ix lectiones, expositio nulla	middle	
+sarum:1282	sarum	12-07	Octava S. Andreae (Octave of St Andrew)	Invitatorium duplex, iii lectiones	minor	
+sarum:1283	sarum	12-08	Conceptio B. Mariae virginis (The Conception of the Blessed Virgin Mary)	Minus duplex, ix lectiones	major	
+sarum:1284	sarum	12-13	Luciae virginis et martyris (St Lucy, virgin and martyr)	ix lectiones, expositio nulla	middle	
+sarum:1285	sarum	12-20	Vigilia (Vigil of St Thomas the Apostle)	Vigilia	vigil/fast	
+sarum:1286	sarum	12-21	Thomae apostoli (St Thomas, Apostle)	Inferius duplex, ix lectiones, expositio nulla	major	
+sarum:1287	sarum	12-24	Vigilia (Vigil of the Nativity of the Lord)	Vigilia	vigil/fast	
+sarum:1288	sarum	12-25	Nativitas Domini nostri Jesu Christi (The Nativity of our Lord Jesus Christ)	Festum principale duplex, ix lectiones	major	
+sarum:1289	sarum	12-26	Stephani prothomartyris (St Stephen, protomartyr)	Minus duplex, ix lectiones	major	
+sarum:1290	sarum	12-27	Johannis apostoli et evangelistae (St John, Apostle and Evangelist)	Minus duplex, ix lectiones	major	
+sarum:1291	sarum	12-28	SS. Innocentium martyrum (The Holy Innocents, martyrs)	Minus duplex, ix lectiones	major	
+sarum:1292	sarum	12-29	Thomae archiepiscopi et martyris (St Thomas of Canterbury, archbishop and martyr)	Minus duplex, ix lectiones	major	
+sarum:1293	sarum	12-31	Silvestri papae et confessoris (St Sylvester, pope and confessor)	ix lectiones	middle	
+sarum:1294	sarum	12-31	Vigilia (Vigil of the Circumcision)	Vigilia	vigil/fast	
+palmer:1295	palmer	01-01	Circumcision of our Lord	Lesser Double	major	
+palmer:1296	palmer	01-02	Oct. S. Stephen	Three Lessons with Rulers	middle	
+palmer:1297	palmer	01-03	Oct. S. John, Ap.	Three Lessons with Rulers	middle	
+palmer:1298	palmer	01-04	Oct. Childermas	Three Lessons with Rulers	middle	
+palmer:1299	palmer	01-05	Vigil	Vigil	vigil/fast	
+palmer:1300	palmer	01-05	Oct. S. Thomas, Abp. M.	Memory	commemoration	
+palmer:1301	palmer	01-05	S. Edward, K.C. †1066	Memory	commemoration	
+palmer:1302	palmer	01-06	Epiphany	Principal Double	major	
+palmer:1303	palmer	01-08	S. Lucian and his Companions, MM. †290	Memory	commemoration	
+palmer:1304	palmer	01-12	*S. Benet Biscop, Ab. of Wearmouth. †690	Memory	commemoration	
+palmer:1305	palmer	01-13	Oct. Epiphany	Nine Lessons	middle	
+palmer:1306	palmer	01-13	S. Hilary, Bp. of Poictiers. †368	Memory	commemoration	
+palmer:1307	palmer	01-17	*S. Antony, Ab. †356	Three Lessons	minor	
+palmer:1308	palmer	01-18	S. Prisca, V.M. at Rome	Three Lessons	minor	
+palmer:1309	palmer	01-19	S. Wulfstan, Bp. of Worcester. †1095	Nine Lessons	middle	
+palmer:1310	palmer	01-20	S. Fabian, Pope, M. †250, and S. Sebastian, M. †303	Nine Lessons	middle	
+palmer:1311	palmer	01-21	S. Agnes, V.M. of Rome. †303	Nine Lessons	middle	
+palmer:1312	palmer	01-22	S. Vincent, Deacon of Saragossa, M. †304	Nine Lessons	middle	
+palmer:1313	palmer	01-24	*S. Timothy, Bp. of Ephesus, M. †97	Three Lessons	minor	
+palmer:1314	palmer	01-25	Conversion of S. Paul	Nine Lessons	middle	
+palmer:1315	palmer	01-26	*S. Polycarp, Bp. of Smyrna, M. †167	Three Lessons	minor	
+palmer:1316	palmer	01-27	*S. John Chrysostom, Patriarch of Constantinople, D. †407	Nine Lessons	middle	
+palmer:1317	palmer	01-29	*S. Francis of Sales, Bp. of Geneva. †1662	Three Lessons	minor	
+palmer:1318	palmer	02-01	S. Bride, Abbess of Kildare, V. †525	Three Lessons	minor	
+palmer:1319	palmer	02-01	*S. Ignatius, Bp. of Antioch, M. †107	Memory	commemoration	
+palmer:1320	palmer	02-02	Candlemas	Greater Double	major	
+palmer:1321	palmer	02-03	S. Blaise, Bp. of Sebaste, M. †316	Three Lessons	minor	
+palmer:1322	palmer	02-03	*S. Werburga, Abbess of Chester, V. †699	Memory	commemoration	
+palmer:1323	palmer	02-05	S. Agatha of Catania, V.M. †251	Nine Lessons	middle	
+palmer:1324	palmer	02-06	*S. Dorothy, V.M. at Cæsarea. †303	Nine Lessons	middle	
+palmer:1325	palmer	02-10	S. Scholastica, Abbess of Monte Cassino, V. †543	Three Lessons	minor	
+palmer:1326	palmer	02-14	S. Valentine, M. †c. 270	Three Lessons	minor	
+palmer:1327	palmer	02-23	Vigil	Vigil	vigil/fast	
+palmer:1328	palmer	02-24	S. Matthias, Ap.	Inferior Double	major	
+palmer:1329	palmer	02-28	*S. Oswald, Bp. of Worcester. †992	Three Lessons	minor	
+palmer:1330	palmer	03-01	S. David, Bp. of Menevia. †544	Nine Lessons	middle	
+palmer:1331	palmer	03-02	S. Chad, Bp. of Lichfield. †672	Nine Lessons	middle	
+palmer:1332	palmer	03-07	SS. Perpetua and Felicitas, MM. at Carthage. †203	Three Lessons	minor	
+palmer:1333	palmer	03-07	*S. Thomas of Aquino, D. †1274	Memory	commemoration	
+palmer:1334	palmer	03-09	*The Forty Martyrs of Sebaste. †c. 320	Three Lessons	minor	
+palmer:1335	palmer	03-09	*S. Francesca, Matron of Rome. †1440	Memory	commemoration	
+palmer:1336	palmer	03-12	S. Gregory, Pope, D. †604	Inferior Double	major	
+palmer:1337	palmer	03-17	*S. Patrick, Apostle of Ireland. †465	Nine Lessons	middle	
+palmer:1338	palmer	03-17	*S. Withburga, Abbess of East Dereham, V. †743	Memory	commemoration	
+palmer:1339	palmer	03-18	S. Edward, K. of West Saxons, M. †978	Nine Lessons	middle	
+palmer:1340	palmer	03-18	*S. Cyril, Bp. of Jerusalem. †c. 389	Memory	commemoration	
+palmer:1341	palmer	03-19	*S. Joseph, Spouse of the B.V. Mary	Inferior Double	major	
+palmer:1342	palmer	03-20	S. Cuthbert, Bp. of Lindisfarne. †687	Nine Lessons	middle	
+palmer:1343	palmer	03-21	S. Benedict, Ab. of Monte Cassino. †543	Nine Lessons	middle	
+palmer:1344	palmer	03-24	*S. Hildelytha, Abbess of Barking V. †c. 720	Memory	commemoration	
+palmer:1345	palmer	03-25	Annunciation of the B.V. Mary	Lesser Double	major	
+palmer:1346	palmer	04-03	S. Richard, Bp. of Chichester. †1253	Nine Lessons	middle	
+palmer:1347	palmer	04-04	S. Ambrose, Bp. of Milan, D. †397	Inferior Double	major	
+palmer:1348	palmer	04-11	*S. Leo, Pope, D. †461	Three Lessons	minor	
+palmer:1349	palmer	04-19	S. Alphege, Abp. of Canterbury, M. †1012	Three Lessons	minor	
+palmer:1350	palmer	04-21	*S. Anselm, Abp. of Canterbury, D. †1109	Three Lessons with Rulers	middle	
+palmer:1351	palmer	04-23	S. George, Patron of England, M. †c. 303	Inferior Double	major	
+palmer:1352	palmer	04-25	S. Mark, Ev. M.	Inferior Double	major	
+palmer:1353	palmer	04-30	*S. Katherine of Siena, V. †1380	Three Lessons	minor	
+palmer:1354	palmer	05-01	SS. Philip and James, App.	Inferior Double	major	
+palmer:1355	palmer	05-02	S. Athanasius, Abp. of Alexandria, D. †373	Three Lessons	minor	
+palmer:1356	palmer	05-03	Invention of the Holy Cross. 326	Lesser Double	major	
+palmer:1357	palmer	05-04	*S. Monica, Mother of S. Augustin. †387	Three Lessons	minor	
+palmer:1358	palmer	05-06	S. John before the Latin Gate	Three Lessons with Rulers	middle	
+palmer:1359	palmer	05-07	S. John of Beverley, Abp. of York. †721	Three Lessons	minor	
+palmer:1360	palmer	05-09	*S. Gregory of Nazianzus, Patriarch of Constantinople, D. †391	Three Lessons	minor	
+palmer:1361	palmer	05-12	S. Pancras, M. at Rome. †304	Three Lessons	minor	
+palmer:1362	palmer	05-19	S. Dunstan, Abp. of Canterbury. †988	Three Lessons with Rulers	middle	
+palmer:1363	palmer	05-25	S. Aldhelm, Bp. of Sherborne. †709	Nine Lessons	middle	
+palmer:1364	palmer	05-26	S. Augustin, Abp. of Canterbury. †604	Inferior Double	major	
+palmer:1365	palmer	05-27	*S. Bede, Monk of Jarrow. †735	Nine Lessons	middle	
+palmer:1366	palmer	06-01	S. Nicomede, M. at Rome. †90	Three Lessons	minor	
+palmer:1367	palmer	06-02	*SS. Pothinus, Bp., Blandina, V., and Companions, MM. at Lyons. †177	Three Lessons	minor	
+palmer:1368	palmer	06-05	S. Boniface, Apostle of Germany, and his Companions, MM. †755	Three Lessons	minor	
+palmer:1369	palmer	06-09	*S. Columba, Ab. of Iona. †597	Nine Lessons	middle	
+palmer:1370	palmer	06-10	*S. Margaret of Scotland, Q. †1093	Three Lessons	minor	
+palmer:1371	palmer	06-11	S. Barnabas, Ap.	Nine Lessons	middle	
+palmer:1372	palmer	06-13	*S. Antony of Padua, C. †1231	Three Lessons	minor	
+palmer:1373	palmer	06-14	S. Basil, Bp. of Cæsarea, D. †379	Three Lessons	minor	
+palmer:1374	palmer	06-16	SS. Cyriac and Julitta, MM. at Tarsus. †304	Three Lessons	minor	
+palmer:1375	palmer	06-17	*S. Botulph, Ab. of Boston. †680	Three Lessons	minor	
+palmer:1376	palmer	06-19	SS. Gervase and Protase, MM. at Milan. †2nd cent.	Three Lessons	minor	
+palmer:1377	palmer	06-20	Translation of S. Edward, K. of West Saxons, M. 982	Three Lessons	minor	
+palmer:1378	palmer	06-22	S. Alban, Protomartyr of England. †303	Nine Lessons	middle	
+palmer:1379	palmer	06-23	Vigil	Vigil	vigil/fast	
+palmer:1380	palmer	06-24	Nativity of S. John the Baptist	Lesser Double	major	
+palmer:1381	palmer	06-28	Vigil	Vigil	vigil/fast	
+palmer:1382	palmer	06-29	SS. Peter and Paul, App.	Lesser Double	major	
+palmer:1383	palmer	06-30	Commemoration of S. Paul, Ap.	Nine Lessons	middle	
+palmer:1384	palmer	07-01	Oct. S. John the Baptist	Three Lessons	minor	
+palmer:1385	palmer	07-02	Visitation of the B.V. Mary	Greater Double	major	
+palmer:1386	palmer	07-04	Translation of S. Martin, Bp. of Tours. 473	Nine Lessons	middle	
+palmer:1387	palmer	07-06	Oct. SS. Peter and Paul, App.	Nine Lessons	middle	
+palmer:1388	palmer	07-07	Translation of S. Thomas, Abp. of Canterbury, M. 1220	Nine Lessons	middle	
+palmer:1389	palmer	07-11	Translation of S. Benedict, Ab. of Monte Cassino. 543	Three Lessons	minor	
+palmer:1390	palmer	07-15	Translation of S. Swithun, Bp. of Winchester. 971	Three Lessons	minor	
+palmer:1391	palmer	07-19	*S. Vincent de Paul, C. †1660	Three Lessons	minor	
+palmer:1392	palmer	07-20	S. Margaret of Antioch, V.M. †3rd-4th cent.	Three Lessons	minor	
+palmer:1393	palmer	07-22	S. Mary Magdalene	Nine Lessons	middle	
+palmer:1394	palmer	07-24	Vigil	Vigil	vigil/fast	
+palmer:1395	palmer	07-25	S. James, Ap.	Inferior Double	major	
+palmer:1396	palmer	07-26	S. Anna, Mother of the B.V. Mary	Nine Lessons	middle	
+palmer:1397	palmer	07-29	*S. Olave, K. of Norway, M. †1030	Three Lessons	minor	
+palmer:1398	palmer	07-29	*S. Martha of Bethany, V.	Memory	commemoration	
+palmer:1399	palmer	07-31	S. German, Bp. of Auxerre. †448	Three Lessons	minor	
+palmer:1400	palmer	07-31	*S. Ignatius of Loyola, C. †1556	Memory	commemoration	
+palmer:1401	palmer	08-01	S. Peter's Chains	Nine Lessons	middle	
+palmer:1402	palmer	08-01	The Holy Machabees, MM.	Memory	commemoration	
+palmer:1403	palmer	08-04	*S. Dominic, C. †1222	Three Lessons	minor	
+palmer:1404	palmer	08-05	S. Oswald, K. of Northumbria, M. †642	Three Lessons	minor	
+palmer:1405	palmer	08-06	Transfiguration of our Lord Jesus Christ	Lesser Double	major	
+palmer:1406	palmer	08-07	The most sweet Name of Jesus	Greater Double	major	
+palmer:1407	palmer	08-10	S. Laurence, Deacon, M. at Rome. †258	Nine Lessons	middle	
+palmer:1408	palmer	08-12	*S. Clare, Abbess at Assisi, V. †1253	Memory	commemoration	
+palmer:1409	palmer	08-14	Oct. Name of Jesus	Nine Lessons	middle	
+palmer:1410	palmer	08-14	Vigil	Vigil	vigil/fast	
+palmer:1411	palmer	08-15	Assumption of the B.V. Mary	Greater Double	major	
+palmer:1412	palmer	08-18	*S. Helen, Empress, Mother of Constantine the Great. †328	Three Lessons	minor	
+palmer:1413	palmer	08-20	*S. Bernard, Ab. of Clairvaux, D. †1153	Nine Lessons	middle	
+palmer:1414	palmer	08-22	Oct. of the Assumption	Nine Lessons	middle	
+palmer:1415	palmer	08-23	Vigil	Vigil	vigil/fast	
+palmer:1416	palmer	08-24	S. Bartholomew, Ap.	Inferior Double	major	
+palmer:1417	palmer	08-25	*S. Hilda, Abbess of Whitby, V. †680	Three Lessons	minor	
+palmer:1418	palmer	08-28	S. Augustin, Bp. of Hippo, C. D. †430	Inferior Double	major	
+palmer:1419	palmer	08-29	Decollation of S. John the Baptist	Nine Lessons	middle	
+palmer:1420	palmer	08-31	*S. Aydan, Bp. of Lindisfarne. †651	Three Lessons	minor	
+palmer:1421	palmer	09-01	S. Giles, Ab. in Provence, C. †c. 712	Nine Lessons	middle	
+palmer:1422	palmer	09-04	Translation of S. Cuthbert, Bp. of Lindisfarne, †995	Three Lessons	minor	
+palmer:1423	palmer	09-07	Vigil	Vigil	vigil/fast	
+palmer:1424	palmer	09-08	Nativity of the B.V. Mary	Greater Double	major	
+palmer:1425	palmer	09-14	Exaltation of the Holy Cross. 629	Lesser Double	major	
+palmer:1426	palmer	09-14	SS. Cornelius and Cyprian, MM.	Memory	commemoration	
+palmer:1427	palmer	09-15	Oct. Nativity of the B.V. Mary	no rank given	unranked	
+palmer:1428	palmer	09-16	S. Edith, Abbess of Wilton, V. †984	Nine Lessons	middle	
+palmer:1429	palmer	09-16	*S. Ninian, Bp. of Candida Casa. †5th cent.	Memory	commemoration	
+palmer:1430	palmer	09-17	S. Lambert, Bp. of Maestricht, M. †c. 709	Three Lessons	minor	
+palmer:1431	palmer	09-20	Vigil	Vigil	vigil/fast	
+palmer:1432	palmer	09-21	S. Matthew, Ap. Ev.	Inferior Double	major	
+palmer:1433	palmer	09-22	S. Maurice and his Companions, MM. at Agaunum. †c. 286	Nine Lessons	middle	
+palmer:1434	palmer	09-23	S. Thecla, V.	Three Lessons	minor	
+palmer:1435	palmer	09-27	SS. Cosmas and Damian, MM. in Cilicia. †c. 297	Three Lessons	minor	
+palmer:1436	palmer	09-29	S. Michael and All Angels	Lesser Double	major	
+palmer:1437	palmer	09-30	S. Hierome, P. at Bethlehem, C. D. †419	Inferior Double	major	
+palmer:1438	palmer	10-01	S. Remigius, Bp. of Rheims. †c. 532, and others	Nine Lessons	middle	
+palmer:1439	palmer	10-02	*The Holy Guardian Angels	Nine Lessons	middle	
+palmer:1440	palmer	10-04	*S. Francis of Assisi, C. †1226	Nine Lessons	middle	
+palmer:1441	palmer	10-06	S. Faith, V.M. in Aquitaine. †c. 287	Three Lessons	minor	
+palmer:1442	palmer	10-06	*S. Bruno, Ab. of La Grande Chartreuse. †1101	Memory	commemoration	
+palmer:1443	palmer	10-09	S. Denys, Bp., and his Companions, MM. at Paris. †c. 286	Nine Lessons	middle	
+palmer:1444	palmer	10-11	*S. Ethelburga, Abbess of Barking, V. †7th cent.	Three Lessons	minor	
+palmer:1445	palmer	10-12	*S. Wilfrid, Abp. of York. †709	Three Lessons	minor	
+palmer:1446	palmer	10-13	Translation of S. Edward, K. of England, C. 1163	Nine Lessons	middle	
+palmer:1447	palmer	10-15	*S. Teresia, V. †1582	Three Lessons	minor	
+palmer:1448	palmer	10-17	Translation of S. Etheldreda, Abbess of Ely, V. 695	Nine Lessons	middle	
+palmer:1449	palmer	10-18	S. Luke, Ev.	Inferior Double	major	
+palmer:1450	palmer	10-19	S. Fritheswithe, Abbess at Oxford, V. †c. 735	Nine Lessons	middle	
+palmer:1451	palmer	10-25	SS. Crispin and Crispinian, MM. at Soissons. †288	Nine Lessons	middle	
+palmer:1452	palmer	10-27	Vigil	Vigil	vigil/fast	
+palmer:1453	palmer	10-28	SS. Simon and Jude, App.	Inferior Double	major	
+palmer:1454	palmer	10-31	Vigil	Vigil	vigil/fast	
+palmer:1455	palmer	11-01	All Saints' Day	Greater Double	major	
+palmer:1456	palmer	11-02	Commemoration of All Souls	Nine Lessons	middle	
+palmer:1457	palmer	11-03	S. Winifred, V.M. †650	Nine Lessons	middle	
+palmer:1458	palmer	11-06	S. Leonard, Ab. at Limoges. †559	Nine Lessons	middle	
+palmer:1459	palmer	11-11	S. Martin, Bp. of Tours. †397	Nine Lessons	middle	
+palmer:1460	palmer	11-13	S. Brice, Bp. of Tours. †444	Three Lessons	minor	
+palmer:1461	palmer	11-14	*S. Erkenwald, Bp. of London. †693	Three Lessons	minor	
+palmer:1462	palmer	11-15	S. Maclou, Bp. of Alet. †565	Nine Lessons	middle	
+palmer:1463	palmer	11-15	*S. Gertrude, V. †1292	Memory	commemoration	
+palmer:1464	palmer	11-16	S. Edmund, Abp of Canterbury. †1242	Nine Lessons	middle	
+palmer:1465	palmer	11-17	S. Hugh, Bp. of Lincoln. †1200	Nine Lessons	middle	
+palmer:1466	palmer	11-17	*S. Gregory, Bp. of Neo-Cæsarea. †271	Memory	commemoration	
+palmer:1467	palmer	11-19	*S. Elizabeth, Q. of Hungary. †1231	Three Lessons	minor	
+palmer:1468	palmer	11-20	S. Edmund, K. of East Anglia, M. †870	Nine Lessons	middle	
+palmer:1469	palmer	11-22	S. Cecily, V.M. at Rome. †230	Nine Lessons	middle	
+palmer:1470	palmer	11-23	S. Clement, Pope, M. †c. 100	Nine Lessons	middle	
+palmer:1471	palmer	11-24	*S. John of the Cross, C. at Segovia. †1591	Three Lessons	minor	
+palmer:1472	palmer	11-25	S. Katherine, V.M. at Alexandria. †307	Nine Lessons	middle	
+palmer:1473	palmer	11-29	Vigil	Vigil	vigil/fast	
+palmer:1474	palmer	11-30	S. Andrew, Ap.	Inferior Double	major	
+palmer:1475	palmer	12-03	S. Birin, Bp. of Dorchester in Wessex. †650	Nine Lessons	middle	
+palmer:1476	palmer	12-03	*S. Francis Xavier, C. †1552	Memory	commemoration	
+palmer:1477	palmer	12-04	S. Osmund, Bp. of Salisbury. †1099	Nine Lessons	middle	
+palmer:1478	palmer	12-04	*S. John of Damascus, C.D. †780	Memory	commemoration	
+palmer:1479	palmer	12-06	S. Nicholas, Bp. of Myra in Lycia. †4th cent.	Nine Lessons	middle	
+palmer:1480	palmer	12-07	Oct. S. Andrew	Three Lessons	minor	
+palmer:1481	palmer	12-08	Conception of the B.V. Mary	Lesser Double	major	
+palmer:1482	palmer	12-13	S. Lucy, V.M. at Syracuse. †303	Nine Lessons	middle	
+palmer:1483	palmer	12-20	Vigil	Vigil	vigil/fast	
+palmer:1484	palmer	12-21	S. Thomas, Ap.	Inferior Double	major	
+palmer:1485	palmer	12-24	Vigil	Vigil	vigil/fast	
+palmer:1486	palmer	12-25	Christmas Day	Principal Double	major	
+palmer:1487	palmer	12-26	S. Stephen, Protomartyr	Lesser Double	major	
+palmer:1488	palmer	12-27	S. John, Ap. Ev.	Lesser Double	major	
+palmer:1489	palmer	12-28	Childermas	Lesser Double	major	
+palmer:1490	palmer	12-29	S. Thomas, Abp. of Canterbury, M. †1170	Lesser Double	major	
+palmer:1491	palmer	12-31	S. Silvester, Pope. †335	Nine Lessons	middle	
+ab-uk:1492	ab-uk	01-01	Circumcision	Double II Class	major	
+ab-uk:1493	ab-uk	01-02	Oct. Day St. Stephen, M.	Simple	minor	
+ab-uk:1494	ab-uk	01-03	Oct. Day St. John, Ap., Ev.	Simple	minor	
+ab-uk:1495	ab-uk	01-04	Oct. Day Holy Innocents, MM.	Simple	minor	
+ab-uk:1496	ab-uk	01-05	Vigil of Epiphany	Semidouble	middle	
+ab-uk:1497	ab-uk	01-05	St. Telesphorus, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1498	ab-uk	01-06	Epiphany	Double I Class; privileged Octave II Class	major	
+ab-uk:1499	ab-uk	01-07	Of Oct.	Semidouble	middle	
+ab-uk:1500	ab-uk	01-08	Of Oct.	Semidouble	middle	
+ab-uk:1501	ab-uk	01-09	Of Oct.	Semidouble	middle	
+ab-uk:1502	ab-uk	01-10	Of Oct.	Semidouble	middle	
+ab-uk:1503	ab-uk	01-11	Of Oct.	Semidouble	middle	
+ab-uk:1504	ab-uk	01-11	St. Hyginus, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1505	ab-uk	01-12	Of Oct.	Semidouble	middle	
+ab-uk:1506	ab-uk	01-13	Octave Day of the Epiphany	Greater Double	major	
+ab-uk:1507	ab-uk	01-14	St. Hilary, B.C.D.	Double	major	
+ab-uk:1508	ab-uk	01-14	St. Felix, Pr., M. {italic}	Commemoration	commemoration	
+ab-uk:1509	ab-uk	01-15	St. Paul, 1st Hermit, C.	Double	major	
+ab-uk:1510	ab-uk	01-15	St. Maurus, Ab. {italic}	Commemoration	commemoration	
+ab-uk:1511	ab-uk	01-16	St. Marcellus I, P.M. {italic}	Semidouble	middle	
+ab-uk:1512	ab-uk	01-17	St. Anthony, Ab.	Double	major	
+ab-uk:1513	ab-uk	01-18	Chair of St. Peter at Rome {italic}	Greater Double	major	
+ab-uk:1514	ab-uk	01-18	St. Prisca, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1515	ab-uk	01-19	SS. Maris, Martha, Audifax & Habakkuk, MM. {italic}	Simple	minor	
+ab-uk:1516	ab-uk	01-19	St. Canute, K.M. {italic}	Commemoration	commemoration	
+ab-uk:1517	ab-uk	01-20	SS. Fabian, P. & Sebastian, MM.	Double	major	
+ab-uk:1518	ab-uk	01-21	St. Agnes, V.M.	Double	major	
+ab-uk:1519	ab-uk	01-22	SS. Vincent & Anastasius, MM.	Semidouble	middle	
+ab-uk:1520	ab-uk	01-23	St. Raymund of Pennaforte, C. {italic}	Semidouble	middle	
+ab-uk:1521	ab-uk	01-23	St. Emerentiana, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1522	ab-uk	01-24	St. Timothy, B.M.	Double	major	
+ab-uk:1523	ab-uk	01-25	Conversion of St. Paul, Ap.	Double II Class (rank bracketed)	major	
+ab-uk:1524	ab-uk	01-26	St. Polycarp, B.M.	Double	major	
+ab-uk:1525	ab-uk	01-27	St. John Chrysostom, B.C.D.	Double	major	
+ab-uk:1526	ab-uk	01-28	St. Peter Nolasco, C. {italic}	Double	major	
+ab-uk:1527	ab-uk	01-28	Second Feast of St. Agnes, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1528	ab-uk	01-29	St. Francis de Sales, B.C.D.	Double	major	
+ab-uk:1529	ab-uk	01-30	St. Martina, V.M. {italic}	Semidouble	middle	
+ab-uk:1530	ab-uk	01-31	St. John Bosco, C. {italic}	Double	major	
+ab-uk:1531	ab-uk	02-01	St. Ignatius, B.M.	Double	major	
+ab-uk:1532	ab-uk	02-02	Purification of B.V.M.	Double II Class	major	
+ab-uk:1533	ab-uk	02-03	St. Blase, B.M.	Simple	minor	
+ab-uk:1534	ab-uk	02-03	[St. Ansgarius, B.C.]	Commemoration	commemoration	
+ab-uk:1535	ab-uk	02-04	St. Andrew Corsini, B.C. {italic}	Double	major	
+ab-uk:1536	ab-uk	02-05	St. Agatha, V.M.	Double	major	
+ab-uk:1537	ab-uk	02-06	St. Titus, B.C.	Double	major	
+ab-uk:1538	ab-uk	02-06	St. Dorothy, V.M.	Commemoration	commemoration	
+ab-uk:1539	ab-uk	02-07	St. Romuald, Ab. {italic}	Double	major	
+ab-uk:1540	ab-uk	02-08	St. John of Matha, C. {italic}	Double	major	
+ab-uk:1541	ab-uk	02-09	St. Cyril of Alexandria, B.C.D.	Double	major	
+ab-uk:1542	ab-uk	02-09	St. Apollonia, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1543	ab-uk	02-10	St. Scholastica, V.	Double	major	
+ab-uk:1544	ab-uk	02-11	Vision of our Lady {italic}	Greater Double	major	
+ab-uk:1545	ab-uk	02-12	Seven Holy Founders of the Servites, CC. {italic}	Double	major	
+ab-uk:1546	ab-uk	02-14	St. Valentine, Pr. M. {italic}	Simple	minor	
+ab-uk:1547	ab-uk	02-15	SS. Faustinus & Jovita, MM. {italic}	Simple	minor	
+ab-uk:1548	ab-uk	02-18	St. Simeon, B.M. {italic}	Simple	minor	
+ab-uk:1549	ab-uk	02-22	St. Peter's Chair at Antioch {italic}	Greater Double	major	
+ab-uk:1550	ab-uk	02-23	[Vigil]	Vigil	vigil/fast	
+ab-uk:1551	ab-uk	02-23	St. Peter Damian, B.C.D. {italic}	Double	major	
+ab-uk:1552	ab-uk	02-23	Vigil {italic}	Commemoration	commemoration	
+ab-uk:1553	ab-uk	02-24	St. Matthias, Ap.	Double II Class	major	
+ab-uk:1554	ab-uk	02-27	St. Gabriel, C. {italic}	Double	major	
+ab-uk:1555	ab-uk	03-01	[St. David, B.C.]	Double	major	
+ab-uk:1556	ab-uk	03-04	St. Casimir, C. {italic}	Semidouble	middle	
+ab-uk:1557	ab-uk	03-04	St. Lucius I, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1558	ab-uk	03-06	SS. Perpetua & Felicity, MM.	Double	major	
+ab-uk:1559	ab-uk	03-07	St. Thomas Aquinas, C. D.	Double	major	
+ab-uk:1560	ab-uk	03-08	St. John of God, C. {italic}	Double	major	
+ab-uk:1561	ab-uk	03-09	St. Frances of Rome, W. {italic}	Double	major	
+ab-uk:1562	ab-uk	03-10	The Forty Holy Martyrs	Semidouble	middle	
+ab-uk:1563	ab-uk	03-12	St. Gregory the Great, P.C.D.	Double	major	
+ab-uk:1564	ab-uk	03-17	St. Patrick, B.C.	Double	major	
+ab-uk:1565	ab-uk	03-18	St. Cyril of Jerusalem, B.C.D.	Double	major	
+ab-uk:1566	ab-uk	03-19	St. Joseph, C., Spouse of B.V.M.	Double I Class	major	
+ab-uk:1567	ab-uk	03-20	[St. Cuthbert, B.C.]	Double	major	
+ab-uk:1568	ab-uk	03-21	St. Benedict, Ab.	Greater Double	major	
+ab-uk:1569	ab-uk	03-24	St. Gabriel, Archangel	Greater Double	major	
+ab-uk:1570	ab-uk	03-25	Annunciation of B.V.M.	Double I Class	major	
+ab-uk:1571	ab-uk	03-27	St. John of Damascus, C.D.	Double	major	
+ab-uk:1572	ab-uk	03-28	St. John Capistran, C. {italic}	Semidouble	middle	
+ab-uk:1573	ab-uk	04-02	St. Francis of Paula, C. {italic}	Double	major	
+ab-uk:1574	ab-uk	04-04	St. Isidore, B.C.D.	Double	major	
+ab-uk:1575	ab-uk	04-05	St. Vincent Ferrer, C. {italic}	Double	major	
+ab-uk:1576	ab-uk	04-11	St. Leo the Great, P.C.D.	Double	major	
+ab-uk:1577	ab-uk	04-13	St. Hermenegild, M. {italic}	Semidouble	middle	
+ab-uk:1578	ab-uk	04-14	St. Justin, M.	Double	major	
+ab-uk:1579	ab-uk	04-14	SS. Tiburtius, Valerian and Maximus, MM. {italic}	Commemoration	commemoration	
+ab-uk:1580	ab-uk	04-17	St. Anicetus, P.M. {italic}	Simple	minor	
+ab-uk:1581	ab-uk	04-21	St. Anselm, B.C.D.	Double	major	
+ab-uk:1582	ab-uk	04-22	SS. Soter and Caius, PP.MM. {italic}	Semidouble	middle	
+ab-uk:1583	ab-uk	04-23	St. George, M.	Semidouble	middle	
+ab-uk:1584	ab-uk	04-24	St. Fidelis of Sigmaringen, M. {italic}	Double	major	
+ab-uk:1585	ab-uk	04-25	St. Mark, Ev.	Double II Class	major	
+ab-uk:1586	ab-uk	04-26	SS. Cletus and Marcellinus, PP.MM. {italic}	Semidouble	middle	
+ab-uk:1587	ab-uk	04-27	St. Peter Canisius, C.D. {italic}	Double	major	
+ab-uk:1588	ab-uk	04-28	St. Paul of the Cross, C. {italic}	Double	major	
+ab-uk:1589	ab-uk	04-28	St. Vitalis, M. {italic}	Commemoration	commemoration	
+ab-uk:1590	ab-uk	04-29	St. Peter, M. {italic}	Double	major	
+ab-uk:1591	ab-uk	04-30	St. Catherine of Siena, V.	Double	major	
+ab-uk:1592	ab-uk	05-01	SS. Philip & James, App.	Double II Class	major	
+ab-uk:1593	ab-uk	05-02	St. Athanasius, B.C.D.	Double	major	
+ab-uk:1594	ab-uk	05-03	Invention of the Holy Cross	Double II Class	major	
+ab-uk:1595	ab-uk	05-03	SS. Alexander I, P., Eventius and Theodulus, MM., & Juvenal, B.C. {italic}	Commemoration	commemoration	
+ab-uk:1596	ab-uk	05-04	St. Monica, W.	Double	major	
+ab-uk:1597	ab-uk	05-05	St. Pius V., P.C. {italic}	Double	major	
+ab-uk:1598	ab-uk	05-06	St. John before the Latin Gate	Greater Double	major	
+ab-uk:1599	ab-uk	05-07	St. Stanislas, B.M.	Double	major	
+ab-uk:1600	ab-uk	05-08	Vision of St. Michael, Archangel {italic}	Greater Double	major	
+ab-uk:1601	ab-uk	05-09	St. Gregory of Nazianzus, B.C.D.	Double	major	
+ab-uk:1602	ab-uk	05-10	St. Antoninus, B.C. {italic}	Double	major	
+ab-uk:1603	ab-uk	05-10	SS. Gordian & Epimachus, MM. {italic}	Commemoration	commemoration	
+ab-uk:1604	ab-uk	05-12	SS. Nereus, Achilleus, Domitilla & Pancras, MM. {italic}	Semidouble	middle	
+ab-uk:1605	ab-uk	05-13	St. Robert Bellarmine, B.C.D. {italic}	Double	major	
+ab-uk:1606	ab-uk	05-14	St. Boniface, M. {italic}	Simple	minor	
+ab-uk:1607	ab-uk	05-15	St. John Baptist de la Salle, C. {italic}	Double	major	
+ab-uk:1608	ab-uk	05-16	St. Ubald, B.C. {italic}	Semidouble	middle	
+ab-uk:1609	ab-uk	05-17	St. Paschal Baylon, C. {italic}	Double	major	
+ab-uk:1610	ab-uk	05-18	St. Venantius, M. {italic}	Double	major	
+ab-uk:1611	ab-uk	05-19	[St. Dunstan, B.C.]	Double	major	
+ab-uk:1612	ab-uk	05-19	St. Peter Celestine, P.C. {italic}	Double	major	
+ab-uk:1613	ab-uk	05-19	St. Pudentiana, V. {italic}	Commemoration	commemoration	
+ab-uk:1614	ab-uk	05-20	St. Bernardin of Siena, C.	Semidouble	middle	
+ab-uk:1615	ab-uk	05-25	St. Gregory VII, P.C. {italic}	Double	major	
+ab-uk:1616	ab-uk	05-25	St. Urban I, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1617	ab-uk	05-26	[St. Augustine of England, B.C.]	Greater Double	major	
+ab-uk:1618	ab-uk	05-26	St. Philip Neri, C. {italic}	Double	major	
+ab-uk:1619	ab-uk	05-26	St. Eleutherius, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1620	ab-uk	05-27	St. Venerable Bede, C. D.	Double	major	
+ab-uk:1621	ab-uk	05-27	St. John I, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1622	ab-uk	05-28	St. Augustine of England, B.C. {italic}	Double	major	
+ab-uk:1623	ab-uk	05-29	St. Mary Magdalene of Pazzi, V. {italic}	Semidouble	middle	
+ab-uk:1624	ab-uk	05-30	St. Felix I, P.M. {italic}	Simple	minor	
+ab-uk:1625	ab-uk	05-31	St. Angela of Merici, V. {italic}	Double	major	
+ab-uk:1626	ab-uk	05-31	St. Petronilla, V. {italic}	Commemoration	commemoration	
+ab-uk:1627	ab-uk	06-02	SS. Marcellinus, Peter and Erasmus, B., MM. {italic}	Simple	minor	
+ab-uk:1628	ab-uk	06-04	St. Francis Caracciolo, C. {italic}	Double	major	
+ab-uk:1629	ab-uk	06-05	St. Boniface, B.M.	Double	major	
+ab-uk:1630	ab-uk	06-06	St. Norbert, B.C. {italic}	Double	major	
+ab-uk:1631	ab-uk	06-09	[St. Columba, Ab.]	Double	major	
+ab-uk:1632	ab-uk	06-09	SS. Primus and Felician, MM. {italic}	Simple	minor	
+ab-uk:1633	ab-uk	06-10	St. Margaret, W.	Semidouble	middle	
+ab-uk:1634	ab-uk	06-11	St. Barnabas, Ap.	Double II Class (rank bracketed)	major	
+ab-uk:1635	ab-uk	06-12	St. John of St. Facundus, C. {italic}	Double	major	
+ab-uk:1636	ab-uk	06-12	SS. Basilides, Cyrinus, Nabor and Nazarius, MM. {italic}	Commemoration	commemoration	
+ab-uk:1637	ab-uk	06-13	St. Anthony of Padua, C.	Double	major	
+ab-uk:1638	ab-uk	06-14	St. Basil the Great, B.C.D.	Double	major	
+ab-uk:1639	ab-uk	06-15	SS. Vitus, Modestus and Crescentia, MM. {italic}	Simple	minor	
+ab-uk:1640	ab-uk	06-18	St. Ephraem Syrus, Dea. C. D.	Double	major	
+ab-uk:1641	ab-uk	06-18	SS. Mark and Marcellianus, MM. {italic}	Commemoration	commemoration	
+ab-uk:1642	ab-uk	06-19	St. Juliana of Falconieri, V. {italic}	Double	major	
+ab-uk:1643	ab-uk	06-19	SS. Gervasius & Protasius, MM. {italic}	Commemoration	commemoration	
+ab-uk:1644	ab-uk	06-20	St. Silverius, P.M. {italic}	Simple	minor	
+ab-uk:1645	ab-uk	06-21	St. Aloysius, C. {italic}	Double	major	
+ab-uk:1646	ab-uk	06-22	[St. Alban, M.]	Double	major	
+ab-uk:1647	ab-uk	06-22	St. Paulinus, B.C. {italic}	Double	major	
+ab-uk:1648	ab-uk	06-23	Vigil	Vigil	vigil/fast	
+ab-uk:1649	ab-uk	06-24	Nativity of St. John Baptist	Double I Class; common Octave	major	
+ab-uk:1650	ab-uk	06-25	[Of Oct.]	Semidouble	middle	
+ab-uk:1651	ab-uk	06-25	St. William, Ab. {italic}	Double	major	
+ab-uk:1652	ab-uk	06-25	Oct. {italic}	Commemoration	commemoration	
+ab-uk:1653	ab-uk	06-26	[Of Oct.]	Semidouble	middle	
+ab-uk:1654	ab-uk	06-26	SS. John & Paul, MM. {italic}	Double	major	
+ab-uk:1655	ab-uk	06-26	Oct. {italic}	Commemoration	commemoration	
+ab-uk:1656	ab-uk	06-27	Of Oct.	Semidouble	middle	
+ab-uk:1657	ab-uk	06-28	St. Irenaeus, B.M.	Double	major	
+ab-uk:1658	ab-uk	06-28	Oct.	Commemoration	commemoration	
+ab-uk:1659	ab-uk	06-28	Vigil	Commemoration	commemoration	
+ab-uk:1660	ab-uk	06-29	SS. Peter and Paul, App.	Double I Class; common Octave	major	
+ab-uk:1661	ab-uk	06-30	Commemoration of St. Paul, Ap.	Greater Double	major	
+ab-uk:1662	ab-uk	06-30	Oct. St. John	Commemoration	commemoration	
+ab-uk:1663	ab-uk	07-01	Precious Blood of our Lord	Double I Class	major	
+ab-uk:1664	ab-uk	07-01	Oct. Day of St. John Bapt.	Commemoration	commemoration	
+ab-uk:1665	ab-uk	07-02	Visitation of B.V.M.	Double II Class	major	
+ab-uk:1666	ab-uk	07-02	SS. Processus and Martinian, MM. {italic}	Commemoration	commemoration	
+ab-uk:1667	ab-uk	07-03	[Of Oct. App.]	Semidouble	middle	
+ab-uk:1668	ab-uk	07-03	St. Leo II, P. C. {italic}	Semidouble	middle	
+ab-uk:1669	ab-uk	07-03	Oct. App. {italic}	Commemoration	commemoration	
+ab-uk:1670	ab-uk	07-04	Of Oct. App.	Semidouble	middle	
+ab-uk:1671	ab-uk	07-05	[Of Oct. App.]	Semidouble	middle	
+ab-uk:1672	ab-uk	07-05	St. Anthony Mary Zacharias, C. {italic}	Double	major	
+ab-uk:1673	ab-uk	07-05	Oct. App. {italic}	Commemoration	commemoration	
+ab-uk:1674	ab-uk	07-06	Oct. Day SS. Peter & Paul, App.	Greater Double	major	
+ab-uk:1675	ab-uk	07-07	SS. Cyril and Methodius, BB.CC.	Double	major	
+ab-uk:1676	ab-uk	07-08	St. Elisabeth of Portugal, W. {italic}	Semidouble	middle	
+ab-uk:1677	ab-uk	07-10	Seven Holy Brethren, and SS. Rufina & Secunda, VV., MM. {italic}	Semidouble	middle	
+ab-uk:1678	ab-uk	07-11	St. Pius I, P.M. {italic}	Simple	minor	
+ab-uk:1679	ab-uk	07-12	St. John Gualbert, Ab. {italic}	Double	major	
+ab-uk:1680	ab-uk	07-12	SS. Nabor and Felix, MM. {italic}	Commemoration	commemoration	
+ab-uk:1681	ab-uk	07-13	St. Anacletus, P.M. {italic}	Semidouble	middle	
+ab-uk:1682	ab-uk	07-14	St. Bonaventure, B.C.D.	Double	major	
+ab-uk:1683	ab-uk	07-15	St. Henry, Emperor, C. {italic}	Semidouble	middle	
+ab-uk:1684	ab-uk	07-16	Our Lady of Mount Carmel {italic}	Greater Double	major	
+ab-uk:1685	ab-uk	07-17	St. Alexius, C. {italic}	Semidouble	middle	
+ab-uk:1686	ab-uk	07-18	St. Camillus de Lellis, C. {italic}	Double	major	
+ab-uk:1687	ab-uk	07-18	S. Symphorosa & her seven Sons, MM. {italic}	Commemoration	commemoration	
+ab-uk:1688	ab-uk	07-19	St. Vincent de Paul, C.	Double	major	
+ab-uk:1689	ab-uk	07-20	[St. Margaret, V.M.]	Double	major	
+ab-uk:1690	ab-uk	07-20	St. Jerome Emiliani, C. {italic}	Double	major	
+ab-uk:1691	ab-uk	07-20	St. Margaret, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1692	ab-uk	07-21	St. Praxedes, V. {italic}	Simple	minor	
+ab-uk:1693	ab-uk	07-22	St. Mary Magdalene, Penit.	Double	major	
+ab-uk:1694	ab-uk	07-23	St. Apollinaris, B.M. {italic}	Double	major	
+ab-uk:1695	ab-uk	07-23	St. Liborius, B.C. {italic}	Commemoration	commemoration	
+ab-uk:1696	ab-uk	07-24	Vigil	Vigil	vigil/fast	
+ab-uk:1697	ab-uk	07-24	St. Christina, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1698	ab-uk	07-25	St. James, Ap.	Double II Class	major	
+ab-uk:1699	ab-uk	07-25	St. Christopher, M. {italic}	Commemoration	commemoration	
+ab-uk:1700	ab-uk	07-26	St. Anne, Mother of B.V.M.	Double II Class	major	
+ab-uk:1701	ab-uk	07-27	St. Pantaleon, M. {italic}	Simple	minor	
+ab-uk:1702	ab-uk	07-28	SS. Nazarius and Celsus, MM., Victor I, P.M., and Innocent I, P.C. {italic}	Semidouble	middle	
+ab-uk:1703	ab-uk	07-29	St. Martha, V.	Semidouble	middle	
+ab-uk:1704	ab-uk	07-29	SS. Felix II, P., Simplicius, Faustinus and Beatrix, MM. {italic}	Commemoration	commemoration	
+ab-uk:1705	ab-uk	07-30	SS. Abdon and Sennen, MM. {italic}	Simple	minor	
+ab-uk:1706	ab-uk	07-31	St. Ignatius of Loyola, C.	Greater Double	major	
+ab-uk:1707	ab-uk	08-01	St. Peter's Chains	Greater Double	major	
+ab-uk:1708	ab-uk	08-01	Holy Maccabees, MM.	Commemoration	commemoration	
+ab-uk:1709	ab-uk	08-02	St. Alphonsus Liguori, B.C.D. {italic}	Double	major	
+ab-uk:1710	ab-uk	08-02	St. Stephen I, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1711	ab-uk	08-03	Invention of St. Stephen, Protomartyr {italic}	Semidouble	middle	
+ab-uk:1712	ab-uk	08-04	St. Dominic, C.	Greater Double	major	
+ab-uk:1713	ab-uk	08-05	Our Lady of the Snows {italic}	Greater Double	major	
+ab-uk:1714	ab-uk	08-06	Transfiguration	Double II Class	major	
+ab-uk:1715	ab-uk	08-06	SS. Sixtus II, P., Felicissimus and Agapitus, MM. {italic}	Commemoration	commemoration	
+ab-uk:1716	ab-uk	08-07	[Holy Name of Jesus]	Double II Class	major	
+ab-uk:1717	ab-uk	08-07	St. Cajetan, C. {italic}	Double	major	
+ab-uk:1718	ab-uk	08-07	St. Donatus, B.M. {italic}	Commemoration	commemoration	
+ab-uk:1719	ab-uk	08-08	SS. Cyriacus, Largus & Smaragdus, MM. {italic}	Semidouble	middle	
+ab-uk:1720	ab-uk	08-09	[Vigil]	Vigil	vigil/fast	
+ab-uk:1721	ab-uk	08-09	St. John Baptist Vianney, C. {italic}	Double	major	
+ab-uk:1722	ab-uk	08-09	Vigil {italic}	Commemoration	commemoration	
+ab-uk:1723	ab-uk	08-09	St. Romanus, M. {italic}	Commemoration	commemoration	
+ab-uk:1724	ab-uk	08-10	St. Lawrence, M.	Double II Class; simple Octave	major	
+ab-uk:1725	ab-uk	08-11	SS. Tiburtius and Susanna, V., MM. {italic}	Simple	minor	
+ab-uk:1726	ab-uk	08-12	St. Clare, V.	Double	major	
+ab-uk:1727	ab-uk	08-13	SS. Hippolytus and Cassian, MM. {italic}	Simple	minor	
+ab-uk:1728	ab-uk	08-14	Vigil	Vigil	vigil/fast	
+ab-uk:1729	ab-uk	08-14	St. Eusebius, C. {italic}	Commemoration	commemoration	
+ab-uk:1730	ab-uk	08-15	Assumption of B.V.M.	Double I Class; common Octave	major	
+ab-uk:1731	ab-uk	08-16	St. Joachim, Father of B.V.M.	Double II Class	major	
+ab-uk:1732	ab-uk	08-17	[Of Oct.]	Semidouble	middle	
+ab-uk:1733	ab-uk	08-17	St. Hyacinth, C. {italic}	Double	major	
+ab-uk:1734	ab-uk	08-17	Oct. of Assumption {italic}	Commemoration	commemoration	
+ab-uk:1735	ab-uk	08-17	Octave Day of St. Lawrence {italic}	Commemoration	commemoration	
+ab-uk:1736	ab-uk	08-18	Of Oct.	Semidouble	middle	
+ab-uk:1737	ab-uk	08-18	St. Agapitus, M. {italic}	Commemoration	commemoration	
+ab-uk:1738	ab-uk	08-19	[Of Oct.]	Semidouble	middle	
+ab-uk:1739	ab-uk	08-19	St. John Eudes, C. {italic}	Double	major	
+ab-uk:1740	ab-uk	08-19	Oct. {italic}	Commemoration	commemoration	
+ab-uk:1741	ab-uk	08-20	St. Bernard, Ab. D.	Double	major	
+ab-uk:1742	ab-uk	08-20	Oct.	Commemoration	commemoration	
+ab-uk:1743	ab-uk	08-21	St. Jane Frances, W.	Double	major	
+ab-uk:1744	ab-uk	08-21	Oct.	Commemoration	commemoration	
+ab-uk:1745	ab-uk	08-22	Oct. Day of Assump.	Greater Double	major	
+ab-uk:1746	ab-uk	08-22	SS Timothy, Hippolytus and Symphorian, MM. {italic}	Commemoration	commemoration	
+ab-uk:1747	ab-uk	08-23	[Vigil]	Vigil	vigil/fast	
+ab-uk:1748	ab-uk	08-23	St. Philip Beniti, C. {italic}	Double	major	
+ab-uk:1749	ab-uk	08-23	Vigil	Commemoration	commemoration	
+ab-uk:1750	ab-uk	08-24	St. Bartholomew, Ap.	Double II Class	major	
+ab-uk:1751	ab-uk	08-25	St. Louis, K.C.	Semidouble	middle	
+ab-uk:1752	ab-uk	08-26	St. Zephyrinus, P.M. {italic}	Simple	minor	
+ab-uk:1753	ab-uk	08-27	St. Joseph of Calasanza, C. {italic}	Double	major	
+ab-uk:1754	ab-uk	08-28	St. Augustine, B.C.D.	Double	major	
+ab-uk:1755	ab-uk	08-28	St. Hermes, M. {italic}	Commemoration	commemoration	
+ab-uk:1756	ab-uk	08-29	Beheading of St. John Baptist	Greater Double	major	
+ab-uk:1757	ab-uk	08-29	St. Sabina, M. {italic}	Commemoration	commemoration	
+ab-uk:1758	ab-uk	08-30	St. Rose of Lima, V. {italic}	Double	major	
+ab-uk:1759	ab-uk	08-30	SS. Felix and Adauctus, MM. {italic}	Commemoration	commemoration	
+ab-uk:1760	ab-uk	08-31	[St. Aidan, B.C.]	Double	major	
+ab-uk:1761	ab-uk	08-31	St. Raymund Nonnatus, C. {italic}	Double	major	
+ab-uk:1762	ab-uk	09-01	St. Giles, Ab. {italic}	Simple	minor	
+ab-uk:1763	ab-uk	09-01	Twelve Holy Brethren, MM. {italic}	Commemoration	commemoration	
+ab-uk:1764	ab-uk	09-02	St. Stephen, K.C.	Semidouble	middle	
+ab-uk:1765	ab-uk	09-05	St. Lawrence Justinian, B.C. {italic}	Semidouble	middle	
+ab-uk:1766	ab-uk	09-08	Nativity of B.V.M.	Double II Class; simple Octave	major	
+ab-uk:1767	ab-uk	09-08	St. Hadrian, M. {italic}	Commemoration	commemoration	
+ab-uk:1768	ab-uk	09-09	St. Gorgonius, M. {italic}	Simple	minor	
+ab-uk:1769	ab-uk	09-10	St. Nicholas of Tolentino, C. {italic}	Double	major	
+ab-uk:1770	ab-uk	09-11	SS. Protus and Hyacinth, MM. {italic}	Simple	minor	
+ab-uk:1771	ab-uk	09-12	Holy Name of Mary {italic}	Greater Double	major	
+ab-uk:1772	ab-uk	09-14	Exaltation of the Holy Cross	Greater Double	major	
+ab-uk:1773	ab-uk	09-15	[Oct. Day of Nat. of B.V.M.]	Greater Double	major	
+ab-uk:1774	ab-uk	09-15	Seven Sorrows of B.V.M. {italic}	Double II Class	major	
+ab-uk:1775	ab-uk	09-15	St. Nicomede, M. {italic}	Commemoration	commemoration	
+ab-uk:1776	ab-uk	09-16	[St. Cyprian, B.M.]	Semidouble	middle	
+ab-uk:1777	ab-uk	09-16	SS. Cornelius, P. and Cyprian, B., MM. {italic}	Semidouble	middle	
+ab-uk:1778	ab-uk	09-16	S. Euphemia, V., & Comp., MM. {italic}	Commemoration	commemoration	
+ab-uk:1779	ab-uk	09-17	Stigmata of St. Francis, C. {italic}	Double	major	
+ab-uk:1780	ab-uk	09-18	St. Joseph of Cupertino, C. {italic}	Double	major	
+ab-uk:1781	ab-uk	09-19	[St. Theodore, B.C.]	Double	major	
+ab-uk:1782	ab-uk	09-19	St. January, B. & Comp., MM. {italic}	Double	major	
+ab-uk:1783	ab-uk	09-20	[Vigil]	Vigil	vigil/fast	
+ab-uk:1784	ab-uk	09-20	St. Eustace & Comp., MM. {italic}	Double	major	
+ab-uk:1785	ab-uk	09-20	Vigil {italic}	Commemoration	commemoration	
+ab-uk:1786	ab-uk	09-21	St. Matthew, Ap., Ev.	Double II Class	major	
+ab-uk:1787	ab-uk	09-22	St. Thomas of Villanova, B.C. {italic}	Double	major	
+ab-uk:1788	ab-uk	09-22	S. Maurice & Comp., MM. {italic}	Commemoration	commemoration	
+ab-uk:1789	ab-uk	09-23	St. Linus, P.M. {italic}	Semidouble	middle	
+ab-uk:1790	ab-uk	09-23	St. Thecla, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1791	ab-uk	09-24	Our Lady of Ransom {italic}	Greater Double	major	
+ab-uk:1792	ab-uk	09-26	SS. Cyprian & Justina, MM. {italic}	Simple	minor	
+ab-uk:1793	ab-uk	09-27	SS. Cosmas & Damian, MM.	Semidouble	middle	
+ab-uk:1794	ab-uk	09-28	St. Wenceslas, Duke, M. {italic}	Semidouble	middle	
+ab-uk:1795	ab-uk	09-29	St. Michael and All Angels	Double I Class	major	
+ab-uk:1796	ab-uk	09-30	St. Jerome, Pr. C. D.	Double	major	
+ab-uk:1797	ab-uk	10-01	St. Remigius, B.C.	Simple	minor	
+ab-uk:1798	ab-uk	10-02	Holy Guardian Angels	Greater Double	major	
+ab-uk:1799	ab-uk	10-03	St. Teresa of the Child Jesus, V. {italic}	Double	major	
+ab-uk:1800	ab-uk	10-04	St. Francis of Assisi, C.	Greater Double	major	
+ab-uk:1801	ab-uk	10-05	St. Placidus & Comp., MM. {italic}	Simple	minor	
+ab-uk:1802	ab-uk	10-06	St. Bruno, C.	Double	major	
+ab-uk:1803	ab-uk	10-06	[St. Faith, V.M.]	Commemoration	commemoration	
+ab-uk:1804	ab-uk	10-07	Holy Rosary of B.V.M. {italic}	Double II Class	major	
+ab-uk:1805	ab-uk	10-07	St. Mark, P.C. {italic}	Commemoration	commemoration	
+ab-uk:1806	ab-uk	10-07	S. Sergius & Comp., MM. {italic}	Commemoration	commemoration	
+ab-uk:1807	ab-uk	10-08	St. Bridget, W. {italic}	Double	major	
+ab-uk:1808	ab-uk	10-09	[St. Denys, B. & Comp., MM.]	Semidouble	middle	
+ab-uk:1809	ab-uk	10-09	St. John Leonard, C. {italic}	Double	major	
+ab-uk:1810	ab-uk	10-09	St. Denys, B. & Comp., MM. {italic}	Commemoration	commemoration	
+ab-uk:1811	ab-uk	10-10	St. Francis Borgia, C. {italic}	Semidouble	middle	
+ab-uk:1812	ab-uk	10-11	Motherhood of B.V.M. {italic}	Double II Class	major	
+ab-uk:1813	ab-uk	10-13	St. Edward, K.C.	Semidouble	middle	
+ab-uk:1814	ab-uk	10-14	St. Callistus I, P.M. {italic}	Double	major	
+ab-uk:1815	ab-uk	10-15	St. Teresa, V.	Double	major	
+ab-uk:1816	ab-uk	10-16	St. Hedwig, W. {italic}	Semidouble	middle	
+ab-uk:1817	ab-uk	10-17	St. Margaret Mary, V. {italic}	Double	major	
+ab-uk:1818	ab-uk	10-18	St. Luke, Ev.	Double II Class	major	
+ab-uk:1819	ab-uk	10-19	St. Peter of Alcantara, C. {italic}	Double	major	
+ab-uk:1820	ab-uk	10-20	St. John Cantius, C. {italic}	Double	major	
+ab-uk:1821	ab-uk	10-21	St. Hilarion, Ab. {italic}	Simple	minor	
+ab-uk:1822	ab-uk	10-21	St. Ursula & Comp., VV. MM. {italic}	Commemoration	commemoration	
+ab-uk:1823	ab-uk	10-24	St. Raphael, Archangel	Greater Double	major	
+ab-uk:1824	ab-uk	10-25	SS. Chrysanthus & Daria, MM. {italic}	Simple	minor	
+ab-uk:1825	ab-uk	10-26	St. Evaristus, P.M. {italic}	Simple	minor	
+ab-uk:1826	ab-uk	10-27	Vigil	Vigil	vigil/fast	
+ab-uk:1827	ab-uk	10-28	SS. Simon and Jude, App.	Double II Class	major	
+ab-uk:1828	ab-uk	10-31	Vigil	Vigil	vigil/fast	
+ab-uk:1829	ab-uk	11-01	All Saints	Double I Class; common Octave	major	
+ab-uk:1830	ab-uk	11-02	Commemoration of All Souls	Double	major	
+ab-uk:1831	ab-uk	11-03	Of Oct.	Semidouble	middle	
+ab-uk:1832	ab-uk	11-04	St. Charles Borromeo, B.C.	Double	major	
+ab-uk:1833	ab-uk	11-04	Oct.	Commemoration	commemoration	
+ab-uk:1834	ab-uk	11-04	SS. Vitalis and Agricola, MM. {italic}	Commemoration	commemoration	
+ab-uk:1835	ab-uk	11-05	Of Oct.	Semidouble	middle	
+ab-uk:1836	ab-uk	11-06	Of Oct.	Semidouble	middle	
+ab-uk:1837	ab-uk	11-07	[St. Willibrord, B.C.]	Double	major	
+ab-uk:1838	ab-uk	11-07	[Oct.]	Commemoration	commemoration	
+ab-uk:1839	ab-uk	11-07	Of Oct. {italic}	Semidouble	middle	
+ab-uk:1840	ab-uk	11-08	Oct. Day of All Saints	Greater Double	major	
+ab-uk:1841	ab-uk	11-08	Four Crowned Martyrs {italic}	Commemoration	commemoration	
+ab-uk:1842	ab-uk	11-09	Dedication of Archbasilica of our Saviour {italic}	Double II Class	major	
+ab-uk:1843	ab-uk	11-09	St. Theodore, M. {italic}	Commemoration	commemoration	
+ab-uk:1844	ab-uk	11-10	St. Andrew Avellino, C. {italic}	Double	major	
+ab-uk:1845	ab-uk	11-10	SS. Tryphon, Respicius, MM., and Nympha, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1846	ab-uk	11-11	St. Martin, B.C.	Double	major	
+ab-uk:1847	ab-uk	11-11	St. Mennas, M. {italic}	Commemoration	commemoration	
+ab-uk:1848	ab-uk	11-12	St. Martin I, P.M. {italic}	Semidouble	middle	
+ab-uk:1849	ab-uk	11-13	St. Didacus, C. {italic}	Semidouble	middle	
+ab-uk:1850	ab-uk	11-14	St. Josaphat, B.M. {italic}	Double	major	
+ab-uk:1851	ab-uk	11-15	St. Albert the Great, B.C.D. {italic}	Double	major	
+ab-uk:1852	ab-uk	11-16	St. Gertrude, V. {italic}	Double	major	
+ab-uk:1853	ab-uk	11-17	[St. Hugh, B.C.]	Double	major	
+ab-uk:1854	ab-uk	11-17	St. Gregory the Wonder-worker, B.C. {italic}	Semidouble	middle	
+ab-uk:1855	ab-uk	11-18	Dedication of the Basilicas of SS. Peter & Paul, App. {italic}	Greater Double	major	
+ab-uk:1856	ab-uk	11-19	St. Elisabeth of Hungary, W.	Double	major	
+ab-uk:1857	ab-uk	11-19	St. Pontianus, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1858	ab-uk	11-20	St. Felix of Valois, C. {italic}	Double	major	
+ab-uk:1859	ab-uk	11-21	Presentation of B.V.M.	Greater Double	major	
+ab-uk:1860	ab-uk	11-22	St. Cecilia, V.M.	Double	major	
+ab-uk:1861	ab-uk	11-23	St. Clement I, P.M.	Double	major	
+ab-uk:1862	ab-uk	11-23	St. Felicity, M. {italic}	Commemoration	commemoration	
+ab-uk:1863	ab-uk	11-24	St. John of the Cross, C. D.	Double	major	
+ab-uk:1864	ab-uk	11-24	St. Chrysogonus, M. {italic}	Commemoration	commemoration	
+ab-uk:1865	ab-uk	11-25	St. Catherine, V.M.	Double	major	
+ab-uk:1866	ab-uk	11-26	St. Sylvester, Ab. {italic}	Double	major	
+ab-uk:1867	ab-uk	11-26	St. Peter of Alexandria, B.M. {italic}	Commemoration	commemoration	
+ab-uk:1868	ab-uk	11-29	Vigil	Vigil	vigil/fast	
+ab-uk:1869	ab-uk	11-29	St. Saturninus, M. {italic}	Commemoration	commemoration	
+ab-uk:1870	ab-uk	11-30	St. Andrew, Ap.	Double II Class	major	
+ab-uk:1871	ab-uk	12-02	St. Bibiana, V.M. {italic}	Semidouble	middle	
+ab-uk:1872	ab-uk	12-03	St. Francis Xavier, C.	Greater Double	major	
+ab-uk:1873	ab-uk	12-04	St. Peter Chrysologus, B.C.D. {italic}	Double	major	
+ab-uk:1874	ab-uk	12-04	St. Barbara, V.M. {italic}	Commemoration	commemoration	
+ab-uk:1875	ab-uk	12-05	St. Sabas, Ab.	Commemoration	commemoration	
+ab-uk:1876	ab-uk	12-06	St. Nicholas, B.C.	Double	major	
+ab-uk:1877	ab-uk	12-07	St. Ambrose, B.C.D.	Double	major	
+ab-uk:1878	ab-uk	12-07	Vigil	Commemoration	commemoration	
+ab-uk:1879	ab-uk	12-08	Conception of B.V.M.	Double I Class; common Octave	major	
+ab-uk:1880	ab-uk	12-09	Of Oct.	Semidouble	middle	
+ab-uk:1881	ab-uk	12-10	Of Oct.	Semidouble	middle	
+ab-uk:1882	ab-uk	12-10	St. Melchiades, P.M. {italic}	Commemoration	commemoration	
+ab-uk:1883	ab-uk	12-11	[Of Oct.]	Semidouble	middle	
+ab-uk:1884	ab-uk	12-11	St. Damasus I, P.C. {italic}	Semidouble	middle	
+ab-uk:1885	ab-uk	12-11	Oct. {italic}	Commemoration	commemoration	
+ab-uk:1886	ab-uk	12-12	Of Oct.	Semidouble	middle	
+ab-uk:1887	ab-uk	12-13	St. Lucy, V.M.	Double	major	
+ab-uk:1888	ab-uk	12-13	Oct.	Commemoration	commemoration	
+ab-uk:1889	ab-uk	12-14	Of Oct.	Semidouble	middle	
+ab-uk:1890	ab-uk	12-15	Oct. Day of Conception of B.V.M.	Greater Double	major	
+ab-uk:1891	ab-uk	12-16	St. Eusebius, B.M. {italic}	Semidouble	middle	
+ab-uk:1892	ab-uk	12-20	Vigil	Vigil	vigil/fast	
+ab-uk:1893	ab-uk	12-21	St. Thomas, Ap.	Double II Class	major	
+ab-uk:1894	ab-uk	12-24	Vigil	Vigil	vigil/fast	
+ab-uk:1895	ab-uk	12-25	Nativity of our Lord	Double I Class; privileged Octave III Class	major	
+ab-uk:1896	ab-uk	12-26	St. Stephen, the Protomartyr	Double II Class; simple Octave	major	
+ab-uk:1897	ab-uk	12-26	Oct.	Commemoration	commemoration	
+ab-uk:1898	ab-uk	12-27	St. John, Ap., Ev.	Double II Class; simple Octave	major	
+ab-uk:1899	ab-uk	12-27	Oct.	Commemoration	commemoration	
+ab-uk:1900	ab-uk	12-28	Holy Innocents, MM.	Double II Class; simple Octave	major	
+ab-uk:1901	ab-uk	12-28	Oct.	Commemoration	commemoration	
+ab-uk:1902	ab-uk	12-29	St. Thomas of Canterbury, B.M.	Double	major	
+ab-uk:1903	ab-uk	12-29	Oct.	Commemoration	commemoration	
+ab-uk:1904	ab-uk	12-30	Of Oct.	Semidouble	middle	
+ab-uk:1905	ab-uk	12-31	St. Sylvester I, P.C.	Double	major	
+ab-uk:1906	ab-uk	12-31	Oct.	Commemoration	commemoration	
+ab-sk:1907	ab-sk	01-01	Circumcision	Double II Class	major	
+ab-sk:1908	ab-sk	01-02	Oct. Day St. Stephen, M.	Simple	minor	
+ab-sk:1909	ab-sk	01-03	Oct. Day St. John, Ap., Ev.	Simple	minor	
+ab-sk:1910	ab-sk	01-04	Oct. Day Holy Innocents, MM.	Simple	minor	
+ab-sk:1911	ab-sk	01-05	Vigil of Epiphany	Semidouble	middle	
+ab-sk:1912	ab-sk	01-06	Epiphany	Double I Class; privileged Octave II Class	major	
+ab-sk:1913	ab-sk	01-07	Of Oct.	Semidouble	middle	
+ab-sk:1914	ab-sk	01-08	Of Oct.	Semidouble	middle	
+ab-sk:1915	ab-sk	01-09	Of Oct.	Semidouble	middle	
+ab-sk:1916	ab-sk	01-10	Of Oct.	Semidouble	middle	
+ab-sk:1917	ab-sk	01-11	Of Oct.	Semidouble	middle	
+ab-sk:1918	ab-sk	01-12	Of Oct.	Semidouble	middle	
+ab-sk:1919	ab-sk	01-13	Octave Day of the Epiphany	Greater Double	major	
+ab-sk:1920	ab-sk	01-14	St. Hilary, B.C.D.	Double	major	
+ab-sk:1921	ab-sk	01-15	St. Paul, 1st Hermit, C.	Double	major	
+ab-sk:1922	ab-sk	01-17	St. Anthony, Ab.	Double	major	
+ab-sk:1923	ab-sk	01-20	SS. Fabian, P. & Sebastian, MM.	Double	major	
+ab-sk:1924	ab-sk	01-21	St. Agnes, V.M.	Double	major	
+ab-sk:1925	ab-sk	01-22	SS. Vincent & Anastasius, MM.	Semidouble	middle	
+ab-sk:1926	ab-sk	01-24	St. Timothy, B.M.	Double	major	
+ab-sk:1927	ab-sk	01-25	Conversion of St. Paul, Ap.	Double II Class	major	
+ab-sk:1928	ab-sk	01-26	St. Polycarp, B.M.	Double	major	
+ab-sk:1929	ab-sk	01-27	St. John Chrysostom, B.C.D.	Double	major	
+ab-sk:1930	ab-sk	01-29	St. Francis de Sales, B.C.D.	Double	major	
+ab-sk:1931	ab-sk	02-01	St. Ignatius, B.M.	Double	major	
+ab-sk:1932	ab-sk	02-02	Purification of B.V.M.	Double II Class	major	
+ab-sk:1933	ab-sk	02-03	St. Blase, B.M.	Simple	minor	
+ab-sk:1934	ab-sk	02-03	St. Ansgarius, B.C.	Commemoration	commemoration	
+ab-sk:1935	ab-sk	02-05	St. Agatha, V.M.	Double	major	
+ab-sk:1936	ab-sk	02-06	St. Titus, B.C.	Double	major	
+ab-sk:1937	ab-sk	02-09	St. Cyril of Alexandria, B.C.D.	Double	major	
+ab-sk:1938	ab-sk	02-10	St. Scholastica, V.	Double	major	
+ab-sk:1939	ab-sk	02-23	Vigil	Vigil	vigil/fast	
+ab-sk:1940	ab-sk	02-24	St. Matthias, Ap.	Double II Class	major	
+ab-sk:1941	ab-sk	03-01	St. David, B.C.	Double	major	
+ab-sk:1942	ab-sk	03-06	SS. Perpetua & Felicity, MM.	Double	major	
+ab-sk:1943	ab-sk	03-07	St. Thomas Aquinas, C. D.	Double	major	
+ab-sk:1944	ab-sk	03-10	The Forty Holy Martyrs	Semidouble	middle	
+ab-sk:1945	ab-sk	03-12	St. Gregory the Great, P.C.D.	Double	major	
+ab-sk:1946	ab-sk	03-17	St. Patrick, B.C.	Double	major	
+ab-sk:1947	ab-sk	03-18	St. Cyril of Jerusalem, B.C.D.	Double	major	
+ab-sk:1948	ab-sk	03-19	St. Joseph, C., Spouse of B.V.M.	Double I Class	major	
+ab-sk:1949	ab-sk	03-20	St. Cuthbert, B.C.	Double	major	
+ab-sk:1950	ab-sk	03-21	St. Benedict, Ab.	Greater Double	major	
+ab-sk:1951	ab-sk	03-24	St. Gabriel, Archangel	Greater Double	major	
+ab-sk:1952	ab-sk	03-25	Annunciation of B.V.M.	Double I Class	major	
+ab-sk:1953	ab-sk	03-27	St. John of Damascus, C.D.	Double	major	
+ab-sk:1954	ab-sk	04-04	St. Isidore, B.C.D.	Double	major	
+ab-sk:1955	ab-sk	04-11	St. Leo the Great, P.C.D.	Double	major	
+ab-sk:1956	ab-sk	04-14	St. Justin, M.	Double	major	
+ab-sk:1957	ab-sk	04-21	St. Anselm, B.C.D.	Double	major	
+ab-sk:1958	ab-sk	04-23	St. George, M.	Semidouble	middle	
+ab-sk:1959	ab-sk	04-25	St. Mark, Ev.	Double II Class	major	
+ab-sk:1960	ab-sk	04-30	St. Catherine of Siena, V.	Double	major	
+ab-sk:1961	ab-sk	05-01	SS. Philip & James, App.	Double II Class	major	
+ab-sk:1962	ab-sk	05-02	St. Athanasius, B.C.D.	Double	major	
+ab-sk:1963	ab-sk	05-03	Invention of the Holy Cross	Double II Class	major	
+ab-sk:1964	ab-sk	05-04	St. Monica, W.	Double	major	
+ab-sk:1965	ab-sk	05-06	St. John before the Latin Gate	Greater Double	major	
+ab-sk:1966	ab-sk	05-07	St. Stanislas, B.M.	Double	major	
+ab-sk:1967	ab-sk	05-09	St. Gregory of Nazianzus, B.C.D.	Double	major	
+ab-sk:1968	ab-sk	05-19	St. Dunstan, B.C.	Double	major	
+ab-sk:1969	ab-sk	05-20	St. Bernardin of Siena, C.	Semidouble	middle	
+ab-sk:1970	ab-sk	05-26	St. Augustine of England, B.C.	Greater Double	major	
+ab-sk:1971	ab-sk	05-27	St. Venerable Bede, C. D.	Double	major	
+ab-sk:1972	ab-sk	06-05	St. Boniface, B.M.	Double	major	
+ab-sk:1973	ab-sk	06-09	St. Columba, Ab.	Double	major	
+ab-sk:1974	ab-sk	06-10	St. Margaret, W.	Semidouble	middle	
+ab-sk:1975	ab-sk	06-11	St. Barnabas, Ap.	Double II Class	major	
+ab-sk:1976	ab-sk	06-13	St. Anthony of Padua, C.	Double	major	
+ab-sk:1977	ab-sk	06-14	St. Basil the Great, B.C.D.	Double	major	
+ab-sk:1978	ab-sk	06-18	St. Ephraem Syrus, Dea. C. D.	Double	major	
+ab-sk:1979	ab-sk	06-22	St. Alban, M.	Double	major	
+ab-sk:1980	ab-sk	06-23	Vigil	Vigil	vigil/fast	
+ab-sk:1981	ab-sk	06-24	Nativity of St. John Baptist	Double I Class; common Octave	major	
+ab-sk:1982	ab-sk	06-25	Of Oct.	Semidouble	middle	
+ab-sk:1983	ab-sk	06-26	Of Oct.	Semidouble	middle	
+ab-sk:1984	ab-sk	06-27	Of Oct.	Semidouble	middle	
+ab-sk:1985	ab-sk	06-28	St. Irenaeus, B.M.	Double	major	
+ab-sk:1986	ab-sk	06-28	Oct.	Commemoration	commemoration	
+ab-sk:1987	ab-sk	06-28	Vigil	Commemoration	commemoration	
+ab-sk:1988	ab-sk	06-29	SS. Peter and Paul, App.	Double I Class; common Octave	major	
+ab-sk:1989	ab-sk	06-30	Commemoration of St. Paul, Ap.	Greater Double	major	
+ab-sk:1990	ab-sk	06-30	Oct. St. John	Commemoration	commemoration	
+ab-sk:1991	ab-sk	07-01	Precious Blood of our Lord	Double I Class	major	
+ab-sk:1992	ab-sk	07-01	Oct. Day of St. John Bapt.	Commemoration	commemoration	
+ab-sk:1993	ab-sk	07-02	Visitation of B.V.M.	Double II Class	major	
+ab-sk:1994	ab-sk	07-03	Of Oct. App.	Semidouble	middle	
+ab-sk:1995	ab-sk	07-04	Of Oct. App.	Semidouble	middle	
+ab-sk:1996	ab-sk	07-05	Of Oct. App.	Semidouble	middle	
+ab-sk:1997	ab-sk	07-06	Oct. Day SS. Peter & Paul, App.	Greater Double	major	
+ab-sk:1998	ab-sk	07-07	SS. Cyril and Methodius, BB.CC.	Double	major	
+ab-sk:1999	ab-sk	07-14	St. Bonaventure, B.C.D.	Double	major	
+ab-sk:2000	ab-sk	07-19	St. Vincent de Paul, C.	Double	major	
+ab-sk:2001	ab-sk	07-20	St. Margaret, V.M.	Double	major	
+ab-sk:2002	ab-sk	07-22	St. Mary Magdalene, Penit.	Double	major	
+ab-sk:2003	ab-sk	07-24	Vigil	Vigil	vigil/fast	
+ab-sk:2004	ab-sk	07-25	St. James, Ap.	Double II Class	major	
+ab-sk:2005	ab-sk	07-26	St. Anne, Mother of B.V.M.	Double II Class	major	
+ab-sk:2006	ab-sk	07-29	St. Martha, V.	Semidouble	middle	
+ab-sk:2007	ab-sk	07-31	St. Ignatius of Loyola, C.	Greater Double	major	
+ab-sk:2008	ab-sk	08-01	St. Peter's Chains	Greater Double	major	
+ab-sk:2009	ab-sk	08-01	Holy Maccabees, MM.	Commemoration	commemoration	
+ab-sk:2010	ab-sk	08-04	St. Dominic, C.	Greater Double	major	
+ab-sk:2011	ab-sk	08-06	Transfiguration	Double II Class	major	
+ab-sk:2012	ab-sk	08-07	Holy Name of Jesus	Double II Class	major	
+ab-sk:2013	ab-sk	08-09	Vigil	Vigil	vigil/fast	
+ab-sk:2014	ab-sk	08-10	St. Lawrence, M.	Double II Class; simple Octave	major	
+ab-sk:2015	ab-sk	08-12	St. Clare, V.	Double	major	
+ab-sk:2016	ab-sk	08-14	Vigil	Vigil	vigil/fast	
+ab-sk:2017	ab-sk	08-15	Assumption of B.V.M.	Double I Class; common Octave	major	
+ab-sk:2018	ab-sk	08-16	St. Joachim, Father of B.V.M.	Double II Class	major	
+ab-sk:2019	ab-sk	08-17	Of Oct.	Semidouble	middle	
+ab-sk:2020	ab-sk	08-18	Of Oct.	Semidouble	middle	
+ab-sk:2021	ab-sk	08-19	Of Oct.	Semidouble	middle	
+ab-sk:2022	ab-sk	08-20	St. Bernard, Ab. D.	Double	major	
+ab-sk:2023	ab-sk	08-20	Oct.	Commemoration	commemoration	
+ab-sk:2024	ab-sk	08-21	St. Jane Frances, W.	Double	major	
+ab-sk:2025	ab-sk	08-21	Oct.	Commemoration	commemoration	
+ab-sk:2026	ab-sk	08-22	Oct. Day of Assump.	Greater Double	major	
+ab-sk:2027	ab-sk	08-23	Vigil	Vigil	vigil/fast	
+ab-sk:2028	ab-sk	08-24	St. Bartholomew, Ap.	Double II Class	major	
+ab-sk:2029	ab-sk	08-25	St. Louis, K.C.	Semidouble	middle	
+ab-sk:2030	ab-sk	08-28	St. Augustine, B.C.D.	Double	major	
+ab-sk:2031	ab-sk	08-29	Beheading of St. John Baptist	Greater Double	major	
+ab-sk:2032	ab-sk	08-31	St. Aidan, B.C.	Double	major	
+ab-sk:2033	ab-sk	09-02	St. Stephen, K.C.	Semidouble	middle	
+ab-sk:2034	ab-sk	09-08	Nativity of B.V.M.	Double II Class; simple Octave	major	
+ab-sk:2035	ab-sk	09-14	Exaltation of the Holy Cross	Greater Double	major	
+ab-sk:2036	ab-sk	09-15	Oct. Day of Nat. of B.V.M.	Greater Double	major	
+ab-sk:2037	ab-sk	09-16	St. Cyprian, B.M.	Semidouble	middle	
+ab-sk:2038	ab-sk	09-19	St. Theodore, B.C.	Double	major	
+ab-sk:2039	ab-sk	09-20	Vigil	Vigil	vigil/fast	
+ab-sk:2040	ab-sk	09-21	St. Matthew, Ap., Ev.	Double II Class	major	
+ab-sk:2041	ab-sk	09-27	SS. Cosmas & Damian, MM.	Semidouble	middle	
+ab-sk:2042	ab-sk	09-29	St. Michael and All Angels	Double I Class	major	
+ab-sk:2043	ab-sk	09-30	St. Jerome, Pr. C. D.	Double	major	
+ab-sk:2044	ab-sk	10-01	St. Remigius, B.C.	Simple	minor	
+ab-sk:2045	ab-sk	10-02	Holy Guardian Angels	Greater Double	major	
+ab-sk:2046	ab-sk	10-04	St. Francis of Assisi, C.	Greater Double	major	
+ab-sk:2047	ab-sk	10-06	St. Bruno, C.	Double	major	
+ab-sk:2048	ab-sk	10-06	St. Faith, V.M.	Commemoration	commemoration	
+ab-sk:2049	ab-sk	10-09	St. Denys, B. & Comp., MM.	Semidouble	middle	
+ab-sk:2050	ab-sk	10-13	St. Edward, K.C.	Semidouble	middle	
+ab-sk:2051	ab-sk	10-15	St. Teresa, V.	Double	major	
+ab-sk:2052	ab-sk	10-18	St. Luke, Ev.	Double II Class	major	
+ab-sk:2053	ab-sk	10-24	St. Raphael, Archangel	Greater Double	major	
+ab-sk:2054	ab-sk	10-27	Vigil	Vigil	vigil/fast	
+ab-sk:2055	ab-sk	10-28	SS. Simon and Jude, App.	Double II Class	major	
+ab-sk:2056	ab-sk	10-31	Vigil	Vigil	vigil/fast	
+ab-sk:2057	ab-sk	11-01	All Saints	Double I Class; common Octave	major	
+ab-sk:2058	ab-sk	11-02	Commemoration of All Souls	Double	major	
+ab-sk:2059	ab-sk	11-03	Of Oct.	Semidouble	middle	
+ab-sk:2060	ab-sk	11-04	St. Charles Borromeo, B.C.	Double	major	
+ab-sk:2061	ab-sk	11-04	Oct.	Commemoration	commemoration	
+ab-sk:2062	ab-sk	11-05	Of Oct.	Semidouble	middle	
+ab-sk:2063	ab-sk	11-06	Of Oct.	Semidouble	middle	
+ab-sk:2064	ab-sk	11-07	St. Willibrord, B.C.	Double	major	
+ab-sk:2065	ab-sk	11-07	Oct.	Commemoration	commemoration	
+ab-sk:2066	ab-sk	11-08	Oct. Day of All Saints	Greater Double	major	
+ab-sk:2067	ab-sk	11-11	St. Martin, B.C.	Double	major	
+ab-sk:2068	ab-sk	11-17	St. Hugh, B.C.	Double	major	
+ab-sk:2069	ab-sk	11-19	St. Elisabeth of Hungary, W.	Double	major	
+ab-sk:2070	ab-sk	11-21	Presentation of B.V.M.	Greater Double	major	
+ab-sk:2071	ab-sk	11-22	St. Cecilia, V.M.	Double	major	
+ab-sk:2072	ab-sk	11-23	St. Clement I, P.M.	Double	major	
+ab-sk:2073	ab-sk	11-24	St. John of the Cross, C. D.	Double	major	
+ab-sk:2074	ab-sk	11-25	St. Catherine, V.M.	Double	major	
+ab-sk:2075	ab-sk	11-29	Vigil	Vigil	vigil/fast	
+ab-sk:2076	ab-sk	11-30	St. Andrew, Ap.	Double II Class	major	
+ab-sk:2077	ab-sk	12-03	St. Francis Xavier, C.	Greater Double	major	
+ab-sk:2078	ab-sk	12-05	St. Sabas, Ab.	Commemoration	commemoration	
+ab-sk:2079	ab-sk	12-06	St. Nicholas, B.C.	Double	major	
+ab-sk:2080	ab-sk	12-07	St. Ambrose, B.C.D.	Double	major	
+ab-sk:2081	ab-sk	12-07	Vigil	Commemoration	commemoration	
+ab-sk:2082	ab-sk	12-08	Conception of B.V.M.	Double I Class; common Octave	major	
+ab-sk:2083	ab-sk	12-09	Of Oct.	Semidouble	middle	
+ab-sk:2084	ab-sk	12-10	Of Oct.	Semidouble	middle	
+ab-sk:2085	ab-sk	12-11	Of Oct.	Semidouble	middle	
+ab-sk:2086	ab-sk	12-12	Of Oct.	Semidouble	middle	
+ab-sk:2087	ab-sk	12-13	St. Lucy, V.M.	Double	major	
+ab-sk:2088	ab-sk	12-13	Oct.	Commemoration	commemoration	
+ab-sk:2089	ab-sk	12-14	Of Oct.	Semidouble	middle	
+ab-sk:2090	ab-sk	12-15	Oct. Day of Conception of B.V.M.	Greater Double	major	
+ab-sk:2091	ab-sk	12-20	Vigil	Vigil	vigil/fast	
+ab-sk:2092	ab-sk	12-21	St. Thomas, Ap.	Double II Class	major	
+ab-sk:2093	ab-sk	12-24	Vigil	Vigil	vigil/fast	
+ab-sk:2094	ab-sk	12-25	Nativity of our Lord	Double I Class; privileged Octave III Class	major	
+ab-sk:2095	ab-sk	12-26	St. Stephen, the Protomartyr	Double II Class; simple Octave	major	
+ab-sk:2096	ab-sk	12-26	Oct.	Commemoration	commemoration	
+ab-sk:2097	ab-sk	12-27	St. John, Ap., Ev.	Double II Class; simple Octave	major	
+ab-sk:2098	ab-sk	12-27	Oct.	Commemoration	commemoration	
+ab-sk:2099	ab-sk	12-28	Holy Innocents, MM.	Double II Class; simple Octave	major	
+ab-sk:2100	ab-sk	12-28	Oct.	Commemoration	commemoration	
+ab-sk:2101	ab-sk	12-29	St. Thomas of Canterbury, B.M.	Double	major	
+ab-sk:2102	ab-sk	12-29	Oct.	Commemoration	commemoration	
+ab-sk:2103	ab-sk	12-30	Of Oct.	Semidouble	middle	
+ab-sk:2104	ab-sk	12-31	St. Sylvester I, P.C.	Double	major	
+ab-sk:2105	ab-sk	12-31	Oct.	Commemoration	commemoration	

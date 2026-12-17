@@ -1,0 +1,81 @@
+# Base kalendars
+1570-tridentine-breviary.txt
+1662-bcp.txt
+dominican-humbert.txt
+
+# Derivative kalendars
+- 1662-bcp.txt
+-- 1912-scottish-bcp.txt
+--- 1929-scottish-bcp.txt
+-- 1928-proposed-bcp.txt
+--- 1954-south-african-bcp.txt
+(also compare 1929 and 1954 directly against 1662)
+
+- sarum.txt
+-- sarum-palmer.txt
+
+- 1570-tridentine-breviary.txt
+-- anglican-breviary-uk.txt   (Universal Kalendar: post-1570 Roman additions)
+--- anglican-breviary-sk.txt  (Simplified Kalendar: Anglican simplification)
+
+# Concordance rules
+- Include every dated entry: feasts, vigils, commemorations/memories,
+  octave days, fasts, State days (1662), calendar notes (O Sapientia,
+  Lammas), the 1954 commemorations list.
+- Days within an octave ("Of Oct.") are folded into one row per octave
+  (e.g. "Octave of Epiphany, days 7-12"); the Octave Day itself is its own row.
+- Same feast = same person/event, whatever the wording or language
+  (Childermas = Holy Innocents = SS. Innocentium; Candlemas = Purification).
+- Distinct feasts of one saint stay distinct: Translation ≠ Deposition;
+  Chair at Rome ≠ Chair at Antioch; Octave Day of X is its own row, keyed to X.
+- Vigils are keyed to their feast ("vigil-of-X"), even where printed as
+  just "Vigil".
+- Combined entries are split per saint when one book combines them and
+  another doesn't (Fabian / Sebastian; Nereus, Achilleus / Pancras).
+- A date change for the same key = "moved" (record old -> new date).
+- Uncertain entries ("(?)") are included and flagged.
+
+# Rank comparison
+- Within a derivation: compare ranks directly; report rank changes.
+- Across bases (and wherever traditions are compared): presence + broad
+  tiers, matched by how the office works rather than by the rank's name:
+    major         — Duplex (1570); Totum duplex, Duplex (Humbert);
+                    the doubles (Sarum / Palmer); Red-letter (1662)
+    middle        — Semiduplex (1570); Semiduplex, Simplex (Humbert);
+                    Nine Lessons, Three Lessons with Rulers (Sarum / Palmer)
+    minor         — Simplex (1570); III lectiones (Humbert);
+                    Three Lessons (Sarum / Palmer); Black-letter (1662)
+    commemoration — Commemoratio (1570); Memoria (Humbert);
+                    Memoria / Memory (Sarum / Palmer)
+    vigil / fast  — Vigilia, Vigil, Fast
+    unranked      — "no rank given", calendar notes, State days
+  Rationale (Humbert, Ordinarium §§ 266-289): III lectiones runs from the
+  capitulum of First Vespers to None with 3 lessons (like the Roman Simplex);
+  Simplex and Semiduplex both run First to Second Vespers with 9 lessons
+  (like the Roman Semiduplex), Semiduplex adding only a First Vespers
+  responsory and more responsories sung by two. 1662 has no middle tier.
+  In sarum.txt (1531), the same Sarum tiers apply to the Latin forms
+  ("ix lectiones" → middle, "iii lectiones cum regimine chori" → middle,
+  "iii lectiones" → minor). The lesson count decides the tier; an
+  invitatory grade printed alongside it (Invitatorium triplex/duplex/
+  simplex) does not change it. Any double (principale, majus, minus,
+  inferius duplex) is major, whatever its lesson count. Other 1531 forms:
+    "iii lectiones cum nocturno"            → minor
+    "Mediae lectiones", "Memoria et mediae lectiones",
+      "Memoria tantum"                      → commemoration
+    23 Apr St George, "festum duplex cum regimine chori,
+      iii lectiones"                        → major
+    15 Sep Octave of the Nativity of the BVM, "Invitatorium triplex"
+      (no lesson count; Palmer gives no rank) → middle, by analogy with
+      the other BVM octaves (Invitatorium triplex, ix lectiones;
+      Palmer: Nine Lessons)                 → flag
+    9 May Translation of St Nicholas, "Cum regimine chori" (no lesson
+      count)                                → middle, by analogy with
+      Three Lessons with Rulers             → flag
+    27 Mar Resurrectio Domini, "Festum principale, iii lectiones"
+                                            → major (Palmer omits) → flag
+
+# Questions
+1. Bases: feasts common to all three; common to each pair; unique to each.
+2. Each derivation: additions, deletions, moves, rank changes (parent -> child).
+3. Each derivation: what principle explains the additions and deletions?

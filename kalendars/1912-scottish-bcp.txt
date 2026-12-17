@@ -1,0 +1,148 @@
+Kalendar: The Scottish Book of Common Prayer (1912)
+Sources: https://archive.org/details/thebookofcommo00unknuoft (page scans of the 1912 Edinburgh/Cambridge University Press edition, Kalendar pp. xxvi-xlviii, read from the page images; also its OCR text https://archive.org/download/thebookofcommo00unknuoft/thebookofcommo00unknuoft_djvu.txt); http://justus.anglican.org/resources/bcp/Scotland/BCP_1912.htm and http://justus.anglican.org/resources/bcp/Scotland/Readings_1912.htm (1912 proper Collects for the asterisked days)
+Ranks: Red-letter — Feast printed in italic in the Kalendar and listed in the book's "Table of all the Feasts that are to be observed"; has proper Collect, Epistle and Gospel (the book prints no red; italic stands in for red)
+       Scottish proper — printed in italic with an asterisk; per the Kalendar's heading, "Days marked with an asterisk * are those for which proper Collects, Epistles, and Gospels are canonically sanctioned in the Scottish Church" (marginal-line additions of 1912)
+       Black-letter — commemoration printed in roman type, with no proper service
+       Fast — day marked "Fast" in the Kalendar (Even or Vigil before a Feast, per the book's Table of Vigils, Fasts, and Days of Abstinence)
+
+JANUARY
+01  The Circumcision of our Lord  [Red-letter]
+06  The Epiphany of our Lord  [Red-letter]
+08  Lucian, Priest and Martyr  [Black-letter]
+13  Hilary, Bishop and Confessor  [Black-letter]
+13  Kentigern or Mungo, Bishop of Glasgow  [Scottish proper]
+18  Prisca, Roman Virgin and Martyr  [Black-letter]
+20  Fabian, Bishop of Rome and Martyr  [Black-letter]
+21  Agnes, Roman Virgin and Martyr  [Black-letter]
+22  Vincent, Spanish Deacon and Martyr  [Black-letter]
+25  The Conversion of Saint Paul  [Red-letter]
+
+FEBRUARY
+01  Fast  [Fast]
+02  The Purification of Mary the Blessed Virgin  [Red-letter]
+03  Blasius, an Armenian Bishop and Martyr  [Black-letter]
+05  Agatha, a Sicilian Virgin and Martyr  [Black-letter]
+14  Valentine, Bishop and Martyr  [Black-letter]
+23  Fast  [Fast]
+24  Matthias, Apostle and Martyr  [Red-letter]
+
+MARCH
+01  David, Archbishop of Menevia  [Black-letter]
+02  Cedde, or Chad, Bishop of Lichfield  [Black-letter]
+07  Perpetua, Mauritanian Martyr  [Black-letter]
+12  Gregory the Great, Bishop of Rome, and Confessor  [Black-letter]
+17  Patrick, Bishop  [Scottish proper]
+18  Edward, King of the West Saxons  [Black-letter]
+21  Benedict, Abbot  [Black-letter]
+24  Fast  [Fast]
+25  The Annunciation of Mary  [Red-letter]
+
+APRIL
+03  Richard, Bishop of Chichester  [Black-letter]
+04  Ambrose, Bishop of Milan  [Black-letter]
+19  Alphege, Archbishop of Canterbury  [Black-letter]
+23  Saint George, Martyr  [Black-letter]
+25  Saint Mark, Evangelist and Martyr  [Red-letter]
+
+MAY
+01  Saint Philip and Saint James, Apostles and Martyrs  [Red-letter]
+03  Invention of the Cross  [Black-letter]
+06  Saint John, Evangelist, before the Latin Gate  [Black-letter]
+19  Dunstan, Archbishop of Canterbury  [Black-letter]
+26  Augustine, the first Archbishop of Canterbury  [Black-letter]
+27  Venerable Bede, Presbyter  [Black-letter]
+
+JUNE
+01  Nicomede, Roman Presbyter and Martyr  [Black-letter]
+05  Boniface, Bishop of Mentz, and Martyr  [Black-letter]
+09  Columba, Abbot of Iona  [Scottish proper]
+11  Saint Barnabas, Apostle and Martyr  [Red-letter]
+17  Saint Alban, Martyr  [Black-letter]
+20  Translation of Edward, King of the West Saxons  [Black-letter]
+23  Fast  [Fast]
+24  The Nativity of Saint John Baptist  [Red-letter]
+28  Fast  [Fast]
+29  Saint Peter, Apostle and Martyr  [Red-letter]
+
+JULY
+02  Visitation of the Blessed Virgin Mary  [Black-letter]
+04  Translation of Saint Martin, Bishop and Confessor  [Black-letter]
+15  Swithun, Bishop of Winchester, Translation  [Black-letter]
+20  Margaret, Virgin and Martyr at Antioch  [Black-letter]
+22  Saint Mary Magdalen  [Black-letter]
+24  Fast  [Fast]
+25  Saint James, Apostle and Martyr  [Red-letter]
+26  Saint Anne, Mother to the Blessed Virgin Mary  [Black-letter]
+
+AUGUST
+01  Lammas Day  [Black-letter]
+06  The Transfiguration of our Lord  [Scottish proper]
+07  Name of Jesus  [Black-letter]
+10  Saint Laurence, Archdeacon of Rome, and Martyr  [Black-letter]
+23  Fast  [Fast]
+24  Saint Bartholomew, Apostle and Martyr  [Red-letter]
+28  Saint Augustine, Bishop of Hippo, Confessor, Doctor  [Black-letter]
+29  Beheading of Saint John Baptist  [Black-letter]
+
+SEPTEMBER
+01  Giles, Abbot and Confessor  [Black-letter]
+07  Enurchus (Evurtius), Bishop of Orleans  [Black-letter]
+08  Nativity of the Blessed Virgin Mary  [Black-letter]
+14  Holy Cross Day  [Black-letter]
+16  Ninian, Bishop of Candida Casa  [Scottish proper]
+17  Lambert, Bishop and Martyr  [Black-letter]
+20  Fast  [Fast]
+21  Saint Matthew, Apostle, Evangelist, and Martyr  [Red-letter]
+26  Saint Cyprian, Archbishop of Carthage, and Martyr  [Black-letter]
+29  Saint Michael and all Angels  [Red-letter]
+30  Saint Jerome, Presbyter, Confessor, and Doctor  [Black-letter]
+
+OCTOBER
+01  Remigius, Bishop of Rheims  [Black-letter]
+06  Faith, Virgin and Martyr  [Black-letter]
+09  Saint Denys, Areopagite, Bishop and Martyr  [Black-letter]
+13  Translation of King Edward Confessor  [Black-letter]
+17  Etheldreda, Virgin  [Black-letter]
+18  Saint Luke, Evangelist  [Red-letter]
+25  Crispin, Martyr  [Black-letter]
+27  Fast  [Fast]
+28  Saint Simon and Saint Jude, Apostles and Martyrs  [Red-letter]
+31  Fast  [Fast]
+
+NOVEMBER
+01  All Saints' Day  [Red-letter]
+06  Leonard, Confessor  [Black-letter]
+11  Saint Martin, Bishop and Confessor  [Black-letter]
+13  Britius, Bishop  [Black-letter]
+15  Machutus, Bishop  [Black-letter]
+16  Margaret, Queen of Scotland  [Scottish proper]
+17  Hugh, Bishop of Lincoln  [Black-letter]
+20  Edmund, King and Martyr  [Black-letter]
+22  Cecilia, Virgin and Martyr  [Black-letter]
+23  Saint Clement I., Bishop of Rome, and Martyr  [Black-letter]
+25  Catherine, Virgin and Martyr  [Black-letter]
+29  Fast  [Fast]
+30  Saint Andrew, Apostle and Martyr  [Red-letter]
+
+DECEMBER
+06  Nicolas, Bishop of Myra in Lycia  [Black-letter]
+08  Conception of the Blessed Virgin Mary  [Black-letter]
+13  Lucy, Virgin and Martyr  [Black-letter]
+16  O Sapientia  [Black-letter]
+20  Fast  [Fast]
+21  Saint Thomas, Apostle and Martyr  [Red-letter]
+24  Fast  [Fast]
+25  Christmas-day  [Red-letter]
+26  Saint Stephen, the first Martyr  [Red-letter]
+27  Saint John, Apostle and Evangelist  [Red-letter]
+28  Innocents'-day  [Red-letter]
+31  Silvester, Bishop of Rome  [Black-letter]
+
+Notes:
+- Every entry was read directly from the page images of the 1912 book on archive.org (item thebookofcommo00unknuoft, "Approved, on behalf of the College of Bishops ... W: Brechin: Primus, November, 1912"). The OCR text of the same scan was used as a check. Wording, spelling and punctuation follow the book (e.g. "Cedde, or Chad", "Mentz", "Laurence", "Nicolas", "Saint Clement I."). The leading "The" on some red-letter feasts (Circumcision, Epiphany, Conversion, Purification, Annunciation, Nativity of Saint John Baptist, Transfiguration) is added here; the Kalendar prints e.g. "Circumcision of our Lord".
+- The scan shows no red ink. The Kalendar sets the principal feasts in italic and the black-letter days in roman type. The italic days match the book's "Table of all the Feasts that are to be observed in the Church of England throughout the Year" exactly, so they are labelled Red-letter here.
+- Asterisk category: the running heading on the Kalendar pages reads "Days marked with an asterisk * are those for which proper Collects, Epistles, and Gospels are canonically sanctioned in the Scottish Church." Six days carry the asterisk, all in italic: Kentigern (13 January), Patrick (17 March), Columba (9 June), Transfiguration (6 August), Ninian (16 September) and Margaret, Queen of Scotland (16 November). Their 1912 Collects, Epistles and Gospels are in the book, and in the justus.anglican.org transcription Readings_1912.htm. They also appear in the book's "Additional Proper Lessons" table. They are not added to the 1662 "Table of all the Feasts", which the 1912 book reprints unchanged.
+- The 1912 Kalendar has only these five Scottish/Celtic saints (Kentigern, Patrick, Columba, Ninian, Margaret). Palladius, Serf, Adamnan, Bride, Kessog, Maelrubha, David of Scotland and the other Scottish saints are not in the 1912 Kalendar. They first appear in the 1929 Scottish Prayer Book (compare http://justus.anglican.org/resources/bcp/Scotland/Scot_Kalendar.htm, which is the 1929 Kalendar). Apart from the six asterisked days, the 1912 Kalendar is the 1662 English Kalendar.
+- "Fast" entries are printed in the Kalendar with no name; they are the Evens or Vigils of the feasts named in the book's Table of Vigils, Fasts, and Days of Abstinence. 1 February is printed as Fast; it is the vigil of the Purification.
+- Not listed here: the "Solemn Day for which a particular Service is appointed" (6 May, the Accession of King George V). It is named in the Tables but not printed in the Kalendar. Moveable feasts and Ember Days are also left out.
+- The 1912 book appears not to be transcribed as a Kalendar on justus.anglican.org: its 1912 contents page links the Kalendar only to the archive.org scan. That is why the archive.org scan is the primary source here.

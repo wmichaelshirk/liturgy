@@ -1,0 +1,218 @@
+Kalendar: The Dominican Rite according to Humbert of Romans (c. 1256)
+Sources: F. M. Guerrini (ed.), Ordinarium juxta ritum sacri Ordinis Fratrum Praedicatorum (Rome, 1921), appendix "Calendarium vetus juxta prototypum, ex libro cui titulus 'Collectarium'", pp. 255-266 (Latin text) -- https://media.musicasacra.com/dominican/Texts/ordinarium-humbert-1256.pdf ; William R. Bonniwell, A History of the Dominican Liturgy 1215-1945, 2nd ed. (New York, 1945), ch. X "The Dominican Calendar", pp. 98-117 (English translation of Humbert's calendar with ranks) -- https://media.musicasacra.com/dominican/bh.pdf
+Ranks: Totum duplex — highest rank (source abbrev. "totum dupl."); principal feasts of the Lord, the BVM, All Saints, St Dominic, St Augustine, St Peter Martyr, Christmas week
+       Duplex — second rank ("dupl.")
+       Semiduplex — third rank ("semid.", "semidupl."); chiefly Apostles and Evangelists (Responsory at 1st Vespers)
+       Simplex — simple feast ("simpl."); Bonniwell: all octave days were rated simplex. Basically, a "Feast of 9 lessons without a responsory"
+       III lectiones — feast of three lessons ("iii lect.")
+       Memoria — commemoration only ("mem.")
+       Vigilia — vigil of the following day's feast (printed "Vigilia", no rank)
+       no rank given — entry appears in the kalendar without any rank (octave days within Christmastide, anniversaries of the dead, All Souls)
+
+JANUARY
+01  Circumcisio domini (Circumcision of the Lord)  [Duplex]
+02  Octava sancti Stephani (Octave of St Stephen)  [no rank given]
+03  Octava sancti Johannis (Octave of St John)  [no rank given]
+04  Octava sanctorum Innocentum (Octave of the Holy Innocents)  [no rank given]
+06  Epiphania domini (Epiphany of the Lord)  [Totum duplex]
+10  Pauli heremite (Paul the Hermit)  [Memoria]
+13  Octava Epiphanie (Octave of the Epiphany)  [Simplex]
+13  Hilarii et Remigii episcoporum (Hilary and Remigius, bishops)  [Memoria]
+14  Felicis presbyteri et confessoris (Felix, priest and confessor)  [III lectiones]
+15  Mauri abbatis (Maurus, abbot)  [III lectiones]
+16  Marcelli pape et martyris (Marcellus, pope and martyr)  [III lectiones]
+17  Antonii abbatis (Anthony, abbot)  [III lectiones]
+18  Prisce virginis et martyris (Prisca, virgin and martyr)  [III lectiones]
+20  Fabiani et Sebastiani martyrum (Fabian and Sebastian, martyrs)  [Simplex]
+21  Agnetis virginis et martyris (Agnes, virgin and martyr)  [Simplex]
+22  Vincentii martyris (Vincent, martyr)  [Semiduplex]
+23  Emerentiane virginis et martyris (Emerentiana, virgin and martyr)  [Memoria]
+25  Conversio sancti Pauli (Conversion of St Paul)  [Semiduplex]
+27  Juliani episcopi et confessoris (Julian, bishop and confessor)  [Memoria]
+28  Agnetis secundo (St Agnes "for the second time")  [III lectiones]
+
+FEBRUARY
+01  Ignatii episcopi et martyris (Ignatius, bishop and martyr)  [Memoria]
+02  Purificatio sancte Marie virginis (Purification of the Virgin St Mary)  [Totum duplex]
+03  Blasii episcopi et martyris (Blaise, bishop and martyr)  [III lectiones]
+04  Anniversarium patrum et matrum (Anniversary of the fathers and mothers [of the friars])  [no rank given]
+05  Agathe virginis et martyris (Agatha, virgin and martyr)  [Simplex]
+06  Vedasti et Amandi episcoporum (Vaast and Amand, bishops)  [Memoria]
+10  Scholastice virginis (Scholastica, virgin)  [Memoria]
+14  Valentini martyris (Valentine, martyr)  [III lectiones]
+22  Cathedra sancti Petri (Chair of St Peter)  [Simplex]
+24  Mathie apostoli (Matthias, apostle)  [Semiduplex]
+
+MARCH
+01  Albini episcopi et confessoris (Albinus, bishop and confessor)  [Memoria]
+12  Gregorii pape et confessoris (Gregory, pope and confessor)  [Simplex]
+21  Benedicti abbatis (Benedict, abbot)  [Simplex]
+25  Annunciatio dominica (Annunciation of the Lord)  [Totum duplex]
+
+APRIL
+04  Ambrosii episcopi et confessoris (Ambrose, bishop and confessor)  [Simplex]
+14  Tyburtii, Valeriani et Maximi martyrum (Tiburtius, Valerian and Maximus, martyrs)  [III lectiones]
+23  Georgii martyris (George, martyr)  [Simplex]
+25  Marci evangeliste (Mark, evangelist)  [Semiduplex]
+28  Vitalis martyris (Vitalis, martyr)  [III lectiones]
+29  Beati Petri martyris de ordine Praedicatorum (Blessed Peter Martyr of the Order of Preachers)  [Totum duplex]
+
+MAY
+01  Philippi et Iacobi apostolorum (Philip and James, apostles)  [Semiduplex]
+03  Inventio sancte Crucis (Finding of the Holy Cross)  [Semiduplex]
+03  Alexandri, Eventii et Theodoli martyrum (Alexander, Eventius and Theodulus, martyrs)  [Memoria]
+04  Festum Corone Domini (Feast of the Crown [of Thorns] of the Lord)  [Simplex]
+06  Johannis ante portam Latinam (John before the Latin Gate)  [Semiduplex]
+10  Gordiani et Epimachi martyrum (Gordian and Epimachus, martyrs)  [III lectiones]
+12  Nerei, Achillei et Pancratii martyrum (Nereus, Achilleus and Pancras, martyrs)  [III lectiones]
+19  Potentiane virginis (Potentiana [Pudentiana], virgin)  [Memoria]
+23  Translatio beati Dominici (Translation of Blessed Dominic)  [Totum duplex]
+25  Urbani pape et martyris (Urban, pope and martyr)  [III lectiones]
+31  Petronille virginis (Petronilla, virgin)  [Memoria]
+
+JUNE
+02  Marcellini et Petri martyrum (Marcellinus and Peter, martyrs)  [III lectiones]
+08  Medardi episcopi et confessoris (Medard, bishop and confessor)  [Memoria]
+09  Primi et Feliciani martyrum (Primus and Felician, martyrs)  [III lectiones]
+11  Barnabe apostoli (Barnabas, apostle)  [Semiduplex]
+12  Basilidis, Cyrini, Naboris et Nazarii martyrum (Basilides, Cyrinus, Nabor and Nazarius, martyrs)  [III lectiones]
+15  Viti et Modesti martyrum (Vitus and Modestus, martyrs)  [Memoria]
+16  Quirici et Julitte martyrum (Quiricus and Julitta, martyrs)  [Memoria]
+18  Marci et Marcelliani martyrum (Mark and Marcellian, martyrs)  [III lectiones]
+19  Gervasii et Prothasii martyrum (Gervase and Protase, martyrs)  [Simplex]
+23  Vigilia (Vigil of Nativity of St John the Baptist)  [Vigilia]
+24  Nativitas sancti Johannis Baptiste (Nativity of St John the Baptist)  [Duplex]
+26  Johannis et Pauli martyrum (John and Paul, martyrs)  [Simplex]
+28  Leonis pape et confessoris (Leo, pope and confessor)  [Memoria]
+28  Vigilia (Vigil of SS Peter and Paul)  [Vigilia]
+29  Apostolorum Petri et Pauli (Apostles Peter and Paul)  [Duplex]
+30  Commemoratio sancti Pauli (Commemoration of St Paul)  [Semiduplex]
+
+JULY
+01  Octava sancti Johannis Baptiste (Octave of St John the Baptist)  [Simplex]
+02  Processi et Martiniani martyrum (Processus and Martinian, martyrs)  [Memoria]
+06  Octava apostolorum Petri et Pauli (Octave of the Apostles Peter and Paul)  [Simplex]
+10  Septem fratrum (The Seven Brothers)  [III lectiones]
+20  Margarete virginis et martyris (Margaret, virgin and martyr)  [Simplex]
+21  Praxedis virginis (Praxedes, virgin)  [III lectiones]
+22  Marie Magdalene (Mary Magdalene)  [Semiduplex]
+23  Apollinaris episcopi et martyris (Apollinaris, bishop and martyr)  [III lectiones]
+24  Christine virginis et martyris (Christina, virgin and martyr)  [Memoria]
+25  Iacobi apostoli (James, apostle)  [Semiduplex]
+25  Cristofori et Cucufatis martyrum (Christopher and Cucufas, martyrs)  [Memoria]
+28  Nazarii, Celsi et Pantaleonis martyrum (Nazarius, Celsus and Pantaleon, martyrs)  [III lectiones]
+29  Felicis, Simplicii, Faustini et Beatricis martyrum (Felix, Simplicius, Faustinus and Beatrice, martyrs)  [III lectiones]
+30  Abdon et Sennen martyrum (Abdon and Sennen, martyrs)  [III lectiones]
+31  Germani episcopi et confessoris (Germanus [of Auxerre], bishop and confessor)  [III lectiones]
+
+AUGUST
+01  Ad vincula sancti Petri (St Peter's Chains)  [Simplex]
+01  Sanctorum Machabeorum martyrum (Holy Maccabees, martyrs)  [Memoria]
+02  Stephani pape et martyris (Stephen, pope and martyr)  [III lectiones]
+03  Inventio sancti Stephani (Finding of the body of St Stephen)  [Simplex]
+05  Beati Dominici confessoris (Blessed Dominic, confessor)  [Totum duplex]
+06  Sixti pape, Felicissimi et Agapiti martyrum (Pope Sixtus, Felicissimus and Agapitus, martyrs)  [Memoria]
+07  Donati episcopi et martyris (Donatus, bishop and martyr)  [Memoria]
+08  Cyriaci sociorumque eius martyrum (Cyriacus and his companions, martyrs)  [Memoria]
+09  Vigilia (Vigil of St Lawrence)  [Vigilia]
+10  Laurentii martyris (Lawrence, martyr)  [Semiduplex]
+11  Tiburtii martyris (Tiburtius, martyr)  [Memoria]
+12  Octava sancti Dominici (Octave of St Dominic)  [Simplex]
+13  Hippolyti sociorumque eius (Hippolytus and his companions)  [Simplex]
+14  Eusebii presbyteri et confessoris (Eusebius, priest and confessor)  [Memoria]
+14  Vigilia (Vigil of the Assumption)  [Vigilia]
+15  Assumptio beate Marie virginis (Assumption of the Blessed Virgin Mary)  [Totum duplex]
+17  Octava sancti Laurentii (Octave of St Lawrence)  [Simplex]
+18  Agapiti martyris (Agapitus, martyr)  [Memoria]
+20  Bernardi abbatis (Bernard, abbot)  [Simplex]
+22  Octava sancte Marie (Octave of St Mary [the Assumption])  [Simplex]
+22  Timothei et Symphoriani martyrum (Timothy and Symphorian, martyrs)  [Memoria]
+24  Bartholomei apostoli (Bartholomew, apostle)  [Semiduplex]
+27  Rufi martyris (Rufus, martyr)  [Memoria]
+28  Augustini episcopi et confessoris (Augustine, bishop and confessor)  [Totum duplex]
+29  Decollatio sancti Johannis Baptiste (Beheading of St John the Baptist)  [Simplex]
+29  Sabine martyris (Sabina, martyr)  [Memoria]
+30  Felicis et Adaucti martyrum (Felix and Adauctus, martyrs)  [Memoria]
+
+SEPTEMBER
+01  Egidii abbatis (Giles, abbot)  [Memoria]
+04  Octava sancti Augustini (Octave of St Augustine)  [Simplex]
+04  Marcelli martyris (Marcellus, martyr)  [Memoria]
+05  Anniversarium familiarium et benefactorum ordinis nostri (Anniversary of the familiares and benefactors of our Order)  [no rank given]
+08  Nativitas sancte Marie virginis (Nativity of the Virgin St Mary)  [Totum duplex]
+09  Gorgonii martyris (Gorgonius, martyr)  [Memoria]
+11  Prothi et Iacinthi martyrum (Protus and Hyacinth, martyrs)  [Memoria]
+14  Exaltatio sancte Crucis (Exaltation of the Holy Cross)  [Semiduplex]
+14  Cornelii et Cipriani martyrum (Cornelius and Cyprian, martyrs)  [Memoria]
+15  Octava sancte Marie (Octave of St Mary [the Nativity])  [Simplex]
+15  Nicomedis martyris (Nicomedes, martyr)  [Memoria]
+16  Eufemie virginis et martyris (Euphemia, virgin and martyr)  [III lectiones]
+17  Lamberti episcopi et martyris (Lambert, bishop and martyr)  [Memoria]
+20  Vigilia (Vigil of St Matthew)  [Vigilia]
+21  Mathei apostoli et evangeliste (Matthew, apostle and evangelist)  [Semiduplex]
+22  Mauritii sociorumque eius martyrum (Maurice and his companions, martyrs)  [Simplex]
+27  Cosme et Damiani martyrum (Cosmas and Damian, martyrs)  [Simplex]
+29  Michaelis archangeli (Michael the Archangel)  [Duplex]
+30  Iheronimi presbyteri et confessoris (Jerome, priest and confessor)  [Simplex]
+
+OCTOBER
+01  Remigii episcopi et confessoris (Remigius, bishop and confessor)  [III lectiones]
+02  Leodegarii episcopi et martyris (Leodegar, bishop and martyr)  [Memoria]
+04  Francisci confessoris (Francis, confessor)  [Simplex]
+07  Marci pape et confessoris (Mark, pope and confessor)  [III lectiones]
+07  Sergii et Bacchi, Marcelli et Apuleii martyrum (Sergius and Bacchus, Marcellus and Apuleius, martyrs)  [Memoria]
+09  Dionisii sociorumque eius martyrum (Denis and his companions, martyrs)  [Simplex]
+10  Anniversarium omnium fratrum ordinis nostri (Anniversary of all the brethren of our Order)  [no rank given]
+14  Calixti pape et martyris (Callistus, pope and martyr)  [Memoria]
+18  Luce evangeliste (Luke, evangelist)  [Semiduplex]
+21  Undecim milium virginum et martyrum (Eleven Thousand Virgins and Martyrs)  [Memoria]
+25  Crispini et Crispiniani martyrum (Crispin and Crispinian, martyrs)  [Memoria]
+27  Vigilia (Vigil of SS Simon and Jude)  [Vigilia]
+28  Symonis et Iude apostolorum (Simon and Jude, apostles)  [Semiduplex]
+31  Quintini martyris (Quentin, martyr)  [Memoria]
+31  Vigilia (Vigil of All Saints)  [Vigilia]
+
+NOVEMBER
+01  Festivitas omnium sanctorum (Festivity of All Saints)  [Totum duplex]
+02  Commemoratio omnium fidelium defunctorum (Commemoration of all the Faithful Departed)  [no rank given]
+08  Quatuor coronatorum martyrum (The Four Crowned Martyrs)  [III lectiones]
+09  Theodori martyris (Theodore, martyr)  [III lectiones]
+11  Martini episcopi et confessoris (Martin, bishop and confessor)  [Semiduplex]
+11  Menne martyris (Mennas, martyr)  [Memoria]
+13  Britii episcopi et confessoris (Brice, bishop and confessor)  [Memoria]
+18  Octava sancti Martini (Octave of St Martin)  [Simplex]
+19  Sancte Elysabeth (St Elizabeth [of Hungary])  [Memoria]
+22  Cecilie virginis et martyris (Cecilia, virgin and martyr)  [Simplex]
+23  Clementis pape et martyris (Clement, pope and martyr)  [Simplex]
+24  Crisogoni martyris (Chrysogonus, martyr)  [Memoria]
+25  Katherine virginis et martyris (Catherine, virgin and martyr)  [Semiduplex]
+27  Vitalis et Agricole martyrum (Vitalis and Agricola, martyrs)  [Memoria]
+29  Saturnini martyris (Saturninus, martyr)  [Memoria]
+29  Vigilia (Vigil of St Andrew)  [Vigilia]
+30  Andree apostoli (Andrew, apostle)  [Semiduplex]
+
+DECEMBER
+06  Nicholai episcopi (Nicholas, bishop)  [Semiduplex]
+07  Octava sancti Andree (Octave of St Andrew)  [Memoria]
+11  Damasi pape et confessoris (Damasus, pope and confessor)  [Memoria]
+13  Lucie virginis et martyris (Lucy, virgin and martyr)  [Simplex]
+21  Thome apostoli (Thomas, apostle)  [Semiduplex]
+24  Vigilia (Vigil of Christmas)  [Vigilia]
+25  Nativitas domini nostri Ihesu Christi (Nativity of our Lord Jesus Christ)  [Totum duplex]
+26  Stephani prothomartyris (Stephen the Protomartyr)  [Totum duplex]
+27  Johannis apostoli et evangeliste (John, apostle and evangelist)  [Totum duplex]
+28  Sanctorum Innocentium (Holy Innocents)  [Simplex]
+29  Thome episcopi et martyris (Thomas [Becket], bishop and martyr)  [Simplex]
+31  Silvestri pape et confessoris (Sylvester, pope and confessor)  [Simplex]
+
+Notes:
+- Both sources reproduce the same witness: the kalendar of Humbert's prototype codex (Guerrini prints it from the "Collectarium" section of the prototype; Bonniwell translates it into English, saying he adhered closely to the original). They are therefore not fully independent, but they agree entry-for-entry and rank-for-rank. Latin names and ranks are taken from Guerrini's printed text (read from OCR checked against the page images); dates and readings were cross-checked against Bonniwell's day-by-day English table.
+- Latin spellings are kept as printed (medieval forms: Mathie, Iheronimi, Britii, Elysabeth, Crisogoni, etc.); "sancti/sancte" capitalisation of proper names has been normalised. English glosses follow Bonniwell; bracketed words in the glosses are explanatory additions.
+- Ranks are given in the source in abbreviated form (totum dupl., dupl., semid./semidupl., simpl., iii lect., mem.); they are written out here. Bonniwell (ch. XI, footnote on first Vespers) states that the friars had five classes of feast (Three Lessons, Simplex, Semiduplex, Duplex, Totum duplex) apart from a commemoration.
+- Note that Circumcision (1 Jan) is only Duplex, Christmas, St Stephen and St John are all Totum duplex, while Holy Innocents is only Simplex — this is as printed in both sources.
+- The octave days of St Stephen, St John and the Holy Innocents (2-4 Jan) carry no rank in the kalendar. Bonniwell states (p. 116) that "all octaves were rated as simplex feasts", so these may in practice have been Simplex, but the kalendar itself gives no rank. The Octave of St Andrew (7 Dec) is explicitly only Memoria.
+- Unranked non-feast entries are included because they are fixed-date kalendar entries: Anniversarium patrum et matrum (4 Feb), Anniversarium familiarium et benefactorum (5 Sep), Anniversarium omnium fratrum (10 Oct), and All Souls (2 Nov).
+- Translatio beati Dominici is at "x kal. iunii" = 23 May in the prototype (both sources agree); elsewhere Bonniwell describes another early Dominican missal (later adapted for Paris use) whose calendar puts the Translation on 24 May as Duplex.
+- Vigils marked "Vigilia" in the kalendar are listed as entries with the rank [Vigilia]; the kalendar prints only "Vigilia", and the feast named in the gloss is the following day's. Bonniwell adds "[Vigil]" on 5 Jan in square brackets as his own supplement; it is not printed in Guerrini's Latin text and is not listed.
+- Peter Martyr (canonized 1253), Elizabeth of Hungary (canonized 1235), Francis and Bernard are genuinely part of Humbert's kalendar. Later additions (e.g. Thomas Aquinas, Vincent Ferrer, Louis IX, Corpus Christi, Catherine of Siena) are absent, as are the later rank changes enacted by general chapters after 1256 (described later in Bonniwell).
+- Non-liturgical computistical notes in the kalendar (embolismi, claves, Sol in ..., "Hore noctis/diei", dies caniculares) are omitted.

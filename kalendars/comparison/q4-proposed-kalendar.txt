@@ -1,0 +1,328 @@
+Kalendar: A Proposed Kalendar — the 1662 Kalendar enlarged from the consensus of 1928, 1929, 1954, the Anglican Breviary (SK) and Palmer's additions to Sarum
+Sources: 1662-bcp.txt (base); 1928-proposed-bcp.txt; 1929-scottish-bcp.txt; 1954-south-african-bcp.txt; anglican-breviary-sk.txt; sarum-palmer.txt (its additions to Sarum only, per comparison/q2-sarum-palmer.txt); concordance/concordance.tsv
+Ranks: Red-letter — as 1662 (Holy-day with proper Collect, Epistle and Gospel); unchanged from 1662
+       Black-letter — as 1662; also every added feast
+       Commemoration — Anglican worthies (after the 1954 Table VI commemorations)
+       Fast — as 1662, on the Evens of the red-letter days
+Provenance: each entry ends with {sources}: 1662 = kept from 1662;
+       28 / 29 / 54 / SK = found in 1928 / 1929 / 1954 / AB-SK;
+       P = one of Palmer's additions to Sarum (days Palmer kept from Sarum
+       do not count, as Sarum is already behind 1662);
+       "moved", "renamed", "enlarged" = changed from 1662 (see Notes)
+
+JANUARY
+01  The Circumcision of our Lord  [Red-letter]  {1662; 28 29 54 SK}
+06  The Epiphany of our Lord  [Red-letter]  {1662; 28 29 54 SK}
+08  Lucian, Priest and Martyr  [Black-letter]  {1662}
+10  William Laud, Archbishop of Canterbury, 1645  [Commemoration]  {54}
+13  Hilary, Bishop and Confessor  [Black-letter]  {1662; 28 29 54; SK on 14th}
+17  Antony, Abbot  [Black-letter]  {28 29 54 SK P}
+18  Prisca, Roman Virgin and Martyr  [Black-letter]  {1662}
+20  Fabian, Bishop of Rome, and Sebastian, Martyrs  [Black-letter]  {1662 enlarged; 54 SK}
+21  Agnes, Roman Virgin and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+22  Vincent, Spanish Deacon and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+24  Timothy, Bishop and Martyr  [Black-letter]  {29 54 SK P}
+25  The Conversion of St. Paul  [Red-letter]  {1662; 28 29 54 SK}
+26  Polycarp, Bishop of Smyrna and Martyr  [Black-letter]  {28 29 54 SK P}
+27  John Chrysostom, Bishop of Constantinople and Doctor  [Black-letter]  {28 29 54 SK P}
+29  Francis de Sales, Bishop of Geneva and Doctor  [Black-letter]  {SK P}
+30  Charles, King and Martyr, 1649  [Black-letter]  {1662 renamed; 29}
+
+FEBRUARY
+01  Fast  [Fast]  {1662}
+02  Purification of Mary the Blessed Virgin  [Red-letter]  {1662; 28 29 54 SK}
+03  Blasius, Bishop and Martyr  [Black-letter]  {1662; SK}
+03  Ansgar, Archbishop of Hamburg, Apostle of the North  [Black-letter]  {28 54 SK}
+05  Agatha, a Sicilian Virgin and Martyr  [Black-letter]  {1662; 54 SK}
+06  Titus, Bishop  [Black-letter]  {29 SK; 54 on 4 Jan}
+09  Cyril, Patriarch of Alexandria and Doctor  [Black-letter]  {SK; Eastern Doctor}
+14  Valentine, Bishop and Martyr  [Black-letter]  {1662; 54}
+23  Fast  [Fast]  {1662; SK P}
+24  St. Matthias, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+27  George Herbert, Priest, 1633  [Commemoration]  {54}
+
+MARCH
+01  David, Archbishop of Menevia  [Black-letter]  {1662; 28 29 54 SK}
+07  Perpetua, Mauritanian Martyr  [Black-letter]  {1662; 28 29 54; SK on 6th}
+08  Thomas Aquinas, Priest and Doctor  [Black-letter]  {29 54; SK P on 7th}
+09  The Forty Martyrs of Sebaste  [Black-letter]  {P; SK on 10th}
+12  Gregory the Great, Bishop of Rome and Confessor  [Black-letter]  {1662; 28 29 54 SK}
+17  Patrick, Bishop, Apostle of Ireland  [Black-letter]  {28 29 54 SK P}
+18  Cyril, Bishop of Jerusalem and Doctor  [Black-letter]  {29 54 SK P}
+19  Joseph, Spouse of the Blessed Virgin Mary  [Black-letter]  {29 54 SK P}
+19  Thomas Ken, Bishop of Bath and Wells, 1711  [Commemoration]  {54}
+20  Cuthbert, Bishop of Lindisfarne  [Black-letter]  {28 29 54 SK}
+21  Benedict, Abbot  [Black-letter]  {1662; 28 29 54 SK}
+24  Fast  [Fast]  {1662}
+25  Annunciation of the Blessed Virgin Mary  [Red-letter]  {1662; 28 29 54 SK}
+27  John of Damascus, Priest and Doctor  [Black-letter]  {SK; P on 4 Dec}
+29  John Keble, Priest, 1866  [Commemoration]  {54}
+
+APRIL
+04  St. Ambrose, Bishop of Milan  [Black-letter]  {1662; 28 29 54; SK on 7 Dec}
+04  Isidore, Bishop of Seville and Doctor  [Black-letter]  {SK; Doctor}
+06  William Law, Priest, 1761  [Commemoration]  {54}
+11  Leo the Great, Bishop of Rome and Doctor  [Black-letter]  {28 29 54 SK P}
+11  George Augustus Selwyn, Bishop, 1878  [Commemoration]  {54}
+14  Justin, Martyr  [Black-letter]  {54 SK; 29 on 13th}
+21  Anselm, Archbishop of Canterbury and Doctor  [Black-letter]  {28 29 54 SK P}
+23  St. George, Martyr  [Black-letter]  {1662; 28 29 54 SK}
+25  St. Mark, Evangelist and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+30  Catherine of Siena, Virgin  [Black-letter]  {28 29 54 SK P}
+
+MAY
+01  St. Philip and St. James, Apostles and Martyrs  [Red-letter]  {1662; 28 29 54 SK}
+02  Athanasius, Bishop of Alexandria and Doctor  [Black-letter]  {28 29 54 SK P}
+03  Invention of the Cross  [Black-letter]  {1662; SK}
+04  Monica, Matron  [Black-letter]  {28 29 54 SK P}
+06  St. John Evangelist ante Portam Latinam  [Black-letter]  {1662; 28 29 54 SK}
+09  Gregory of Nazianzus, Bishop and Doctor  [Black-letter]  {29 54 SK P}
+19  Dunstan, Archbishop of Canterbury  [Black-letter]  {1662; 28 29 54 SK}
+26  Augustine, first Archbishop of Canterbury  [Black-letter]  {1662; 28 29 54 SK}
+27  Venerable Bede, Presbyter  [Black-letter]  {1662; 28 29 54 SK P}
+
+JUNE
+01  Nicomede, Roman Priest and Martyr  [Black-letter]  {1662}
+02  The Martyrs of Lyons (Pothinus, Blandina and companions)  [Black-letter]  {54 P}
+05  Boniface, Bishop of Mentz and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+09  Columba, Abbot of Iona  [Black-letter]  {28 29 54 SK P}
+10  Margaret, Queen of Scotland  [Black-letter]  {54 SK P; 29 on 16 Nov}
+11  St. Barnabas, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+13  Anthony of Padua, Priest and Doctor  [Black-letter]  {SK P}
+14  Basil the Great, Bishop of Caesarea and Doctor  [Black-letter]  {28 29 54 SK}
+18  Ephrem the Syrian, Deacon and Doctor  [Black-letter]  {SK; Eastern Doctor}
+22  St. Alban, Martyr  [Black-letter]  {1662 moved from 17th; 28 29 54 SK}
+23  Fast  [Fast]  {1662}
+24  Nativity of St. John Baptist  [Red-letter]  {1662; 28 29 54 SK}
+28  Irenaeus, Bishop of Lyons  [Black-letter]  {28 29 54 SK}
+28  Fast  [Fast]  {1662}
+29  St. Peter and St. Paul, Apostles and Martyrs  [Red-letter]  {1662 enlarged; 28 29 54 SK}
+
+JULY
+02  Visitation of the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
+14  Bonaventure, Bishop and Doctor  [Black-letter]  {SK; Doctor}
+19  Vincent de Paul, Priest  [Black-letter]  {SK P}
+20  Margaret, Virgin and Martyr at Antioch  [Black-letter]  {1662; 28 29 54 SK}
+22  St. Mary Magdalen  [Black-letter]  {1662; 28 29 54 SK}
+24  Fast  [Fast]  {1662}
+25  St. James, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+26  St. Anne, Mother to the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
+29  Martha of Bethany  [Black-letter]  {SK P; 54 on 30th}
+29  Olaf, King of Norway and Martyr  [Black-letter]  {29 P}
+29  William Wilberforce, 1833  [Commemoration]  {54}
+31  Ignatius of Loyola, Priest  [Black-letter]  {SK P}
+
+AUGUST
+01  St. Peter's Chains  [Black-letter]  {54 SK; replaces 1662 Lammas Day}
+04  Dominic, Priest and Friar  [Black-letter]  {54 SK P}
+06  Transfiguration of our Lord  [Black-letter]  {1662; 28 29 54 SK}
+07  Name of Jesus  [Black-letter]  {1662; 28 29 54 SK}
+10  St. Laurence, Archdeacon of Rome and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+12  Clare of Assisi, Virgin  [Black-letter]  {SK P}
+15  The Falling Asleep of the Blessed Virgin Mary  [Black-letter]  {29 54 SK}
+20  Bernard, Abbot of Clairvaux and Doctor  [Black-letter]  {28 29 54 SK P}
+23  Fast  [Fast]  {1662}
+24  St. Bartholomew, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+28  St. Augustine, Bishop of Hippo, Confessor and Doctor  [Black-letter]  {1662; 28 29 54 SK}
+29  Beheading of St. John Baptist  [Black-letter]  {1662; 28 29 54 SK}
+31  Aidan, Bishop of Lindisfarne  [Black-letter]  {28 29 54 SK P}
+
+SEPTEMBER
+01  Giles, Abbot and Confessor  [Black-letter]  {1662; 28 29 54}
+07  Evurtius, Bishop of Orleans  [Black-letter]  {1662 respelled}
+08  Nativity of the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
+13  St. Cyprian, Archbishop of Carthage and Martyr  [Black-letter]  {1662 moved from 26th; 28 29 54; SK on 16th}
+14  Holy Cross Day  [Black-letter]  {1662; 28 29 54 SK}
+17  Lambert, Bishop and Martyr  [Black-letter]  {1662; 54}
+19  Theodore of Tarsus, Archbishop of Canterbury  [Black-letter]  {28 29 54 SK}
+20  John Coleridge Patteson, Bishop and Martyr, 1871  [Commemoration]  {54}
+20  Fast  [Fast]  {1662}
+21  St. Matthew, Apostle and Evangelist  [Red-letter]  {1662; 28 29 54 SK}
+25  Lancelot Andrewes, Bishop of Winchester, 1626  [Commemoration]  {54}
+29  St. Michael and all Angels  [Red-letter]  {1662; 28 29 54 SK}
+30  St. Jerome, Priest, Confessor and Doctor  [Black-letter]  {1662; 28 29 54 SK}
+
+OCTOBER
+01  Remigius, Bishop of Rheims  [Black-letter]  {1662; 28 29 54 SK}
+02  The Holy Guardian Angels  [Black-letter]  {SK P}
+04  Francis of Assisi, Friar  [Black-letter]  {28 29 54 SK P}
+06  Faith, Virgin and Martyr  [Black-letter]  {1662; 28 54 SK}
+06  Bruno, Priest and Hermit  [Black-letter]  {SK P}
+09  St. Denys, Areopagite, Bishop and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+13  Edward the Confessor, King  [Black-letter]  {1662 renamed; 28 29 54 SK}
+15  Teresa of Avila, Virgin  [Black-letter]  {SK P}
+16  Henry Martyn, Priest, 1812  [Commemoration]  {54}
+18  St. Luke, Evangelist  [Red-letter]  {1662; 28 29 54 SK}
+25  Crispin and Crispinian, Martyrs  [Black-letter]  {1662 enlarged; 28 54}
+27  Fast  [Fast]  {1662}
+28  St. Simon and St. Jude, Apostles and Martyrs  [Red-letter]  {1662; 28 29 54 SK}
+31  Fast  [Fast]  {1662}
+
+NOVEMBER
+01  All Saints' Day  [Red-letter]  {1662; 28 29 54 SK}
+02  Commemoration of All Souls  [Black-letter]  {28 29 54 SK}
+06  Leonard, Confessor  [Black-letter]  {1662; 28 29 54}
+07  Willibrord, Archbishop of Utrecht, Apostle of Frisia  [Black-letter]  {54 SK}
+11  St. Martin, Bishop and Confessor  [Black-letter]  {1662; 28 29 54 SK}
+12  Charles Simeon, Priest, 1836  [Commemoration]  {54}
+13  Britius, Bishop  [Black-letter]  {1662}
+15  Machutus, Bishop  [Black-letter]  {1662}
+17  Hugh, Bishop of Lincoln  [Black-letter]  {1662; 29 54 SK; 28 on 16th}
+19  Elizabeth of Hungary, Princess  [Black-letter]  {54 SK P}
+22  Cecilia, Virgin and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+23  St. Clement I, Bishop of Rome and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+24  John of the Cross, Priest and Doctor  [Black-letter]  {SK P}
+25  Catharine, Virgin and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+29  Fast  [Fast]  {1662}
+30  St. Andrew, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+
+DECEMBER
+01  Nicholas Ferrar, Deacon, 1637  [Commemoration]  {54}
+03  Francis Xavier, Priest  [Black-letter]  {SK P}
+04  Clement of Alexandria, Priest and Doctor  [Black-letter]  {28 29 54}
+06  Nicolas, Bishop of Myra in Lycia  [Black-letter]  {1662; 28 29 54 SK}
+08  Conception of the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
+13  Lucy, Virgin and Martyr  [Black-letter]  {1662; 54 SK}
+16  O Sapientia  [Black-letter]  {1662; 28 29 54}
+17  Ignatius, Bishop of Antioch and Martyr  [Black-letter]  {28 29 54; SK P on 1 Feb}
+20  Fast  [Fast]  {1662}
+21  St. Thomas, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+24  Fast  [Fast]  {1662}
+25  Christmas Day  [Red-letter]  {1662; 28 29 54 SK}
+26  St. Stephen, the first Martyr  [Red-letter]  {1662; 28 29 54 SK}
+27  St. John, Apostle and Evangelist  [Red-letter]  {1662; 28 29 54 SK}
+28  Innocents' Day  [Red-letter]  {1662; 28 29 54 SK}
+29  Thomas Becket, Archbishop of Canterbury and Martyr  [Black-letter]  {54 SK}
+31  Silvester, Bishop of Rome  [Black-letter]  {1662; SK}
+
+Notes:
+
+METHOD
+- Sources counted: 1928, 1929, 1954, AB-SK, and Palmer's ADDITIONS to Sarum
+  (the 57 days in comparison/q2-sarum-palmer.txt). Days Palmer kept from
+  Sarum are not counted: the 1662 Kalendar is itself drawn from Sarum, so
+  they would only re-count the base.
+- Base: the 1662 Kalendar (fixed dates only, as in 1662-bcp.txt). Its red-letter
+  days, black-letter days and Fasts are kept with 1662 wording and rank, except
+  for the deletions and corrections listed below.
+- Additions, rule A (consensus): a feast found in at least two of 1928, 1929,
+  1954, AB-SK and Palmer's additions, unless it is of local interest. (1954 derives from 1928, so
+  a 1928+1954 pair is weaker evidence than the count suggests; of the
+  additions, only Crispinian rests on 1928+1954 alone.)
+- Additions, rule B (named categories, one source enough):
+    Eastern Doctors (AB-SK): Cyril of Alexandria, John of Damascus, Ephrem.
+    Doctors of the Church (AB-SK): Francis de Sales, Isidore, Anthony of Padua,
+      Bonaventure, Teresa of Avila (declared 1970), John of the Cross.
+    Anglican worthies (1954 commemorations, Table VI): Laud, Herbert, Ken,
+      Keble, Law, Selwyn, Wilberforce, Patteson, Andrewes, Martyn, Simeon,
+      Ferrar. (Charles, King and Martyr is kept from 1662 instead.)
+- Test for "local interest": an English, Welsh, Scottish or Irish saint is
+  kept only if AB-SK keeps him too. AB-SK is the one kalendar of the four
+  compiled outside England, Scotland and Africa (the Anglican Breviary is
+  American), so its choice shows interest beyond the home country. AB-SK keeps
+  David, Patrick, Cuthbert, Dunstan, Augustine of Canterbury, Bede, Boniface,
+  Columba, Margaret of Scotland, Alban, Aidan, Theodore, Edward the Confessor,
+  Willibrord, Hugh and Thomas Becket; these stay.
+- Palmer's additions bring in nine more feasts under rule A. Each was a
+  single-source candidate before and now has a second witness:
+    with AB-SK: Guardian Angels, Ignatius of Loyola, Francis Xavier,
+      Vincent de Paul, Clare, Bruno, the Forty Martyrs (SK 10 Mar);
+    with 1954: the Martyrs of Lyons;
+    with 1929: Olaf. He is local to Norway, not to England, Scotland or
+      Africa, so he passes. 1929 has him for Orkney's sake (CHECK).
+  They also give a further witness to 26 days already chosen,
+  tagged P above. Under rule B, Francis de Sales, Anthony of Padua, Teresa
+  and John of the Cross now pass rule A as well.
+- Ranks: unchanged from 1662. Every addition is Black-letter; the Anglican
+  worthies are Commemorations. Days with two entries are deliberate (Blasius
+  and Ansgar on 3 Feb; Ambrose and Isidore on 4 Apr, etc.).
+
+DELETIONS FROM 1662 (local to England)
+- 18 Mar Edward, King of the West Saxons; 20 Jun his Translation — English.
+- 02 Mar Chad; 03 Apr Richard of Chichester; 19 Apr Alphege; 20 Nov Edmund,
+  King and Martyr — English; kept by 1928/1929/1954 but not AB-SK.
+- 15 Jul Translation of Swithun — English; Swithun has no other day here.
+- 17 Oct Etheldreda (her Translation) — English.
+- 04 Jul Translation of St. Martin — he already has 11 Nov; the Translation
+  was a Tours/Sarum observance.
+- 01 Aug Lammas Day — an English harvest custom; the day is restored to its
+  feast, St. Peter's Chains (1954, AB-SK).
+- 29 May King Charles II, Nativity and Return; 05 Nov Papists' Conspiracy —
+  English State days.
+
+CORRECTIONS TO 1662
+- 17 Jun Alban -> 22 Jun. 1662's date is generally explained as a misreading
+  of XXII as XVII; all four sources use 22 Jun.
+- 26 Sep Cyprian of Carthage -> 13 Sep. 26 Sep is the day of Cyprian of
+  Antioch, so 1662 confused the two. He died 14 Sep, which is Holy Cross
+  Day, so 1928, 1929 and 1954 use the 13th. AB-SK uses 16 Sep, the
+  Roman date with Cornelius.
+- 07 Sep "Enurchus" -> Evurtius. Enurchus is a long-standing misprint. The
+  Church of England's own modern Calendar corrects it.
+- 13 Oct "Translation of King Edward the Confessor" -> "Edward the Confessor,
+  King". Edward has no other day here, and 13 Oct is his feast in
+  the Roman Kalendar and AB-SK. Only the word "Translation" was English.
+- 30 Jan "King Charles, Martyr" [State] -> "Charles, King and Martyr"
+  [Black-letter]. It moves from State day to saint's day, as in 1929.
+  Treated as an Anglican worthy rather than an English State day.
+- ENLARGED, all four sources agreeing or nearly so:
+    29 Jun St. Peter -> St. Peter and St. Paul (28 29 54 SK);
+    20 Jan Fabian -> Fabian and Sebastian (54 SK);
+    25 Oct Crispin -> Crispin and Crispinian (28 54).
+- Other old spellings are kept, because they are archaic rather than wrong:
+  Blasius, Cedde, Nicomede, Mentz, Britius, Catharine, Nicolas, Silvester,
+  Magdalen.
+
+DATE CHOICES FOR ADDITIONS (where sources disagree)
+- Ignatius 17 Dec (28 29 54) not 1 Feb (SK, the Roman date of the time).
+- Titus 6 Feb (29 SK) not 4 Jan (54).
+- Aquinas 8 Mar (29 54) against 7 Mar (SK P), a tie. He died 7 Mar, but
+  1662's Perpetua keeps that day; AB-SK moves Perpetua to the 6th instead.
+- Ignatius of Antioch: Palmer joins AB-SK on 1 Feb, but 17 Dec still has
+  three witnesses to two.
+- John of Damascus 27 Mar (SK; the Roman date from 1890) against 4 Dec (P;
+  his Eastern and present Roman date), a tie. 4 Dec is taken here by Clement
+  of Alexandria; switch if you prefer the Eastern date.
+- Forty Martyrs 9 Mar (P; their death day and the Eastern date) against
+  10 Mar (SK, which gives the 9th to Frances of Rome).
+- Justin 14 Apr (54 SK) not 13 Apr (29).
+- Margaret of Scotland 10 Jun (54 SK, Roman date) not 16 Nov (29). 16 Nov
+  is the day she died, and is now the usual date.
+- Martha 29 Jul (SK P), not 30 Jul (54 "Mary and Martha of Bethany").
+- Anglican worthies on the 1954 dates. Some differ from the day of death:
+  Herbert died 1 Mar (David's day); Law 9 Apr (1954 has 6 Apr, reason
+  unknown, CHECK); Simeon 13 Nov (Britius's day); Ferrar 4 Dec (Clement
+  of Alexandria's day). Herbert's year is given as 1633 (New Style); 1954
+  prints 1632.
+
+CONSIDERED AND LEFT OUT (promote any of these if wanted)
+- Local, though found in 2-3 sources: Wulfstan, Aldhelm, Oswald, Hilda
+  (also P), Ninian (also P), Benedict Biscop (54 P), Alfred, the Saints, Martyrs and Doctors of England (8 Nov); and
+  from 1662 Chad, Richard, Alphege and Edmund (above).
+- African (1954 only): African Missionaries and Martyrs (20 Feb), Martyrs of
+  Uganda, Bernard Mizeki, Robert Gray, James Hannington.
+- Catholic feasts in AB-SK only, not Doctors: Gabriel, Raphael, Precious
+  Blood, Joachim, Presentation of the B.V.M., Cyril and Methodius, Charles
+  Borromeo, Jane Frances de Chantal, Scholastica, Paul the first Hermit,
+  Stanislaus, Bernardine, Louis of France, Stephen of Hungary, Cosmas and
+  Damian, Sabas, Anastasius, the Maccabees,
+  the Commemoration of St. Paul (30 Jun); all octaves and octave days, and
+  the vigils AB-SK adds (Epiphany, Laurence, Assumption, Conception).
+- 1954 only, not local and not worthies: Silas, Philip the Deacon, James the
+  Lord's Brother (23 Oct), Mary of Bethany, Joan of Arc, Germanus and
+  Lupus. (Biblical saints here may deserve promotion.)
+- 1929 only: the Scottish and Irish saints (Kentigern, Brigid, etc.).
+- Palmer's additions found in no other source:
+    English (local): Werburgh, Oswald of Worcester, Withburga, Hildelith,
+      Botulph, Ethelburga, Wilfrid (12 Oct), Birinus.
+    Not local, but single-source and not Doctors: Dorothy (6 Feb), Frances
+      of Rome, Quiricus and Julitta, Helena, Gertrude the Great, Gregory
+      Thaumaturgus (a Greek Father, though not a Doctor; the nearest miss
+      for "orthodox doctors"), and the Vigil of the Nativity of the B.V.M.
+
+OPEN QUESTIONS (rank, not changed here)
+- All four sources raise the Transfiguration (6 Aug) to a major feast. Three
+  (29 54 SK) raise St. Mary Magdalen, and two (54 SK) the Nativity of the
+  B.V.M. The ranks above leave 1662 unchanged.
+- O Sapientia stays on 16 Dec (Sarum, and so 1662). The Roman use begins the
+  O Antiphons on 17 Dec, which would collide with Ignatius here.

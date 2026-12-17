@@ -1,0 +1,154 @@
+Kalendar: The Book of Common Prayer as Proposed in 1928 (Church of England)
+Sources: https://archive.org/details/bookofcommonpray00chur_20 ("The Book of Common Prayer with the Additions and Deviations Proposed in 1928", Oxford University Press; "An Alternative Calendar (1928)", pp. 47-58, read from the page images; "Tables and Rules"; "The Collects, Epistles, and Gospels of the Lesser Feasts and Fasts"); https://justus.anglican.org/resources/bcp/CofE1928/front_matter.htm (Society of Archbishop Justus transcription, "The Calendar (1927)" and "Tables and Rules"); https://justus.anglican.org/resources/bcp/CofE1928/CofE1928_Appendix.htm (Lesser Feasts propers and Common of Saints)
+Ranks: Greater Feast — Holy-day (Table II, "the Greater Feasts ... for which Proper Services are appointed"); printed in italics in the Kalendar, with proper Lessons, Collect, Epistle and Gospel
+       Greater Feast (principal) — a Greater Feast that the book also names among the "Principal Feasts" (p. 62); see Notes
+       Lesser Feast (proper) — Lesser Feast ("permitted, but not enjoined, to observe", Rule IV) given its own Collect, Epistle and Gospel among "The Collects, Epistles, and Gospels of the Lesser Feasts and Fasts"
+       Lesser Feast — other Saints' Days and Days of Commemoration in the Kalendar (roman type), permitted but not enjoined; served from the Common of Saints
+       Vigil — Vigil before a Greater Feast, a fast day (Table III); the Vigil of Christmas is also listed as a Lesser Fast Day with a proper (Christmas Eve)
+       Memorandum — bracketed entry in the Kalendar, a traditional calendar note with no observance appointed
+
+JANUARY
+01  The Circumcision of our Lord  [Greater Feast]
+06  The Epiphany of our Lord  [Greater Feast (principal)]
+13  Hilary, Bishop of Poitiers and Doctor, 368  [Lesser Feast]
+17  Antony of Egypt, Abbot, 356  [Lesser Feast]
+19  Wulfstan, Bishop of Worcester, 1095  [Lesser Feast]
+20  Fabian, Bishop of Rome and Martyr, 250  [Lesser Feast]
+21  Agnes, Roman Virgin and Martyr, c. 304  [Lesser Feast]
+22  Vincent, Spanish Deacon and Martyr, c. 304  [Lesser Feast]
+25  The Conversion of Saint Paul  [Greater Feast]
+26  Polycarp, Bishop of Smyrna and Martyr, c. 155  [Lesser Feast]
+27  John Chrysostom, Bishop of Constantinople and Doctor, 407  [Lesser Feast]
+
+FEBRUARY
+02  The Purification of the Blessed Virgin Mary  [Greater Feast]
+03  Anskar of Sweden, Bishop, 864  [Lesser Feast]
+24  Saint Matthias, Apostle  [Greater Feast]
+
+MARCH
+01  David, Bishop of Menevia, 6th century  [Lesser Feast]
+02  Chad, Bishop of Lichfield, 672  [Lesser Feast]
+07  Perpetua and her Companions, Carthaginian Martyrs, 203  [Lesser Feast]
+12  Gregory the Great, Bishop of Rome and Doctor, 604  [Lesser Feast]
+17  Patrick, of Ireland, Bishop, 461  [Lesser Feast]
+20  Cuthbert, Bishop of Lindisfarne, 687  [Lesser Feast]
+21  Benedict, Abbot of Monte Cassino, c. 540  [Lesser Feast]
+25  The Annunciation of our Lady  [Greater Feast]
+
+APRIL
+03  Richard, Bishop of Chichester, 1253  [Lesser Feast]
+04  Ambrose, Bishop of Milan and Doctor, 397  [Lesser Feast]
+11  Leo the Great, Bishop of Rome and Doctor, 461  [Lesser Feast]
+19  Alphege, Archbishop of Canterbury and Martyr, 1012  [Lesser Feast]
+21  Anselm, Archbishop of Canterbury and Doctor, 1109  [Lesser Feast]
+23  George, Martyr  [Lesser Feast]
+25  Saint Mark, Evangelist  [Greater Feast]
+30  Catherine of Siena, Virgin, 1380  [Lesser Feast]
+
+MAY
+01  Saint Philip and Saint James, Apostles  [Greater Feast]
+02  Athanasius, Bishop of Alexandria and Doctor, 373  [Lesser Feast]
+04  Monnica, Matron, 387  [Lesser Feast]
+06  Saint John Evangelist, ante Portam Latinam (Saint John before the Latin Gate)  [Lesser Feast (proper)]
+19  Dunstan, Archbishop of Canterbury, 988  [Lesser Feast]
+25  Aldhelm, Bishop of Sherborne, 709  [Lesser Feast]
+26  Augustine, first Archbishop of Canterbury, 605  [Lesser Feast]
+27  The Venerable Bede, of Jarrow, Presbyter and Doctor, 735  [Lesser Feast]
+
+JUNE
+05  Boniface, Bishop of Mainz and Martyr, c. 755  [Lesser Feast]
+09  Columba, Abbot of Iona, 597  [Lesser Feast]
+11  Saint Barnabas, Apostle  [Greater Feast]
+14  Basil, Bishop of Caesarea in Cappadocia and Doctor, 379  [Lesser Feast]
+22  Alban, Martyr, c. 304  [Lesser Feast]
+23  Vigil (of the Nativity of Saint John Baptist)  [Vigil]
+24  The Nativity of Saint John Baptist  [Greater Feast]
+28  Irenaeus, Bishop of Lyons and Doctor, c. 202  [Lesser Feast]
+29  Saint Peter, Apostle and Martyr  [Greater Feast]
+
+JULY
+02  The Visitation of the Blessed Virgin Mary  [Lesser Feast (proper)]
+15  Swithun, Bishop of Winchester, c. 862; translated 971  [Lesser Feast]
+20  Margaret, Virgin and Martyr at Antioch in Pisidia  [Lesser Feast]
+22  Saint Mary Magdalen  [Greater Feast]
+25  Saint James the Great, Apostle and Martyr  [Greater Feast]
+26  Anne, Mother to the Blessed Virgin Mary  [Lesser Feast]
+
+AUGUST
+01  Lammas Day  [Memorandum]
+05  Oswald, King of Northumbria and Martyr, 642  [Lesser Feast]
+06  The Transfiguration of our Lord  [Greater Feast]
+07  The Name of Jesus  [Lesser Feast (proper)]
+10  Laurence, Deacon at Rome and Martyr, 258  [Lesser Feast]
+20  Bernard of Clairvaux, Abbot, 1153  [Lesser Feast]
+24  Saint Bartholomew, Apostle  [Greater Feast]
+28  Augustine, Bishop of Hippo in Africa and Doctor, 430  [Lesser Feast]
+29  The Beheading of Saint John Baptist  [Lesser Feast (proper)]
+31  Aidan, Bishop of Lindisfarne, 651  [Lesser Feast]
+
+SEPTEMBER
+01  Giles of Provence, Abbot, c. 720  [Lesser Feast]
+08  The Nativity of the Blessed Virgin Mary  [Lesser Feast (proper)]
+13  Cyprian, Bishop of Carthage and Martyr, 258  [Lesser Feast]
+14  Holy Cross Day  [Lesser Feast (proper)]
+16  Ninian, Bishop in Galloway, c. 430  [Lesser Feast]
+19  Theodore of Tarsus, Archbishop of Canterbury, 690  [Lesser Feast]
+21  Saint Matthew, Apostle and Evangelist  [Greater Feast]
+29  Saint Michael and All Angels  [Greater Feast]
+30  Jerome, Presbyter and Doctor, 420  [Lesser Feast]
+
+OCTOBER
+01  Remigius, Bishop of Rheims, c. 530  [Lesser Feast]
+04  Francis of Assisi, 1226  [Lesser Feast]
+06  Faith of Aquitaine, Virgin and Martyr, c. 304  [Lesser Feast]
+09  Denys, Bishop and Martyr  [Lesser Feast]
+13  Edward the King and Confessor, 1066, translated 1163  [Lesser Feast]
+17  Etheldreda, Queen and Abbess of Ely, 679  [Lesser Feast]
+18  Saint Luke, Evangelist  [Greater Feast]
+25  Crispin and Crispinian, Martyrs  [Lesser Feast]
+26  Alfred, King of the West Saxons, 899  [Lesser Feast]
+28  Saint Simon and Saint Jude, Apostles  [Greater Feast]
+31  Vigil (of All Saints)  [Vigil]
+
+NOVEMBER
+01  All Saints' Day  [Greater Feast]
+02  Commemoration of All Souls  [Lesser Feast (proper)]
+06  Leonard, Abbot, c. 559  [Lesser Feast]
+08  Saints, Martyrs, and Doctors of the Church of England  [Lesser Feast (proper)]
+11  Martin, Bishop of Tours, c. 397  [Lesser Feast]
+16  Hugh, Bishop of Lincoln, 1200  [Lesser Feast]
+17  Hilda, Abbess of Whitby, 680  [Lesser Feast]
+20  Edmund, King of East Anglia and Martyr, 870  [Lesser Feast]
+22  Cecilia, Virgin and Martyr at Rome, c. 230  [Lesser Feast]
+23  Clement, Bishop of Rome and Martyr, c. 100  [Lesser Feast]
+25  Catherine, Virgin and Martyr at Alexandria  [Lesser Feast]
+29  Vigil (of Saint Andrew)  [Vigil]
+30  Saint Andrew, Apostle  [Greater Feast]
+
+DECEMBER
+04  Clement of Alexandria, Doctor, c. 210  [Lesser Feast]
+06  Nicolas, Bishop of Myra in Lycia  [Lesser Feast]
+08  The Conception of the Blessed Virgin Mary  [Lesser Feast (proper)]
+16  O Sapientia  [Memorandum]
+17  Ignatius, Bishop of Antioch and Martyr in Rome, c. 110  [Lesser Feast]
+21  Saint Thomas, Apostle  [Greater Feast]
+24  Vigil (of Christmas)  [Vigil]
+25  Christmas Day  [Greater Feast (principal)]
+26  Saint Stephen, the first Martyr  [Greater Feast]
+27  Saint John, Apostle and Evangelist  [Greater Feast]
+28  Innocents' Day  [Greater Feast]
+
+Notes:
+- The 1928 book prints its own calendar as "An Alternative Calendar (1928)" beside the 1662 Calendar; the 1662 black-letter calendar is not reproduced here. "Tables and Rules" classify days as (a) Holy-days, (b) Special days, (c) Ordinary days. Holy-days are the Greater Feasts and Fast Days (Table II); Rule IV says "the other Saints' Days and Days of Commemoration are Lesser Feasts, which it is permitted, but not enjoined, to observe". The book does not use the words "red-letter" or "black-letter". In the printed Kalendar, the Greater Feasts are set in italics and all other entries in roman type. "Greater Feast" here therefore corresponds to a traditional red-letter day and "Lesser Feast" to a black-letter day.
+- Principal Feasts: p. 62 reads "On Principal Feasts, that is to say, Christmas Day, the Epiphany, Easter Day, Ascension Day, Whitsunday, and Trinity Sunday...". Only Christmas Day and the Epiphany have fixed dates, so only they are marked "Greater Feast (principal)" above; the label is ours, not the book's. The other four are moveable and are not in the Kalendar proper.
+- "Lesser Feast (proper)" is my label, not the book's. It marks the nine Lesser Feasts with their own Collect, Epistle and Gospel under "The Lesser Feasts" in the 1928 book: May 6, July 2, Aug 7, Aug 29, Sept 8, Sept 14, Nov 2, Nov 8, Dec 8. Other saints are served from the "Common of Saints": a Martyr or Martyrs, a Doctor or Confessor, a Bishop, an Abbot or Abbess, Missionaries, a Virgin or Virgin Martyr, and Any Saint. Leonard (Nov 6) is noted in the 1923 Draft as taking the "Collect, of an Abbot". In the 1923 Draft, O Sapientia (Dec 16) and Ignatius (Dec 17) also had entries among the Lesser Feasts propers. The Justus transcription notes that these two were "dropped in Final Draft", and they do not appear in the 1928 list. Ignatius remains in the 1928 Kalendar.
+- The heading of the Nov 8 propers reads "Saints, Martyrs, Missionaries, and Doctors of the Church of England". The Kalendar entry, given above, omits "Missionaries".
+- The Kalendar prints the vigils simply as "Vigil"; I added the parenthetical "of ..." to each. Table III lists the Vigils of the Nativity, Pentecost, St. John Baptist, All Saints and St. Andrew as fast days. In 1662, Vigils were also kept before the Purification, Annunciation, St. Matthias, St. Peter, St. James, St. Bartholomew, St. Matthew, St. Simon and St. Jude, and St. Thomas. The 1928 Kalendar marks none of these, though some of those dates carry First Evensong proper lessons, which are not listed here. The Vigil of Pentecost is moveable and omitted.
+- Lammas Day (Aug 1) and O Sapientia (Dec 16) appear in square brackets in the printed Kalendar and are listed as Memoranda.
+- Moveable Greater Feasts and Fasts are omitted: Easter and Whitsun Monday and Tuesday, Ascension Day, Ash Wednesday, Monday to Saturday before Easter, Ember and Rogation Days. Also omitted, because they have no fixed date: the Dedication Feast (first Sunday in October if the date is unknown), the Patronal Feast, the Harvest Thanksgiving, and the Accession Day "Solemn Day".
+- Differences between sources. In each case the Oxford scan was followed: the Justus HTML calendar is a transcription of the 1927 text, and its typed dates and figures are sometimes misaligned.
+  - Antony: 356 in the scan; Justus has "306".
+  - Dunstan: May 19 in the scan, which agrees with Sunday letter f; Justus puts him on the 16th.
+  - Laurence and Aidan: the dates agree, but Justus has the wrong Sunday letters.
+- The Justus transcription marks Denys (Oct 9), Crispin and Crispinian (Oct 25), Catherine of Alexandria (Nov 25) and Nicolas (Dec 6) as "Added in 1927 Final Draft", meaning they were not in the 1923 Draft. All four appear in the 1928 printed Kalendar, without dates of death.
+- Hugh of Lincoln is on Nov 16 and Hilda on Nov 17 in both sources. This differs from 1662, which has Hugh on Nov 17. The Kalendar prints "Edward the King and Confessor", and "Confessor" is the book's own word. "c." (circa) is kept as printed.

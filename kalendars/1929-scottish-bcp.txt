@@ -1,0 +1,179 @@
+Kalendar: The Scottish Book of Common Prayer (1929)
+Sources: https://justus.anglican.org/resources/bcp/Scotland/BCP1929.pdf (page-image scan of the 1929 book, Kalendar pp. xi-xv, Tables and Rules; primary source used for every entry); https://justus.anglican.org/resources/bcp/Scotland/Scot_Kalendar.htm and https://justus.anglican.org/resources/bcp/Scotland/Scot_Front_Matter.htm (transcriptions of the Kalendar, cross-checked); https://justus.anglican.org/resources/bcp/Scotland/Scot_Tables_Rules.htm ("A Table of all the Feasts that are to be observed in the Scottish Church", list of Red Letter Days); https://justus.anglican.org/resources/bcp/Scotland/Scot_Various_Readings.htm, https://justus.anglican.org/resources/bcp/Scotland/Scot_Saints_Days_Readings.htm and https://justus.anglican.org/resources/bcp/Scotland/Scot_Collects_Epistles_Gospels.htm (which days have proper Collects, Epistles and Gospels)
+Ranks: Red-letter — "Red Letter Day" in the book's "Table of all the Feasts that are to be observed in the Scottish Church"; printed in italic in the Kalendar; proper Collect, Epistle and Gospel
+       Black-letter, proper — Kalendar day that is not a Red Letter Day but has its own Collect, Epistle and Gospel (or is told which ones to use) among the propers for Various Occasions or the Saints' Days
+       Black-letter — other Kalendar day (printed in roman type); no proper of its own; the common propers (Martyrs, Confessors and Doctors, Bishops, Virgins, Holy Women, or "Saints' Days in the Kalendar not otherwise provided for") may be used
+
+JANUARY
+01  The Circumcision of our Lord  [Red-letter]
+06  The Epiphany of our Lord  [Red-letter]
+11  David, King of Scotland and Confessor, 1153  [Black-letter]
+13  Kentigern or Mungo, Bishop of Glasgow, c. 603  [Red-letter]
+13  Hilary, Bishop of Poitiers, Confessor and Doctor, 368  [Black-letter]
+17  Antony of Egypt, Abbot and Confessor, 356  [Black-letter]
+19  Wulfstan, Bishop of Worcester and Confessor, 1095  [Black-letter]
+20  Fabian, Bishop of Rome and Martyr, 250  [Black-letter]
+21  Agnes, Roman Virgin and Martyr, c. 304  [Black-letter]
+22  Vincent, Spanish Deacon and Martyr, c. 304  [Black-letter]
+24  Saint Timothy  [Black-letter]
+25  The Conversion of Saint Paul  [Red-letter]
+26  Polycarp, Bishop of Smyrna and Martyr, 155  [Black-letter]
+27  John Chrysostom, Bishop of Constantinople, Confessor and Doctor, 407  [Black-letter]
+30  Beheading of King Charles I  [Black-letter]
+
+FEBRUARY
+01  Bride, Abbess of Kildare, 523  [Black-letter]
+02  The Purification of Mary the Blessed Virgin, or Candlemas  [Red-letter]
+06  Saint Titus  [Black-letter]
+11  Finnian, Bishop of Moville and Confessor, c. 579  [Black-letter]
+17  Finan, Bishop of Lindisfarne and Confessor, 661  [Black-letter]
+18  Colman, Bishop of Lindisfarne and Confessor, 676  [Black-letter]
+24  Saint Matthias, Apostle  [Red-letter]
+
+MARCH
+01  David, Archbishop of Menevia and Confessor, c. 544  [Black-letter]
+01  Marnan or Ernin, Bishop and Confessor, c. 625  [Black-letter]
+02  Chad, Bishop of Lichfield and Confessor, 672  [Black-letter]
+06  Baldred, Confessor, 608  [Black-letter]
+07  Perpetua and her Companions, Carthaginian Martyrs, 203  [Black-letter]
+08  Thomas of Aquinum, Doctor, 1274  [Black-letter]
+10  Kessog, Bishop and Confessor, c. 700  [Black-letter]
+12  Gregory the Great, Bishop of Rome, Confessor and Doctor, 604  [Black-letter]
+17  Patrick of Ireland, Bishop and Confessor, 461  [Red-letter]
+18  Cyril, Bishop of Jerusalem and Confessor, 386  [Black-letter]
+19  Saint Joseph, Spouse of the Blessed Virgin Mary  [Black-letter]
+20  Cuthbert, Bishop of Lindisfarne and Confessor, 687  [Black-letter]
+21  Benedict, Abbot of Monte Cassino and Doctor, c. 540  [Black-letter]
+25  The Annunciation of our Lady  [Red-letter]
+
+APRIL
+01  Gilbert, Bishop of Caithness and Confessor, 1245  [Black-letter]
+04  Ambrose, Bishop of Milan and Doctor, 397  [Black-letter]
+11  Leo the Great, Bishop of Rome and Doctor, 461  [Black-letter]
+13  Justin, Martyr, c. 167  [Black-letter]
+16  Magnus, Earl of Caithness and Orkney, Martyr, c. 1116  [Black-letter]
+17  Donnan, Abbot and Martyr, c. 617  [Black-letter]
+19  Alphege, Archbishop of Canterbury and Martyr, 1012  [Black-letter]
+20  Serf, Bishop and Confessor, c. 500  [Black-letter]
+21  Maelrubba, Abbot of Applecross and Bangor, Confessor, 722  [Black-letter]
+21  Anselm, Archbishop of Canterbury and Doctor, 1109  [Black-letter]
+23  George, Martyr, c. 303  [Black-letter]
+25  Saint Mark, Evangelist  [Red-letter]
+30  Katharine of Siena, Virgin, 1380  [Black-letter]
+
+MAY
+01  Saint Philip and Saint James, Apostles  [Red-letter]
+02  Athanasius, Bishop of Alexandria, Confessor and Doctor, 373  [Black-letter]
+04  Monnica, Matron, 387  [Black-letter]
+06  Saint John Evangelist, ante Portam Latinam  [Black-letter, proper]
+09  Gregory of Nazianzus, c. 390  [Black-letter]
+19  Dunstan, Archbishop of Canterbury and Confessor, 988  [Black-letter]
+25  Aldhelm, Bishop of Sherborne and Confessor, 709  [Black-letter]
+26  Augustine, first Archbishop of Canterbury and Confessor, 605  [Black-letter]
+27  Venerable Bede of Jarrow, Presbyter and Doctor, 735  [Black-letter]
+
+JUNE
+05  Boniface, Bishop of Mainz and Martyr, c. 755  [Black-letter]
+09  Columba, Abbot of Iona and Confessor, 597  [Red-letter]
+11  Saint Barnabas, Apostle  [Red-letter]
+12  Ternan, Bishop and Confessor, c. 455  [Black-letter]
+14  Basil, Bishop of Caesarea in Cappadocia and Doctor, 379  [Black-letter]
+20  Fillan, Abbot and Confessor, c. 750  [Black-letter]
+22  Alban, Martyr, c. 304  [Black-letter]
+24  The Nativity of Saint John Baptist  [Red-letter]
+25  Moluag, Bishop of Lismore and Confessor, c. 592  [Black-letter]
+28  Irenaeus, Bishop of Lyons and Doctor, 202  [Black-letter]
+29  Saint Peter, Apostle and Martyr  [Red-letter]
+
+JULY
+02  The Visitation of the Blessed Virgin Mary  [Black-letter, proper]
+06  Palladius, Bishop and Confessor, c. 450  [Black-letter]
+15  Swithun, Bishop of Winchester and Confessor, c. 862, translated 971  [Black-letter]
+20  Margaret, Virgin and Martyr, at Antioch in Pisidia  [Black-letter]
+22  Saint Mary Magdalene  [Black-letter, proper]
+25  Saint James the Great, Apostle and Martyr  [Red-letter]
+26  Saint Anne, Mother to the Blessed Virgin Mary  [Black-letter]
+29  Olaf, King and Martyr, 1030  [Black-letter]
+
+AUGUST
+01  Lammas Day  [Black-letter, proper]
+05  Oswald, King of Northumbria and Martyr, 642  [Black-letter]
+06  The Transfiguration of our Lord  [Red-letter]
+07  The Name of Jesus  [Black-letter, proper]
+10  Laurence, Archdeacon at Rome and Martyr, 258  [Black-letter]
+15  The Falling Asleep of the Blessed Virgin Mary  [Black-letter, proper]
+20  Bernard of Clairvaux, Abbot and Doctor, 1153  [Black-letter]
+24  Saint Bartholomew, Apostle  [Red-letter]
+25  Ebba, Abbess of Coldingham, 683  [Black-letter]
+28  Augustine, Bishop of Hippo in Africa, Confessor and Doctor, 430  [Black-letter]
+29  The Beheading of Saint John Baptist  [Black-letter, proper]
+31  Aidan, Bishop of Lindisfarne and Confessor, 651  [Black-letter]
+
+SEPTEMBER
+01  Giles of Provence, Abbot and Confessor, c. 720  [Black-letter]
+08  The Nativity of the Blessed Virgin Mary  [Black-letter, proper]
+09  Boisil, Prior of Melrose and Confessor, c. 664  [Black-letter]
+09  Kiaran, Abbot of Clonmacnoise and Confessor, 549  [Black-letter]
+13  Cyprian, Bishop of Carthage and Martyr, 258  [Black-letter]
+14  Holy Cross Day  [Black-letter, proper]
+16  Ninian, Bishop of Candida Casa, c. 430  [Red-letter]
+19  Theodore of Tarsus, Archbishop of Canterbury, Confessor and Doctor, 690  [Black-letter]
+21  Saint Matthew, Apostle and Evangelist  [Red-letter]
+23  Adamnan, Abbot of Iona and Confessor, 704  [Black-letter]
+25  Finnbarr, Bishop of Caithness and Sutherland, Confessor  [Black-letter]
+29  Saint Michael and All Angels  [Red-letter]
+30  Jerome, Presbyter, Confessor and Doctor, 420  [Black-letter]
+
+OCTOBER
+01  Remigius, Bishop of Rheims, c. 530  [Black-letter]
+04  Francis of Assisi, Confessor, c. 1226  [Black-letter]
+09  Denys of Paris, Bishop and Martyr  [Black-letter]
+11  Kenneth or Canice, Abbot and Confessor, 600  [Black-letter]
+13  Congan, Confessor, c. 735  [Black-letter]
+13  Edward, King and Confessor, 1066, translated 1163  [Black-letter]
+17  Etheldreda, Queen, Abbess of Ely, 679  [Black-letter]
+18  Saint Luke, Evangelist  [Red-letter]
+28  Saint Simon and Saint Jude, Apostles  [Red-letter]
+
+NOVEMBER
+01  All Saints' Day  [Red-letter]
+02  The Commemoration of All Souls  [Black-letter, proper]
+06  Leonard, Confessor, c. 559  [Black-letter]
+08  Saints, Martyrs, and Doctors of Scotland, England, Wales, and Ireland  [Black-letter]
+08  Gervadius or Gerardine, Confessor, c. 934  [Black-letter]
+11  Martin, Bishop of Tours and Confessor, c. 397  [Black-letter]
+12  Machar, Bishop and Confessor, c. 600  [Black-letter]
+13  Devenic, Confessor, c. 600  [Black-letter]
+15  Fergus, Bishop and Confessor  [Black-letter]
+16  Margaret, Queen of Scotland, 1093  [Red-letter]
+17  Hugh, Bishop of Lincoln and Confessor, 1200  [Black-letter]
+18  Hilda, Abbess of Whitby, 680  [Black-letter]
+20  Edmund, King of East Anglia and Martyr, 870  [Black-letter]
+22  Cecilia, Virgin and Martyr at Rome, 230  [Black-letter]
+23  Clement, Bishop of Rome and Martyr, c. 100  [Black-letter]
+25  Katharine, Virgin and Martyr, at Alexandria  [Black-letter]
+30  Saint Andrew, Apostle  [Red-letter]
+
+DECEMBER
+04  Clement of Alexandria, Doctor, c. 210  [Black-letter]
+06  Nicholas, Bishop of Myra in Lycia and Confessor, 4th century  [Black-letter]
+08  The Conception of the Blessed Virgin Mary  [Black-letter, proper]
+14  Drostan, Abbot of Deer, c. 600  [Black-letter]
+16  O Sapientia  [Black-letter]
+17  Ignatius, Bishop of Antioch and Martyr in Rome, c. 110  [Black-letter]
+21  Saint Thomas, Apostle  [Red-letter]
+25  Christmas Day  [Red-letter]
+26  Saint Stephen, the first Martyr  [Red-letter]
+27  Saint John, Apostle and Evangelist  [Red-letter]
+28  Innocents' Day  [Red-letter]
+
+Notes:
+- Ranks: the book itself names only "Red Letter Days" (in "A Table of all the Feasts that are to be observed in the Scottish Church"). In the printed Kalendar these days are set in italic and every other day in roman type. The book uses no word for the other days. "Black-letter" is the usual Anglican term and is used here; "Black-letter, proper" is an editorial label for roman-type days that the book gives their own propers. The 30 fixed Red Letter Days in the Table match the italic entries in the Kalendar exactly. The Ascension and the Monday and Tuesday in Easter and Whitsun weeks are also Red Letter Days but move with Easter, so they are left out.
+- Red Letter Days include five Scottish and Irish saints: Kentigern (13 Jan), Patrick (17 Mar), Columba (9 Jun), Ninian (16 Sep) and Margaret of Scotland (16 Nov). Kentigern, Patrick, Columba and Ninian share one common set of propers, and Margaret has her own.
+- "Black-letter, proper" days: John ante Portam Latinam uses the propers of 27 December. Holy Cross Day uses the Collect of Palm Sunday with its own Epistle and Gospel. Dec 8 (Conception) and Aug 15 (Falling Asleep) are also covered by the propers of Sep 8, which say "Also for use on August 15 and December 8"; Aug 15 also has its own Collect among the Saints' Days propers. The heading for the Conception propers in the justus transcription reads "[December 5]". This looks like a transcription error, because the Kalendar (in both the scan and the transcriptions) puts it on 8 December.
+- On 13 Jan, 1 Mar, 21 Apr, 9 Sep, 13 Oct and 8 Nov the Kalendar has two commemorations on one line, separated by a semicolon. Each is listed here on its own line. On 13 Jan only Kentigern is in italic; Hilary is in roman type.
+- Several readings in the justus HTML transcription are OCR errors and were corrected from the page images of the scan: Marnan "c. 825" (the scan has c. 625); "Coirnan" (Colman); "Hilida" (Hilda); "Congnn" (Congan); "Aiphege" (Alphege). The OCR text layer in the PDF also has errors that the page images correct: Boniface "6" (the image has 5, c. 755); Moluag "and D., c. 692" (the image has "and C., c. 592"); Finnbarr "26" (the image has 25).
+- Names are kept as the book spells them (e.g. "Thomas of Aquinum", "Katharine", "Monnica", "Kiaran", "Adamnan", "Finnbarr"). Abbreviations are expanded using the book's own key: Abp. Archbishop, Ap. Apostle, App. Apostles, Archd. Archdeacon, B. Bishop, B.V. Blessed Virgin, B.V.M. Blessed Virgin Mary, C. Confessor, D. Doctor, K. King, M. Martyr, MM. Martyrs, V. Virgin. "c." (circa) is kept, and "St." is written "Saint". Gregory of Nazianzus is given in the book with no title, only "c. 390".
+- O Sapientia (16 Dec) is not a saint's day. The book explains it as "the first of the Greater Antiphons said before Christmas". The Beheading of King Charles I (30 Jan) has no propers in the 1929 book that I could find. Both are printed in roman type and are listed as Black-letter.
+- The Kalendar ends with: "NOTE.—Local Saints not included in the Kalendar may be commemorated with the permission of the Bishop of the Diocese."
+- Cross-check: the PDF scan and the two justus HTML transcriptions agree on every date and entry, apart from the OCR spelling errors noted above. No entry is uncertain, so none is marked (?).

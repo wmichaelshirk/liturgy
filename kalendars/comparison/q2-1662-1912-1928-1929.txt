@@ -1,0 +1,684 @@
+Question 2a: 1662 -> 1912 and 1928; 1912 and 1928 -> 1929
+Source: concordance/concordance.tsv (rebuild with concordance/derive.py)
+Entries include vigils/fasts, commemorations and calendar notes. Each entry:
+date, label, [key]; then the date(s) and rank as printed in the book named.
+Moves are kept feasts on a different date; tier changes use the tiers in
+comparison.txt (major / middle / minor / commemoration / vigil/fast / unranked).
+
+1662 BCP  ->  1912 Scottish BCP
+===============================
+Added 5, subtracted 3, kept 104 (of which moved 0, tier changed 1)
+
+ADDED in 1912 Scottish BCP (5)
+--------------------
+01-13  St Kentigern (Mungo), bishop of Glasgow  [kentigern]
+       01-13 Scottish proper
+03-17  St Patrick, bishop, apostle of Ireland  [patrick]
+       03-17 Scottish proper
+06-09  St Columba, abbot of Iona  [columba]
+       06-09 Scottish proper
+09-16  St Ninian, bishop of Candida Casa (Galloway)  [ninian]
+       09-16 Scottish proper
+11-16  St Margaret, queen of Scotland, widow  [margaret-of-scotland]
+       11-16 Scottish proper
+
+SUBTRACTED from 1662 BCP (3)
+--------------------
+01-30  King Charles the Martyr (30 Jan)  [state-charles-martyr]
+       01-30 State
+05-29  King Charles II, Nativity and Return (Restoration)  [state-restoration]
+       05-29 State
+11-05  Papists' Conspiracy (Gunpowder Plot)  [state-gunpowder-plot]
+       11-05 State
+
+MOVED (0)
+--------------------
+
+TIER CHANGED (1)
+--------------------
+08-06  The Transfiguration of our Lord  [lord-transfiguration]
+       1662 BCP: 08-06 Black-letter [minor]  ->  1912 Scottish BCP: 08-06 Scottish proper [major]
+
+1662 BCP  ->  1928 Proposed BCP
+===============================
+Added 28, subtracted 28, kept 79 (of which moved 3, tier changed 4)
+
+ADDED in 1928 Proposed BCP (28)
+--------------------
+01-17  St Antony (Anthony) of Egypt, abbot  [antony-of-egypt]
+       01-17 Lesser Feast
+01-19  St Wulfstan, bishop of Worcester  [wulfstan]
+       01-19 Lesser Feast
+01-26  St Polycarp, bishop of Smyrna and martyr  [polycarp]
+       01-26 Lesser Feast
+01-27  St John Chrysostom, bishop and doctor  [john-chrysostom]
+       01-27 Lesser Feast
+02-03  St Ansgar (Anskar), bishop, apostle of Sweden  [ansgar]
+       02-03 Lesser Feast
+03-17  St Patrick, bishop, apostle of Ireland  [patrick]
+       03-17 Lesser Feast
+03-20  St Cuthbert, bishop of Lindisfarne  [cuthbert]
+       03-20 Lesser Feast
+04-11  St Leo the Great, pope  [leo-the-great]
+       04-11 Lesser Feast
+04-21  St Anselm, archbishop of Canterbury  [anselm]
+       04-21 Lesser Feast
+04-30  St Catherine of Siena, virgin  [catherine-of-siena]
+       04-30 Lesser Feast
+05-02  St Athanasius, bishop of Alexandria, doctor  [athanasius]
+       05-02 Lesser Feast
+05-04  St Monica, widow  [monica]
+       05-04 Lesser Feast
+05-25  St Aldhelm, bishop of Sherborne  [aldhelm]
+       05-25 Lesser Feast
+06-09  St Columba, abbot of Iona  [columba]
+       06-09 Lesser Feast
+06-14  St Basil the Great, bishop of Caesarea, doctor  [basil-the-great]
+       06-14 Lesser Feast
+06-28  St Irenaeus, bishop of Lyons  [irenaeus]
+       06-28 Lesser Feast
+08-05  St Oswald, king of Northumbria and martyr  [oswald-king-martyr]
+       08-05 Lesser Feast
+08-20  St Bernard, abbot of Clairvaux and doctor  [bernard-of-clairvaux]
+       08-20 Lesser Feast
+08-31  St Aidan, bishop of Lindisfarne  [aidan]
+       08-31 Lesser Feast
+09-16  St Ninian, bishop of Candida Casa (Galloway)  [ninian]
+       09-16 Lesser Feast
+09-19  St Theodore of Tarsus, archbishop of Canterbury  [theodore-of-canterbury]
+       09-19 Lesser Feast
+10-04  St Francis of Assisi  [francis-of-assisi]
+       10-04 Lesser Feast
+10-26  Alfred the Great, King of the West Saxons  [alfred-the-great]
+       10-26 Lesser Feast
+11-02  Commemoration of All Souls  [all-souls]
+       11-02 Lesser Feast (proper)
+11-08  Saints, Martyrs and Doctors of the Church of England (1929: of Scotland, England, Wales and Ireland)  [saints-martyrs-doctors-of-england]
+       11-08 Lesser Feast (proper)
+11-17  St Hilda, abbess of Whitby  [hilda]
+       11-17 Lesser Feast
+12-04  Clement of Alexandria, doctor  [clement-of-alexandria]
+       12-04 Lesser Feast
+12-17  St Ignatius, bishop of Antioch and martyr  [ignatius-of-antioch]
+       12-17 Lesser Feast
+
+SUBTRACTED from 1662 BCP (28)
+--------------------
+01-08  St Lucian, priest, and companions, martyrs  [lucian-of-beauvais]
+       01-08 Black-letter
+01-18  St Prisca, virgin and martyr  [prisca]
+       01-18 Black-letter
+01-30  King Charles the Martyr (30 Jan)  [state-charles-martyr]
+       01-30 State
+02-01  Vigil / Fast before the Purification  [vigil-bvm-purification]
+       02-01 Fast
+02-03  St Blaise (Blasius), bishop of Sebaste and martyr  [blaise]
+       02-03 Black-letter
+02-05  St Agatha, virgin and martyr  [agatha]
+       02-05 Black-letter
+02-14  St Valentine, priest and martyr  [valentine]
+       02-14 Black-letter
+02-23  Vigil / Fast of St Matthias  [vigil-matthias]
+       02-23 Fast
+03-18  St Edward, king of the West Saxons and martyr  [edward-king-martyr]
+       03-18 Black-letter
+03-24  Vigil/fast of the Annunciation  [vigil-bvm-annunciation]
+       03-24 Fast
+05-03  Invention (Finding) of the Holy Cross  [cross-invention]
+       05-03 Black-letter
+05-29  King Charles II, Nativity and Return (Restoration)  [state-restoration]
+       05-29 State
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       06-01 Black-letter
+06-20  Translation of St Edward, king (of the West Saxons) and martyr  [edward-king-martyr-translation]
+       06-20 Black-letter
+06-28  Vigil of SS Peter and Paul  [vigil-peter-and-paul]
+       06-28 Fast
+07-04  Translation (and Ordination) of St Martin of Tours  [martin-translation]
+       07-04 Black-letter
+07-24  Vigil of St James  [vigil-james-the-great]
+       07-24 Fast
+08-23  Vigil of St Bartholomew  [vigil-bartholomew]
+       08-23 Fast
+09-07  St Evurtius (Enurchus), bishop of Orleans  [evurtius]
+       09-07 Black-letter
+09-17  St Lambert, bishop of Maastricht, martyr  [lambert-of-maastricht]
+       09-17 Black-letter
+09-20  Vigil of St Matthew  [vigil-matthew]
+       09-20 Fast
+10-27  Vigil of SS Simon and Jude  [vigil-simon-and-jude]
+       10-27 Fast
+11-05  Papists' Conspiracy (Gunpowder Plot)  [state-gunpowder-plot]
+       11-05 State
+11-13  St Brice, bishop of Tours  [brice]
+       11-13 Black-letter
+11-15  St Machutus (Malo, Maclou), bishop of Aleth  [machutus]
+       11-15 Black-letter
+12-13  St Lucy, virgin and martyr  [lucy]
+       12-13 Black-letter
+12-20  Vigil of St Thomas, apostle  [vigil-thomas-apostle]
+       12-20 Fast
+12-31  St Sylvester I, pope and confessor  [sylvester-pope]
+       12-31 Black-letter
+
+MOVED (3)
+--------------------
+06-17  St Alban, protomartyr of Britain  [alban]
+       1662 BCP: 06-17 Black-letter  ->  1928 Proposed BCP: 06-22 Lesser Feast
+09-26  St Cyprian, bishop of Carthage, martyr  [cyprian-of-carthage]
+       1662 BCP: 09-26 Black-letter  ->  1928 Proposed BCP: 09-13 Lesser Feast
+11-17  St Hugh, bishop of Lincoln  [hugh-of-lincoln]
+       1662 BCP: 11-17 Black-letter  ->  1928 Proposed BCP: 11-16 Lesser Feast
+
+TIER CHANGED (4)
+--------------------
+07-22  St Mary Magdalene  [mary-magdalene]
+       1662 BCP: 07-22 Black-letter [minor]  ->  1928 Proposed BCP: 07-22 Greater Feast [major]
+08-01  Lammas Day  [lammas]
+       1662 BCP: 08-01 Black-letter [minor]  ->  1928 Proposed BCP: 08-01 Memorandum [unranked]
+08-06  The Transfiguration of our Lord  [lord-transfiguration]
+       1662 BCP: 08-06 Black-letter [minor]  ->  1928 Proposed BCP: 08-06 Greater Feast [major]
+12-16  O Sapientia (first Advent antiphon)  [o-sapientia]
+       1662 BCP: 12-16 Black-letter [minor]  ->  1928 Proposed BCP: 12-16 Memorandum [unranked]
+
+1912 Scottish BCP  ->  1929 Scottish BCP
+========================================
+Added 62, subtracted 32, kept 77 (of which moved 2, tier changed 0)
+
+ADDED in 1929 Scottish BCP (62)
+--------------------
+01-11  St David, king of Scotland  [david-of-scotland]
+       01-11 Black-letter
+01-17  St Antony (Anthony) of Egypt, abbot  [antony-of-egypt]
+       01-17 Black-letter
+01-19  St Wulfstan, bishop of Worcester  [wulfstan]
+       01-19 Black-letter
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       01-24 Black-letter
+01-26  St Polycarp, bishop of Smyrna and martyr  [polycarp]
+       01-26 Black-letter
+01-27  St John Chrysostom, bishop and doctor  [john-chrysostom]
+       01-27 Black-letter
+01-30  King Charles the Martyr (30 Jan)  [state-charles-martyr]
+       01-30 Black-letter
+02-01  St Brigid (Bride), abbess of Kildare  [brigid-of-kildare]
+       02-01 Black-letter
+02-06  St Titus, bishop  [titus]
+       02-06 Black-letter
+02-11  St Finnian, bishop of Moville  [finnian-of-moville]
+       02-11 Black-letter
+02-17  St Finan, bishop of Lindisfarne  [finan-of-lindisfarne]
+       02-17 Black-letter
+02-18  St Colman, bishop of Lindisfarne  [colman-of-lindisfarne]
+       02-18 Black-letter
+03-01  St Marnan (Ernin), bishop  [marnan]
+       03-01 Black-letter
+03-06  St Baldred, confessor  [baldred]
+       03-06 Black-letter
+03-08  St Thomas Aquinas, doctor  [thomas-aquinas]
+       03-08 Black-letter
+03-10  St Kessog, bishop  [kessog]
+       03-10 Black-letter
+03-18  St Cyril, bishop of Jerusalem  [cyril-of-jerusalem]
+       03-18 Black-letter
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       03-19 Black-letter
+03-20  St Cuthbert, bishop of Lindisfarne  [cuthbert]
+       03-20 Black-letter
+04-01  St Gilbert, bishop of Caithness  [gilbert-of-caithness]
+       04-01 Black-letter
+04-11  St Leo the Great, pope  [leo-the-great]
+       04-11 Black-letter
+04-13  St Justin Martyr  [justin-martyr]
+       04-13 Black-letter
+04-16  St Magnus, earl of Orkney and martyr  [magnus-of-orkney]
+       04-16 Black-letter
+04-17  St Donnan, abbot and martyr  [donnan]
+       04-17 Black-letter
+04-20  St Serf, bishop  [serf]
+       04-20 Black-letter
+04-21  St Anselm, archbishop of Canterbury  [anselm]
+       04-21 Black-letter
+04-21  St Maelrubha, abbot of Applecross  [maelrubha]
+       04-21 Black-letter
+04-30  St Catherine of Siena, virgin  [catherine-of-siena]
+       04-30 Black-letter
+05-02  St Athanasius, bishop of Alexandria, doctor  [athanasius]
+       05-02 Black-letter
+05-04  St Monica, widow  [monica]
+       05-04 Black-letter
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       05-09 Black-letter
+05-25  St Aldhelm, bishop of Sherborne  [aldhelm]
+       05-25 Black-letter
+06-12  St Ternan, bishop  [ternan]
+       06-12 Black-letter
+06-14  St Basil the Great, bishop of Caesarea, doctor  [basil-the-great]
+       06-14 Black-letter
+06-20  St Fillan, abbot  [fillan]
+       06-20 Black-letter
+06-25  St Moluag, bishop of Lismore  [moluag]
+       06-25 Black-letter
+06-28  St Irenaeus, bishop of Lyons  [irenaeus]
+       06-28 Black-letter
+07-06  St Palladius, bishop and confessor  [palladius]
+       07-06 Black-letter
+07-29  St Olaf (Olave), king of Norway and martyr  [olaf]
+       07-29 Black-letter
+08-05  St Oswald, king of Northumbria and martyr  [oswald-king-martyr]
+       08-05 Black-letter
+08-15  Assumption (Falling Asleep) of the B.V.M.  [bvm-assumption]
+       08-15 Black-letter, proper
+08-20  St Bernard, abbot of Clairvaux and doctor  [bernard-of-clairvaux]
+       08-20 Black-letter
+08-25  St Ebba, abbess of Coldingham  [ebba-of-coldingham]
+       08-25 Black-letter
+08-31  St Aidan, bishop of Lindisfarne  [aidan]
+       08-31 Black-letter
+09-09  St Boisil, prior of Melrose  [boisil]
+       09-09 Black-letter
+09-09  St Ciaran (Kiaran), abbot of Clonmacnoise  [ciaran-of-clonmacnoise]
+       09-09 Black-letter
+09-19  St Theodore of Tarsus, archbishop of Canterbury  [theodore-of-canterbury]
+       09-19 Black-letter
+09-23  St Adamnan (Adomnán), abbot of Iona  [adamnan]
+       09-23 Black-letter
+09-25  St Finbarr, bishop (of Caithness)  [finbarr]
+       09-25 Black-letter
+10-04  St Francis of Assisi  [francis-of-assisi]
+       10-04 Black-letter
+10-11  St Canice (Kenneth), abbot  [canice]
+       10-11 Black-letter
+10-13  St Congan, confessor  [congan]
+       10-13 Black-letter
+11-02  Commemoration of All Souls  [all-souls]
+       11-02 Black-letter, proper
+11-08  St Gervadius (Gerardine), confessor  [gervadius]
+       11-08 Black-letter
+11-08  Saints, Martyrs and Doctors of the Church of England (1929: of Scotland, England, Wales and Ireland)  [saints-martyrs-doctors-of-england]
+       11-08 Black-letter
+11-12  St Machar, bishop and confessor  [machar]
+       11-12 Black-letter
+11-13  St Devenic, confessor  [devenic]
+       11-13 Black-letter
+11-15  St Fergus, bishop and confessor  [fergus]
+       11-15 Black-letter
+11-18  St Hilda, abbess of Whitby  [hilda]
+       11-18 Black-letter
+12-04  Clement of Alexandria, doctor  [clement-of-alexandria]
+       12-04 Black-letter
+12-14  St Drostan, abbot of Deer  [drostan]
+       12-14 Black-letter
+12-17  St Ignatius, bishop of Antioch and martyr  [ignatius-of-antioch]
+       12-17 Black-letter
+
+SUBTRACTED from 1912 Scottish BCP (32)
+--------------------
+01-08  St Lucian, priest, and companions, martyrs  [lucian-of-beauvais]
+       01-08 Black-letter
+01-18  St Prisca, virgin and martyr  [prisca]
+       01-18 Black-letter
+02-01  Vigil / Fast before the Purification  [vigil-bvm-purification]
+       02-01 Fast
+02-03  St Blaise (Blasius), bishop of Sebaste and martyr  [blaise]
+       02-03 Black-letter
+02-05  St Agatha, virgin and martyr  [agatha]
+       02-05 Black-letter
+02-14  St Valentine, priest and martyr  [valentine]
+       02-14 Black-letter
+02-23  Vigil / Fast of St Matthias  [vigil-matthias]
+       02-23 Fast
+03-18  St Edward, king of the West Saxons and martyr  [edward-king-martyr]
+       03-18 Black-letter
+03-24  Vigil/fast of the Annunciation  [vigil-bvm-annunciation]
+       03-24 Fast
+04-03  St Richard, bishop of Chichester  [richard-of-chichester]
+       04-03 Black-letter
+05-03  Invention (Finding) of the Holy Cross  [cross-invention]
+       05-03 Black-letter
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       06-01 Black-letter
+06-20  Translation of St Edward, king (of the West Saxons) and martyr  [edward-king-martyr-translation]
+       06-20 Black-letter
+06-23  Vigil of the Nativity of St John the Baptist  [vigil-john-baptist-nativity]
+       06-23 Fast
+06-28  Vigil of SS Peter and Paul  [vigil-peter-and-paul]
+       06-28 Fast
+07-04  Translation (and Ordination) of St Martin of Tours  [martin-translation]
+       07-04 Black-letter
+07-24  Vigil of St James  [vigil-james-the-great]
+       07-24 Fast
+08-23  Vigil of St Bartholomew  [vigil-bartholomew]
+       08-23 Fast
+09-07  St Evurtius (Enurchus), bishop of Orleans  [evurtius]
+       09-07 Black-letter
+09-17  St Lambert, bishop of Maastricht, martyr  [lambert-of-maastricht]
+       09-17 Black-letter
+09-20  Vigil of St Matthew  [vigil-matthew]
+       09-20 Fast
+10-06  St Faith, virgin and martyr (of Agen/Aquitaine)  [faith]
+       10-06 Black-letter
+10-25  SS Crispin and Crispinian, martyrs  [crispin-and-crispinian]
+       10-25 Black-letter
+10-27  Vigil of SS Simon and Jude  [vigil-simon-and-jude]
+       10-27 Fast
+10-31  Vigil of All Saints  [vigil-all-saints]
+       10-31 Fast
+11-13  St Brice, bishop of Tours  [brice]
+       11-13 Black-letter
+11-15  St Machutus (Malo, Maclou), bishop of Aleth  [machutus]
+       11-15 Black-letter
+11-29  Vigil of St Andrew  [vigil-andrew]
+       11-29 Fast
+12-13  St Lucy, virgin and martyr  [lucy]
+       12-13 Black-letter
+12-20  Vigil of St Thomas, apostle  [vigil-thomas-apostle]
+       12-20 Fast
+12-24  Vigil of Christmas  [vigil-lord-nativity]
+       12-24 Fast
+12-31  St Sylvester I, pope and confessor  [sylvester-pope]
+       12-31 Black-letter
+
+MOVED (2)
+--------------------
+06-17  St Alban, protomartyr of Britain  [alban]
+       1912 Scottish BCP: 06-17 Black-letter  ->  1929 Scottish BCP: 06-22 Black-letter
+09-26  St Cyprian, bishop of Carthage, martyr  [cyprian-of-carthage]
+       1912 Scottish BCP: 09-26 Black-letter  ->  1929 Scottish BCP: 09-13 Black-letter
+
+TIER CHANGED (0)
+--------------------
+
+1928 Proposed BCP  ->  1929 Scottish BCP
+========================================
+Added 41, subtracted 9, kept 98 (of which moved 2, tier changed 6)
+
+ADDED in 1929 Scottish BCP (41)
+--------------------
+01-11  St David, king of Scotland  [david-of-scotland]
+       01-11 Black-letter
+01-13  St Kentigern (Mungo), bishop of Glasgow  [kentigern]
+       01-13 Red-letter
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       01-24 Black-letter
+01-30  King Charles the Martyr (30 Jan)  [state-charles-martyr]
+       01-30 Black-letter
+02-01  St Brigid (Bride), abbess of Kildare  [brigid-of-kildare]
+       02-01 Black-letter
+02-06  St Titus, bishop  [titus]
+       02-06 Black-letter
+02-11  St Finnian, bishop of Moville  [finnian-of-moville]
+       02-11 Black-letter
+02-17  St Finan, bishop of Lindisfarne  [finan-of-lindisfarne]
+       02-17 Black-letter
+02-18  St Colman, bishop of Lindisfarne  [colman-of-lindisfarne]
+       02-18 Black-letter
+03-01  St Marnan (Ernin), bishop  [marnan]
+       03-01 Black-letter
+03-06  St Baldred, confessor  [baldred]
+       03-06 Black-letter
+03-08  St Thomas Aquinas, doctor  [thomas-aquinas]
+       03-08 Black-letter
+03-10  St Kessog, bishop  [kessog]
+       03-10 Black-letter
+03-18  St Cyril, bishop of Jerusalem  [cyril-of-jerusalem]
+       03-18 Black-letter
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       03-19 Black-letter
+04-01  St Gilbert, bishop of Caithness  [gilbert-of-caithness]
+       04-01 Black-letter
+04-13  St Justin Martyr  [justin-martyr]
+       04-13 Black-letter
+04-16  St Magnus, earl of Orkney and martyr  [magnus-of-orkney]
+       04-16 Black-letter
+04-17  St Donnan, abbot and martyr  [donnan]
+       04-17 Black-letter
+04-20  St Serf, bishop  [serf]
+       04-20 Black-letter
+04-21  St Maelrubha, abbot of Applecross  [maelrubha]
+       04-21 Black-letter
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       05-09 Black-letter
+06-12  St Ternan, bishop  [ternan]
+       06-12 Black-letter
+06-20  St Fillan, abbot  [fillan]
+       06-20 Black-letter
+06-25  St Moluag, bishop of Lismore  [moluag]
+       06-25 Black-letter
+07-06  St Palladius, bishop and confessor  [palladius]
+       07-06 Black-letter
+07-29  St Olaf (Olave), king of Norway and martyr  [olaf]
+       07-29 Black-letter
+08-15  Assumption (Falling Asleep) of the B.V.M.  [bvm-assumption]
+       08-15 Black-letter, proper
+08-25  St Ebba, abbess of Coldingham  [ebba-of-coldingham]
+       08-25 Black-letter
+09-09  St Boisil, prior of Melrose  [boisil]
+       09-09 Black-letter
+09-09  St Ciaran (Kiaran), abbot of Clonmacnoise  [ciaran-of-clonmacnoise]
+       09-09 Black-letter
+09-23  St Adamnan (Adomnán), abbot of Iona  [adamnan]
+       09-23 Black-letter
+09-25  St Finbarr, bishop (of Caithness)  [finbarr]
+       09-25 Black-letter
+10-11  St Canice (Kenneth), abbot  [canice]
+       10-11 Black-letter
+10-13  St Congan, confessor  [congan]
+       10-13 Black-letter
+11-08  St Gervadius (Gerardine), confessor  [gervadius]
+       11-08 Black-letter
+11-12  St Machar, bishop and confessor  [machar]
+       11-12 Black-letter
+11-13  St Devenic, confessor  [devenic]
+       11-13 Black-letter
+11-15  St Fergus, bishop and confessor  [fergus]
+       11-15 Black-letter
+11-16  St Margaret, queen of Scotland, widow  [margaret-of-scotland]
+       11-16 Red-letter
+12-14  St Drostan, abbot of Deer  [drostan]
+       12-14 Black-letter
+
+SUBTRACTED from 1928 Proposed BCP (9)
+--------------------
+02-03  St Ansgar (Anskar), bishop, apostle of Sweden  [ansgar]
+       02-03 Lesser Feast
+04-03  St Richard, bishop of Chichester  [richard-of-chichester]
+       04-03 Lesser Feast
+06-23  Vigil of the Nativity of St John the Baptist  [vigil-john-baptist-nativity]
+       06-23 Vigil
+10-06  St Faith, virgin and martyr (of Agen/Aquitaine)  [faith]
+       10-06 Lesser Feast
+10-25  SS Crispin and Crispinian, martyrs  [crispin-and-crispinian]
+       10-25 Lesser Feast
+10-26  Alfred the Great, King of the West Saxons  [alfred-the-great]
+       10-26 Lesser Feast
+10-31  Vigil of All Saints  [vigil-all-saints]
+       10-31 Vigil
+11-29  Vigil of St Andrew  [vigil-andrew]
+       11-29 Vigil
+12-24  Vigil of Christmas  [vigil-lord-nativity]
+       12-24 Vigil
+
+MOVED (2)
+--------------------
+11-16  St Hugh, bishop of Lincoln  [hugh-of-lincoln]
+       1928 Proposed BCP: 11-16 Lesser Feast  ->  1929 Scottish BCP: 11-17 Black-letter
+11-17  St Hilda, abbess of Whitby  [hilda]
+       1928 Proposed BCP: 11-17 Lesser Feast  ->  1929 Scottish BCP: 11-18 Black-letter
+
+TIER CHANGED (6)
+--------------------
+03-17  St Patrick, bishop, apostle of Ireland  [patrick]
+       1928 Proposed BCP: 03-17 Lesser Feast [minor]  ->  1929 Scottish BCP: 03-17 Red-letter [major]
+06-09  St Columba, abbot of Iona  [columba]
+       1928 Proposed BCP: 06-09 Lesser Feast [minor]  ->  1929 Scottish BCP: 06-09 Red-letter [major]
+07-22  St Mary Magdalene  [mary-magdalene]
+       1928 Proposed BCP: 07-22 Greater Feast [major]  ->  1929 Scottish BCP: 07-22 Black-letter, proper [minor]
+08-01  Lammas Day  [lammas]
+       1928 Proposed BCP: 08-01 Memorandum [unranked]  ->  1929 Scottish BCP: 08-01 Black-letter, proper [minor]
+09-16  St Ninian, bishop of Candida Casa (Galloway)  [ninian]
+       1928 Proposed BCP: 09-16 Lesser Feast [minor]  ->  1929 Scottish BCP: 09-16 Red-letter [major]
+12-16  O Sapientia (first Advent antiphon)  [o-sapientia]
+       1928 Proposed BCP: 12-16 Memorandum [unranked]  ->  1929 Scottish BCP: 12-16 Black-letter [minor]
+
+1912 Scottish BCP + 1928 Proposed BCP  ->  1929 Scottish BCP
+============================================================
+New in 1929 Scottish BCP (in neither parent): 39; dropped: 7 in both 1912 Scottish BCP and 1928 Proposed BCP, 25 in 1912 Scottish BCP only, 2 in 1928 Proposed BCP only
+
+NEW in 1929 Scottish BCP, in neither parent (39)
+--------------------
+01-11  St David, king of Scotland  [david-of-scotland]
+       01-11 Black-letter
+01-24  St Timothy, bishop of Ephesus and martyr  [timothy]
+       01-24 Black-letter
+01-30  King Charles the Martyr (30 Jan)  [state-charles-martyr]
+       01-30 Black-letter
+02-01  St Brigid (Bride), abbess of Kildare  [brigid-of-kildare]
+       02-01 Black-letter
+02-06  St Titus, bishop  [titus]
+       02-06 Black-letter
+02-11  St Finnian, bishop of Moville  [finnian-of-moville]
+       02-11 Black-letter
+02-17  St Finan, bishop of Lindisfarne  [finan-of-lindisfarne]
+       02-17 Black-letter
+02-18  St Colman, bishop of Lindisfarne  [colman-of-lindisfarne]
+       02-18 Black-letter
+03-01  St Marnan (Ernin), bishop  [marnan]
+       03-01 Black-letter
+03-06  St Baldred, confessor  [baldred]
+       03-06 Black-letter
+03-08  St Thomas Aquinas, doctor  [thomas-aquinas]
+       03-08 Black-letter
+03-10  St Kessog, bishop  [kessog]
+       03-10 Black-letter
+03-18  St Cyril, bishop of Jerusalem  [cyril-of-jerusalem]
+       03-18 Black-letter
+03-19  St Joseph, spouse of the B.V.M.  [joseph-spouse-bvm]
+       03-19 Black-letter
+04-01  St Gilbert, bishop of Caithness  [gilbert-of-caithness]
+       04-01 Black-letter
+04-13  St Justin Martyr  [justin-martyr]
+       04-13 Black-letter
+04-16  St Magnus, earl of Orkney and martyr  [magnus-of-orkney]
+       04-16 Black-letter
+04-17  St Donnan, abbot and martyr  [donnan]
+       04-17 Black-letter
+04-20  St Serf, bishop  [serf]
+       04-20 Black-letter
+04-21  St Maelrubha, abbot of Applecross  [maelrubha]
+       04-21 Black-letter
+05-09  St Gregory of Nazianzus, bishop, doctor  [gregory-nazianzen]
+       05-09 Black-letter
+06-12  St Ternan, bishop  [ternan]
+       06-12 Black-letter
+06-20  St Fillan, abbot  [fillan]
+       06-20 Black-letter
+06-25  St Moluag, bishop of Lismore  [moluag]
+       06-25 Black-letter
+07-06  St Palladius, bishop and confessor  [palladius]
+       07-06 Black-letter
+07-29  St Olaf (Olave), king of Norway and martyr  [olaf]
+       07-29 Black-letter
+08-15  Assumption (Falling Asleep) of the B.V.M.  [bvm-assumption]
+       08-15 Black-letter, proper
+08-25  St Ebba, abbess of Coldingham  [ebba-of-coldingham]
+       08-25 Black-letter
+09-09  St Boisil, prior of Melrose  [boisil]
+       09-09 Black-letter
+09-09  St Ciaran (Kiaran), abbot of Clonmacnoise  [ciaran-of-clonmacnoise]
+       09-09 Black-letter
+09-23  St Adamnan (Adomnán), abbot of Iona  [adamnan]
+       09-23 Black-letter
+09-25  St Finbarr, bishop (of Caithness)  [finbarr]
+       09-25 Black-letter
+10-11  St Canice (Kenneth), abbot  [canice]
+       10-11 Black-letter
+10-13  St Congan, confessor  [congan]
+       10-13 Black-letter
+11-08  St Gervadius (Gerardine), confessor  [gervadius]
+       11-08 Black-letter
+11-12  St Machar, bishop and confessor  [machar]
+       11-12 Black-letter
+11-13  St Devenic, confessor  [devenic]
+       11-13 Black-letter
+11-15  St Fergus, bishop and confessor  [fergus]
+       11-15 Black-letter
+12-14  St Drostan, abbot of Deer  [drostan]
+       12-14 Black-letter
+
+DROPPED by 1929 Scottish BCP: in both 1912 Scottish BCP and 1928 Proposed BCP (7)
+--------------------
+04-03  St Richard, bishop of Chichester  [richard-of-chichester]
+       04-03 Black-letter
+06-23  Vigil of the Nativity of St John the Baptist  [vigil-john-baptist-nativity]
+       06-23 Fast
+10-06  St Faith, virgin and martyr (of Agen/Aquitaine)  [faith]
+       10-06 Black-letter
+10-25  SS Crispin and Crispinian, martyrs  [crispin-and-crispinian]
+       10-25 Black-letter
+10-31  Vigil of All Saints  [vigil-all-saints]
+       10-31 Fast
+11-29  Vigil of St Andrew  [vigil-andrew]
+       11-29 Fast
+12-24  Vigil of Christmas  [vigil-lord-nativity]
+       12-24 Fast
+
+DROPPED by 1929 Scottish BCP: in 1912 Scottish BCP only (25)
+--------------------
+01-08  St Lucian, priest, and companions, martyrs  [lucian-of-beauvais]
+       01-08 Black-letter
+01-18  St Prisca, virgin and martyr  [prisca]
+       01-18 Black-letter
+02-01  Vigil / Fast before the Purification  [vigil-bvm-purification]
+       02-01 Fast
+02-03  St Blaise (Blasius), bishop of Sebaste and martyr  [blaise]
+       02-03 Black-letter
+02-05  St Agatha, virgin and martyr  [agatha]
+       02-05 Black-letter
+02-14  St Valentine, priest and martyr  [valentine]
+       02-14 Black-letter
+02-23  Vigil / Fast of St Matthias  [vigil-matthias]
+       02-23 Fast
+03-18  St Edward, king of the West Saxons and martyr  [edward-king-martyr]
+       03-18 Black-letter
+03-24  Vigil/fast of the Annunciation  [vigil-bvm-annunciation]
+       03-24 Fast
+05-03  Invention (Finding) of the Holy Cross  [cross-invention]
+       05-03 Black-letter
+06-01  St Nicomedes, priest and martyr  [nicomedes]
+       06-01 Black-letter
+06-20  Translation of St Edward, king (of the West Saxons) and martyr  [edward-king-martyr-translation]
+       06-20 Black-letter
+06-28  Vigil of SS Peter and Paul  [vigil-peter-and-paul]
+       06-28 Fast
+07-04  Translation (and Ordination) of St Martin of Tours  [martin-translation]
+       07-04 Black-letter
+07-24  Vigil of St James  [vigil-james-the-great]
+       07-24 Fast
+08-23  Vigil of St Bartholomew  [vigil-bartholomew]
+       08-23 Fast
+09-07  St Evurtius (Enurchus), bishop of Orleans  [evurtius]
+       09-07 Black-letter
+09-17  St Lambert, bishop of Maastricht, martyr  [lambert-of-maastricht]
+       09-17 Black-letter
+09-20  Vigil of St Matthew  [vigil-matthew]
+       09-20 Fast
+10-27  Vigil of SS Simon and Jude  [vigil-simon-and-jude]
+       10-27 Fast
+11-13  St Brice, bishop of Tours  [brice]
+       11-13 Black-letter
+11-15  St Machutus (Malo, Maclou), bishop of Aleth  [machutus]
+       11-15 Black-letter
+12-13  St Lucy, virgin and martyr  [lucy]
+       12-13 Black-letter
+12-20  Vigil of St Thomas, apostle  [vigil-thomas-apostle]
+       12-20 Fast
+12-31  St Sylvester I, pope and confessor  [sylvester-pope]
+       12-31 Black-letter
+
+DROPPED by 1929 Scottish BCP: in 1928 Proposed BCP only (2)
+--------------------
+02-03  St Ansgar (Anskar), bishop, apostle of Sweden  [ansgar]
+       02-03 Lesser Feast
+10-26  Alfred the Great, King of the West Saxons  [alfred-the-great]
+       10-26 Lesser Feast

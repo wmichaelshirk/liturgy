@@ -1,0 +1,146 @@
+Kalendar: The Book of Common Prayer (1662)
+Sources: https://archive.org/details/bookofcommonpray00chur_4 (Baskerville, Cambridge 1762 printing of the 1662 text; Kalendar read from the archive.org OCR text, linked from https://justus.anglican.org/resources/bcp/1662/baskerville.htm); https://web.archive.org/web/2022/https://www.churchofengland.org/sites/default/files/2021-07/bcp-the-calendar.pdf (Church of England, BCP "The Calendar, with the Table of Lessons"); http://www.eskimo.com/~lhowell/bcp1662/info/cal_1871/ (L. Howell's 1662 BCP, Calendar with 1871 Table of Lessons); http://www.eskimo.com/~lhowell/bcp1662/info/tables/rules.html (Table of all the Feasts; Table of the Vigils, Fasts, and Days of Abstinence)
+Ranks: Red-letter — Holy-day with proper Collect, Epistle and Gospel (listed in the "Table of all the Feasts that are to be observed")
+       Black-letter — name in the Kalendar only, without proper Collect, Epistle and Gospel
+       Fast — "Fast" printed in the Kalendar against the Even or Vigil of a red-letter day (per the "Table of the Vigils, Fasts, and Days of Abstinence")
+       State — State commemoration printed in the Kalendar of pre-1859 printings, with its own annexed Form of Prayer (removed 1859)
+
+JANUARY
+01  The Circumcision of our Lord  [Red-letter]
+06  The Epiphany of our Lord  [Red-letter]
+08  Lucian, Priest and Martyr  [Black-letter]
+13  Hilary, Bishop and Confessor  [Black-letter]
+18  Prisca, Roman Virgin and Martyr  [Black-letter]
+20  Fabian, Bishop of Rome and Martyr  [Black-letter]
+21  Agnes, Roman Virgin and Martyr  [Black-letter]
+22  Vincent, Spanish Deacon and Martyr  [Black-letter]
+25  The Conversion of St. Paul  [Red-letter]
+30  King Charles, Martyr  [State]
+
+FEBRUARY
+01  Fast  [Fast]
+02  Purification of Mary the Blessed Virgin  [Red-letter]
+03  Blasius, Bishop and Martyr  [Black-letter]
+05  Agatha, a Sicilian Virgin and Martyr  [Black-letter]
+14  Valentine, Bishop and Martyr  [Black-letter]
+23  Fast  [Fast]
+24  St. Matthias, Apostle and Martyr  [Red-letter]
+
+MARCH
+01  David, Archbishop of Menevia  [Black-letter]
+02  Cedde, or Chad, Bishop of Litchfield  [Black-letter]
+07  Perpetua, Mauritanian Martyr  [Black-letter]
+12  Gregory the Great, Bishop of Rome and Confessor  [Black-letter]
+18  Edward, King of the West Saxons  [Black-letter]
+21  Benedict, Abbot  [Black-letter]
+24  Fast  [Fast]
+25  Annunciation of the Blessed Virgin Mary  [Red-letter]
+
+APRIL
+03  Richard, Bishop of Chichester  [Black-letter]
+04  St. Ambrose, Bishop of Milan  [Black-letter]
+19  Alphege, Archbishop of Canterbury  [Black-letter]
+23  St. George, Martyr  [Black-letter]
+25  St. Mark, Evangelist and Martyr  [Red-letter]
+
+MAY
+01  St. Philip and St. James, Apostles and Martyrs  [Red-letter]
+03  Invention of the Cross  [Black-letter]
+06  St. John Evangelist ante Portam Latinam  [Black-letter]
+19  Dunstan, Archbishop of Canterbury  [Black-letter]
+26  Augustine, first Archbishop of Canterbury  [Black-letter]
+27  Venerable Bede, Presbyter  [Black-letter]
+29  King Charles II, Nativity and Return  [State]
+
+JUNE
+01  Nicomede, Roman Priest and Martyr  [Black-letter]
+05  Boniface, Bishop of Mentz and Martyr  [Black-letter]
+11  St. Barnabas, Apostle and Martyr  [Red-letter]
+17  St. Alban, Martyr  [Black-letter]
+20  Translation of Edward, King of the West Saxons  [Black-letter]
+23  Fast  [Fast]
+24  Nativity of St. John Baptist  [Red-letter]
+28  Fast  [Fast]
+29  St. Peter, Apostle and Martyr  [Red-letter]
+
+JULY
+02  Visitation of the Blessed Virgin Mary  [Black-letter]
+04  Translation of St. Martin, Bishop and Confessor  [Black-letter]
+15  Swithun, Bishop of Winchester, Translation  [Black-letter]
+20  Margaret, Virgin and Martyr at Antioch  [Black-letter]
+22  St. Mary Magdalen  [Black-letter]
+24  Fast  [Fast]
+25  St. James, Apostle and Martyr  [Red-letter]
+26  St. Anne, Mother to the Blessed Virgin Mary  [Black-letter]
+
+AUGUST
+01  Lammas Day  [Black-letter]
+06  Transfiguration of our Lord  [Black-letter]
+07  Name of Jesus  [Black-letter]
+10  St. Laurence, Archdeacon of Rome and Martyr  [Black-letter]
+23  Fast  [Fast]
+24  St. Bartholomew, Apostle and Martyr  [Red-letter]
+28  St. Augustine, Bishop of Hippo, Confessor and Doctor  [Black-letter]
+29  Beheading of St. John Baptist  [Black-letter]
+
+SEPTEMBER
+01  Giles, Abbot and Confessor  [Black-letter]
+07  Enurchus, Bishop of Orleans  [Black-letter]
+08  Nativity of the Blessed Virgin Mary  [Black-letter]
+14  Holy Cross Day  [Black-letter]
+17  Lambert, Bishop and Martyr  [Black-letter]
+20  Fast  [Fast]
+21  St. Matthew, Apostle and Evangelist  [Red-letter]
+26  St. Cyprian, Archbishop of Carthage and Martyr  [Black-letter]
+29  St. Michael and all Angels  [Red-letter]
+30  St. Jerome, Priest, Confessor and Doctor  [Black-letter]
+
+OCTOBER
+01  Remigius, Bishop of Rheims  [Black-letter]
+06  Faith, Virgin and Martyr  [Black-letter]
+09  St. Denys, Areopagite, Bishop and Martyr  [Black-letter]
+13  Translation of King Edward the Confessor  [Black-letter]
+17  Etheldreda, Virgin and Abbess of Ely  [Black-letter]
+18  St. Luke, Evangelist  [Red-letter]
+25  Crispin, Martyr  [Black-letter]
+27  Fast  [Fast]
+28  St. Simon and St. Jude, Apostles and Martyrs  [Red-letter]
+31  Fast  [Fast]
+
+NOVEMBER
+01  All Saints' Day  [Red-letter]
+05  Papists' Conspiracy  [State]
+06  Leonard, Confessor  [Black-letter]
+11  St. Martin, Bishop and Confessor  [Black-letter]
+13  Britius, Bishop  [Black-letter]
+15  Machutus, Bishop  [Black-letter]
+17  Hugh, Bishop of Lincoln  [Black-letter]
+20  Edmund, King and Martyr  [Black-letter]
+22  Cecilia, Virgin and Martyr  [Black-letter]
+23  St. Clement I, Bishop of Rome and Martyr  [Black-letter]
+25  Catharine, Virgin and Martyr  [Black-letter]
+29  Fast  [Fast]
+30  St. Andrew, Apostle and Martyr  [Red-letter]
+
+DECEMBER
+06  Nicolas, Bishop of Myra in Lycia  [Black-letter]
+08  Conception of the Blessed Virgin Mary  [Black-letter]
+13  Lucy, Virgin and Martyr  [Black-letter]
+16  O Sapientia  [Black-letter]
+20  Fast  [Fast]
+21  St. Thomas, Apostle and Martyr  [Red-letter]
+24  Fast  [Fast]
+25  Christmas Day  [Red-letter]
+26  St. Stephen, the first Martyr  [Red-letter]
+27  St. John, Apostle and Evangelist  [Red-letter]
+28  Innocents' Day  [Red-letter]
+31  Silvester, Bishop of Rome  [Black-letter]
+
+Notes:
+- Red-letter status follows the 1662 "Table of all the Feasts that are to be observed in the Church of England throughout the Year" (the fixed-date ones: Circumcision, Epiphany, Conversion of St. Paul, Purification, St. Matthias, Annunciation, St. Mark, SS. Philip and James, St. Barnabas, Nativity of St. John Baptist, St. Peter, St. James, St. Bartholomew, St. Matthew, St. Michael, St. Luke, SS. Simon and Jude, All Saints, St. Andrew, St. Thomas, Christmas, St. Stephen, St. John, Holy Innocents). All other named days are black-letter. Transfiguration (6 Aug), Name of Jesus (7 Aug), St. Mary Magdalen (22 Jul) and O Sapientia (16 Dec) are in the 1662 Kalendar as black-letter only (no proper Collect in 1662).
+- The Kalendar abbreviates names heavily (e.g. "Greg. M. B. of Rom. & C.", "Etheld. V. & Ab. of Ely", "S. Clem. 1st B. of R. & M."). They are written out here; where the sources expand them differently the wording above is a choice between them. Baskerville 1762 is the main text; the Church of England PDF expansions were used where they agree.
+- State days: the Baskerville 1762 Kalendar prints "King Charles, Martyr" (30 Jan), "K. Charles II. Nat. & R." (29 May) and "Papists Conspiracy" (5 Nov). These match the annexed State Services (Forms of Prayer for 30 Jan, 29 May and 5 Nov). They are not in the Church of England PDF or the Howell 1871-lessons edition, because the State Services and their Kalendar entries were removed by Act of Parliament in 1859. I have not checked whether the sealed 1662 manuscript Kalendar itself carries them, so they are given rank [State]. The Accession Service (25 Oct in 1762; it varies with the reigning sovereign) has a Form of Prayer, but it is NOT printed in the Kalendar, so it is not listed.
+- 3 Feb Blasius: in Baskerville 1762 ("Blasius, Bp. & Mart.") and the Church of England PDF ("Blasius, an Armenian B. and M."), but missing from the Howell (1871 lessons) page.
+- 7 Sep: "Enurchus, B. of Orleans" (Baskerville; Howell "Enurchus, Bishop") is the traditional 1662 spelling. The Church of England PDF corrects it to "Evurtius, Bp of Orleans".
+- Wording variants: 2 Feb Baskerville "Purification of Virg. Mary"; 25 Mar Church of England PDF "Annunciation of Mary"; 14 Feb Howell "Valentine, Bishop"; 21 Sep Church of England PDF "St. Matthew, Ap., Evang., and M."; 17 Oct Church of England PDF "Etheldrede, Virgin"; 22 Jul Baskerville "S. Mary Magdalene"; 8 Dec Baskerville "Concep. of the V. Mary"; 30 Sep Church of England PDF "St. Hierome"; 10 Aug Howell "St. Lawrence".
+- "Fast" lines are printed in the Kalendar on the Evens/Vigils of the red-letter days (1 Feb, 23 Feb, 24 Mar, 23 Jun, 28 Jun, 24 Jul, 23 Aug, 20 Sep, 27 Oct, 31 Oct, 29 Nov, 20 Dec, 24 Dec). Baskerville and the Church of England PDF agree on these. Moveable feasts and fasts (Easter cycle, Ember and Rogation days, Fridays) are omitted.
