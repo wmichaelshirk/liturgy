@@ -63,8 +63,22 @@ Done: the kalendar (12 pages, `make check` passes) in the agreed rank scheme;
 1928 Principal Feasts recorded; added feasts on filled days made Memories;
 years of death updated (YEARS OF DEATH in our kalendar's Notes).
 
+Under git since 2026-12-17; tag `kalendar-2026-12-17` is the kalendar as parked.
+
+Plan (agreed 2026-12-17): one repository for several books sharing style and texts.
+- Pocket books (`pocket.cls`): Diurnal, Book of Common Prayer, Primer.
+- 6x9" chant books (`chantbook.cls`, Gregorio): Hymnal, Missal, Processional,
+  Pontifical, Manual, sharing one corpus of `.gabc` files (`texts/chant/`),
+  compiled by the Makefile into `build/`, never beside the sources.
+- Layers: `house.sty` (every book), `ranks.sty`, components (`kalendar.sty`,
+  `chant.sty`), then `books/<name>/` for trim size and contents.
+- Undecided: text both with and without music (hymns, the Ordinary): keep a
+  plain copy, or extract the words from the `.gabc`.
+
 Open, in suggested order:
-1. Put the project under git (`build/` is already in .gitignore).
+1. Restructure into `common/`, `texts/`, `research/`, `books/diurnal/`, splitting
+   `diurnal.sty` into house, pocket and kalendar parts; the proof pages must
+   match the tagged build. Stop for review before any chant work.
 2. Check the shakier corrected years against the printed references (ODCC,
    Oxford Dictionary of Saints), Maclou c. 621 first. They were done from
    memory, not looked up.
