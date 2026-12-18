@@ -97,16 +97,34 @@ Plan (agreed 2026-12-17): one repository for several books sharing style and tex
   compiled by the Makefile into `build/`, never beside the sources.
 - Layers: `house.sty` (every book), `ranks.sty`, components (`kalendar.sty`,
   `chant.sty`), then `books/<name>/` for trim size and contents.
+- Hymnal and Processional overlap heavily (decided 2026-12-17):
+  - Hymnal: hymns, processions, sequences and anthems, to sing the Prayer Book;
+    follows prayer-book.txt.
+  - Processional: the English Use counterpart; the same processions, sequences
+    and anthems, but no hymns (those are in the breviary); follows english-use.txt.
+  - So the chant corpus is arranged by kind (`hymns/`, `processions/`,
+    `sequences/`, `anthems/`), each piece in one file used by both books.
+    Which day a piece is sung on belongs to each book's own contents list, not
+    to the piece, since the two kalendars differ.
 - Undecided: text both with and without music (hymns, the Ordinary): keep a
   plain copy, or extract the words from the `.gabc`.
+- Undecided: the language of each chant book (English, Latin, or both), which
+  decides whether the Hymnal and Processional share files or only melodies.
+
+Priorities (2026-12-17):
+- First: the Prayer Book, built up slowly. Add its content a part at a time,
+  proofread each part, and keep the styles clean and maintainable: every new
+  kind of text gets its meaning-level markup and one place for its look, as the
+  kalendar does with kal2tex/ranks.sty.
+- Then, soon: the chant books, the Hymnal and Processional first.
 
 Open, in suggested order:
-1. Restructure: done 2026-12-17; the proof pages match the tagged build.
-   Next: `chantbook.cls`, `chant.sty`, one test page with a hymn.
+1. The Prayer Book's next part (not yet chosen).
 2. Check the shakier corrected years against the printed references (ODCC,
    Oxford Dictionary of Saints), Maclou c. 621 first. They were done from
    memory, not looked up.
-3. Next pages: a table of moveable feasts, and a key to the ranks, typefaces
-   and abbreviations.
-4. The 1570, Humbert and Sarum kalendars build to 21-24 pages and log some
+3. Next kalendar pages: a table of moveable feasts, and a key to the ranks,
+   typefaces and abbreviations.
+4. Chant: `chantbook.cls`, `chant.sty`, one test page with a hymn.
+5. The 1570, Humbert and Sarum kalendars build to 21-24 pages and log some
    overfull lines; fix only if they are to be printed.
