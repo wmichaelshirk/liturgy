@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Turn a kalendar text file into LaTeX markup for book/.
+"""Turn a kalendar text file into LaTeX markup for common/tex/kalendar.sty.
 
     kal2tex.py KALENDAR.txt NOTES.tsv OUT.tex
 
 Emits meaning, never appearance: every feast becomes
-\\Feast{rank}{name}{rest}{rank as printed}, and book/ranks.sty decides how a
+\\Feast{rank}{name}{rest}{rank as printed}, and common/tex/ranks.sty decides how a
 rank looks. Roman dates and dominical letters are computed, not stored.
 Stops with an error on any line or rank it does not understand.
 """

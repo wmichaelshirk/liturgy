@@ -1,0 +1,27 @@
+% House style: what every book shares, whatever its size.
+% Type, colour, folios. The page is the class's (pocket.cls, chantbook.cls);
+% how each rank looks is in ranks.sty.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{house}[2026/12/17 House style]
+
+% ---- Type: EB Garamond (TeX Live's), old-style figures, true small capitals
+\RequirePackage{fontspec}
+\setmainfont{EBGaramond}[Extension=.otf, UprightFont=*-Regular,
+  ItalicFont=*-Italic, BoldFont=*-Bold, BoldItalicFont=*-BoldItalic,
+  Numbers=OldStyle, Ligatures=TeX,
+  SmallCapsFeatures={LetterSpace=3}]
+\RequirePackage{microtype}
+\RequirePackage{xcolor}
+\definecolor{Rubric}{cmyk}{0,.92,.85,.12}
+\frenchspacing
+
+% Caps and small caps: capitals stay, lower case becomes small capitals.
+\newcommand\CapsSmall[1]{{\scshape #1}}
+
+% ---- Folios in parentheses, as Palmer
+\newcommand\ps@folio{\let\@oddhead\@empty \let\@evenhead\@empty
+  \def\@oddfoot{\hfil\normalfont\small(\thepage)\hfil}\let\@evenfoot\@oddfoot}
+\pagestyle{folio}
+\setlength\parindent{0pt}
+\raggedbottom
+\endinput

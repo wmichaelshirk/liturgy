@@ -1,33 +1,9 @@
-% Page, type and kalendar layout. How each rank looks is in ranks.sty.
+% The kalendar: one month to a page, in Palmer's columns. Fed by the markup
+% tools/kal2tex.py writes. How each rank looks is in ranks.sty.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{diurnal}[2026/12/16 Pocket diurnal]
-
-% ---- Page: foolscap octavo, 4 1/4 x 6 3/4 in
-\RequirePackage[paperwidth=4.25in, paperheight=6.75in,
-  inner=0.5in, outer=0.42in, top=0.42in, bottom=0.62in,
-  footskip=0.28in, nohead]{geometry}
-
-% ---- Type: EB Garamond (TeX Live's), old-style figures, true small capitals
-\RequirePackage{fontspec}
-\setmainfont{EBGaramond}[Extension=.otf, UprightFont=*-Regular,
-  ItalicFont=*-Italic, BoldFont=*-Bold, BoldItalicFont=*-BoldItalic,
-  Numbers=OldStyle, Ligatures=TeX,
-  SmallCapsFeatures={LetterSpace=3}]
-\RequirePackage{microtype}
-\RequirePackage{xcolor}
-\definecolor{Rubric}{cmyk}{0,.92,.85,.12}
+\ProvidesPackage{kalendar}[2026/12/17 Kalendar]
+\RequirePackage{house}
 \newcommand\KalSize{\fontsize{7.2}{9.7}\selectfont}
-\frenchspacing
-
-% Caps and small caps: capitals stay, lower case becomes small capitals.
-\newcommand\CapsSmall[1]{{\scshape #1}}
-
-% ---- Folios in parentheses, as Palmer
-\newcommand\ps@diurnal{\let\@oddhead\@empty \let\@evenhead\@empty
-  \def\@oddfoot{\hfil\normalfont\small(\thepage)\hfil}\let\@evenfoot\@oddfoot}
-\pagestyle{diurnal}
-\setlength\parindent{0pt}
-\raggedbottom
 
 % ---- Kalendar columns
 \newlength\KalNum    \setlength\KalNum{1.35em}    % day of the month
@@ -53,15 +29,15 @@
 \newcommand\KalDay[4]{%
   \par\hangafter=1 \hangindent=\dimexpr\KalLeft+\KalTurn\relax \noindent
   \hb@xt@\KalNum{\hss#1}\hskip.45em\relax
-  \hb@xt@\KalLetter{\Diurnal@letter{#2}\hss}%
+  \hb@xt@\KalLetter{\Kal@letter{#2}\hss}%
   \sbox\z@{#3}%
   \ifdim\wd\z@>\KalRoman \usebox\z@\hskip.9em plus.2em\relax
   \else \hb@xt@\KalRoman{\usebox\z@\hss}\fi
   \ignorespaces#4\par}
 % the dominical letter; every A (the letter of 1 January) in red
-\def\Diurnal@A{A}
-\newcommand\Diurnal@letter[1]{\def\@tempa{#1}%
-  \ifx\@tempa\Diurnal@A\textcolor{Rubric}{#1}\else#1\fi}
+\def\Kal@A{A}
+\newcommand\Kal@letter[1]{\def\@tempa{#1}%
+  \ifx\@tempa\Kal@A\textcolor{Rubric}{#1}\else#1\fi}
 \newcommand\RomanWord[1]{#1}
 \newcommand\RomanFirst[2]{#1 \textit{#2}}
 \newcommand\RomanDay[2]{\hb@xt@\KalNumeral{#1\hss}\ \textit{#2}}
@@ -77,18 +53,18 @@
 \newcommand\DayNote[1]{\textit{#1}}
 
 % \Feast*{rank}{name}{rest}{rank as printed};  * = Palmer's Supplement mark
-\newcommand\Feast{\@ifstar{\Diurnal@feast{*}}{\Diurnal@feast{}}}
-\newcommand\Diurnal@feast[5]{%
+\newcommand\Feast{\@ifstar{\Kal@feast{*}}{\Kal@feast{}}}
+\newcommand\Kal@feast[5]{%
   \ifcsname Rank@#2\endcsname\else
-    \PackageError{diurnal}{Unknown rank `#2'}{Declare it in ranks.sty.}\fi
+    \PackageError{kalendar}{Unknown rank `#2'}{Declare it in ranks.sty.}\fi
   #1\csname Rank@#2\endcsname{#3}{#4}%
   \if\relax\detokenize{#5}\relax\else\KalGap\textcolor{Rubric}{\textit{#5.}}\fi}
 % \DeclareRank{id}{code}: in code, #1 = the name, #2 = the rest of the entry
 \newcommand\DeclareRank[2]{\@namedef{Rank@#1}##1##2{#2}}
 % \DeclareRanks{id, id, ...}{code}: the same appearance for several ranks
 \newcommand\DeclareRanks[2]{%
-  \edef\Diurnal@ids{\zap@space#1 \@empty}%
-  \@for\Diurnal@id:=\Diurnal@ids\do{\DeclareRank{\Diurnal@id}{#2}}}
+  \edef\Kal@ids{\zap@space#1 \@empty}%
+  \@for\Kal@id:=\Kal@ids\do{\DeclareRank{\Kal@id}{#2}}}
 
 \RequirePackage{ranks}
 \endinput

@@ -1,13 +1,14 @@
-# Liturgy: a pocket diurnal
+# Liturgy: a shelf of books in one style
 
-Goal: typeset liturgical books (the kalendar first) as a small OUP volume of
-about 1920, modelled on G. H. Palmer's *Diurnal* (OUP, 1930).
+Goal: typeset liturgical books as OUP volumes of about 1920, modelled on
+G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
+6x9" chant books (Hymnal, Missal, Processional, Pontifical, Manual).
 
 ## Layout
 - `texts/kalendars/`: our two kalendars, the ones the books use.
   - `english-use.txt` (formerly q5): Palmer's Sarum kalendar revised, for the
-    breviary and missal books; the default input of the Diurnal.
-  - `prayer-book.txt` (formerly q4): 1662 enlarged, for the Prayer Book. Not
+    breviary and missal books. For now also the Prayer Book's kalendar.
+  - `prayer-book.txt` (formerly q4): 1662 enlarged, meant for the Prayer Book. Not
     yet typesettable: kal2tex and ranks.sty know only Palmer's ranks.
 - `research/kalendars/sources/*.txt`: transcriptions of printed books, for
   comparison only. Keep them as printed, even where the book is wrong. `*.pdf`
@@ -18,18 +19,28 @@ about 1920, modelled on G. H. Palmer's *Diurnal* (OUP, 1930).
   Palmer and the concordance (not its header or Notes).
 - `tools/kal2tex.py`: kalendar text -> LaTeX. Emits meaning only
   (`\Feast{rank}{name}{rest}{printed rank}`), never fonts or spacing.
-- `book/ranks.sty`: the only place a rank gets its appearance.
-- `book/diurnal.sty`: page, type, kalendar columns.
-- `book/kalendar-notes.tsv`: notes Palmer prints by date (limits of Easter etc.).
+- `texts/kalendars/day-notes.tsv`: notes Palmer prints by date (limits of
+  Easter etc.), shared by every kalendar.
+- `common/tex/`: style shared by the books. Found by LaTeX after the book's own
+  folder, so a book can override a file by putting its own copy there.
+  - `house.sty`: every book: EB Garamond, the Rubric red, small caps, folios.
+  - `ranks.sty`: the only place a rank gets its appearance.
+  - `pocket.cls`: the pocket page (foolscap octavo); loads house.
+  - `kalendar.sty`: a component: Palmer's kalendar columns, `\Feast`.
+- `books/<name>/<name>.tex`: one book; `book.mk` beside it gives its generated
+  inputs (`<name>_DEPS`) and expected page count (`<name>_PAGES`).
+  Now only `books/prayer-book/` (its kalendar).
 - `build/`: generated. Never edit; fix the source and rebuild.
 
 ## Commands
-- `make check`: build, then fail unless 12 pages, no overfull lines, no missing glyphs.
-- `make proof`: PNG of each page in `build/`. Look at the pages after any
+- `make check`: build every book, then fail unless each has its page count
+  (prayer-book: 12), no overfull lines, no missing glyphs. `make check-prayer-book`
+  for one.
+- `make proof`: PNG of each page in `build/<name>/`. Look at the pages after any
   visual change; a clean log does not mean a good page.
 - `make -B KALENDAR=research/kalendars/sources/sarum-palmer.txt check`: typeset Palmer's own
   kalendar, to compare with `research/kalendars/sources/diurnalkalendar.pdf`. It overwrites
-  `build/kalendar.pdf`; run `make -B check` afterwards. (Known difference:
+  `build/prayer-book/`; run `make -B check` afterwards. (Known difference:
   5 Jan, where Palmer joins two memories as "*Mems.* ... and ...".)
 
 ## House style (from the Palmer scan)
@@ -73,7 +84,7 @@ years of death updated (YEARS OF DEATH in english-use.txt's Notes).
 Under git since 2026-12-17; tag `kalendar-2026-12-17` is the kalendar as parked.
 
 Plan (agreed 2026-12-17): one repository for several books sharing style and texts.
-- Pocket books (`pocket.cls`): Diurnal, Book of Common Prayer, Primer.
+- Pocket books (`pocket.cls`): Book of Common Prayer, Primer.
 - 6x9" chant books (`chantbook.cls`, Gregorio): Hymnal, Missal, Processional,
   Pontifical, Manual, sharing one corpus of `.gabc` files (`texts/chant/`),
   compiled by the Makefile into `build/`, never beside the sources.
@@ -83,9 +94,10 @@ Plan (agreed 2026-12-17): one repository for several books sharing style and tex
   plain copy, or extract the words from the `.gabc`.
 
 Open, in suggested order:
-1. Restructure the rest (kalendars done 2026-12-17) into `common/`, `books/diurnal/`, splitting
-   `diurnal.sty` into house, pocket and kalendar parts; the proof pages must
-   match the tagged build. Stop for review before any chant work.
+1. Restructure: done 2026-12-17; the proof pages match the tagged build.
+   Next: `chantbook.cls`, `chant.sty`, one test page with a hymn. Undecided:
+   which kalendar the Prayer Book prints (english-use for now; prayer-book.txt
+   needs item 4 first).
 2. Check the shakier corrected years against the printed references (ODCC,
    Oxford Dictionary of Saints), Maclou c. 621 first. They were done from
    memory, not looked up.
