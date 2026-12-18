@@ -1,7 +1,9 @@
 Kalendar: A Proposed Kalendar — the 1662 Kalendar enlarged from the consensus of 1928, 1929, 1954, the Anglican Breviary (SK) and Palmer's additions to Sarum
 Sources: 1662-bcp.txt (base); 1928-proposed-bcp.txt; 1929-scottish-bcp.txt; 1954-south-african-bcp.txt; anglican-breviary-sk.txt; sarum-palmer.txt (its additions to Sarum only, per research/kalendars/comparison/q2-sarum-palmer.txt); concordance/concordance.tsv
-Ranks: Red-letter — as 1662 (Holy-day with proper Collect, Epistle and Gospel); unchanged from 1662
-       Black-letter — as 1662; also every added feast
+Ranks: in the terms of 1928 (decided 2026-12-17; see Notes, RANKS)
+       Greater Feast (principal) — a red-letter day of 1662 that 1928 names among the Principal Feasts (Christmas, Epiphany)
+       Greater Feast — every other red-letter day of 1662 (Holy-day with proper Collect, Epistle and Gospel)
+       Lesser Feast — a black-letter day of 1662; also every added feast
        Commemoration — Anglican worthies (after the 1954 Table VI commemorations)
        Fast — as 1662, on the Evens of the red-letter days
 Provenance: each entry ends with {sources}: 1662 = kept from 1662;
@@ -12,191 +14,201 @@ Provenance: each entry ends with {sources}: 1662 = kept from 1662;
 Formerly: research/kalendars/comparison/q4-proposed-kalendar.txt (renamed 2026-12-17)
 
 JANUARY
-01  The Circumcision of our Lord  [Red-letter]  {1662; 28 29 54 SK}
-06  The Epiphany of our Lord  [Red-letter]  {1662; 28 29 54 SK}
-08  Lucian, Priest and Martyr  [Black-letter]  {1662}
+01  The Circumcision of our Lord  [Greater Feast]  {1662; 28 29 54 SK}
+06  The Epiphany of our Lord  [Greater Feast (principal)]  {1662; 28 29 54 SK}
+08  Lucian, Priest and Martyr  [Lesser Feast]  {1662}
 10  William Laud, Archbishop of Canterbury, 1645  [Commemoration]  {54}
-13  Hilary, Bishop and Confessor  [Black-letter]  {1662; 28 29 54; SK on 14th}
-17  Antony, Abbot  [Black-letter]  {28 29 54 SK P}
-18  Prisca, Roman Virgin and Martyr  [Black-letter]  {1662}
-20  Fabian, Bishop of Rome, and Sebastian, Martyrs  [Black-letter]  {1662 enlarged; 54 SK}
-21  Agnes, Roman Virgin and Martyr  [Black-letter]  {1662; 28 29 54 SK}
-22  Vincent, Spanish Deacon and Martyr  [Black-letter]  {1662; 28 29 54 SK}
-24  Timothy, Bishop and Martyr  [Black-letter]  {29 54 SK P}
-25  The Conversion of St. Paul  [Red-letter]  {1662; 28 29 54 SK}
-26  Polycarp, Bishop of Smyrna and Martyr  [Black-letter]  {28 29 54 SK P}
-27  John Chrysostom, Bishop of Constantinople and Doctor  [Black-letter]  {28 29 54 SK P}
-29  Francis de Sales, Bishop of Geneva and Doctor  [Black-letter]  {SK P}
-30  Charles, King and Martyr, 1649  [Black-letter]  {1662 renamed; 29}
+13  Hilary, Bishop and Confessor  [Lesser Feast]  {1662; 28 29 54; SK on 14th}
+17  Antony, Abbot  [Lesser Feast]  {28 29 54 SK P}
+18  Prisca, Roman Virgin and Martyr  [Lesser Feast]  {1662}
+20  Fabian, Bishop of Rome, and Sebastian, Martyrs  [Lesser Feast]  {1662 enlarged; 54 SK}
+21  Agnes, Roman Virgin and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+22  Vincent, Spanish Deacon and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+24  Timothy, Bishop and Martyr  [Lesser Feast]  {29 54 SK P}
+25  The Conversion of St. Paul  [Greater Feast]  {1662; 28 29 54 SK}
+26  Polycarp, Bishop of Smyrna and Martyr  [Lesser Feast]  {28 29 54 SK P}
+27  John Chrysostom, Bishop of Constantinople and Doctor  [Lesser Feast]  {28 29 54 SK P}
+29  Francis de Sales, Bishop of Geneva and Doctor  [Lesser Feast]  {SK P}
+30  Charles, King and Martyr, 1649  [Lesser Feast]  {1662 renamed; 29}
 
 FEBRUARY
 01  Fast  [Fast]  {1662}
-02  Purification of Mary the Blessed Virgin  [Red-letter]  {1662; 28 29 54 SK}
-03  Blasius, Bishop and Martyr  [Black-letter]  {1662; SK}
-03  Ansgar, Archbishop of Hamburg, Apostle of the North  [Black-letter]  {28 54 SK}
-05  Agatha, a Sicilian Virgin and Martyr  [Black-letter]  {1662; 54 SK}
-06  Titus, Bishop  [Black-letter]  {29 SK; 54 on 4 Jan}
-09  Cyril, Patriarch of Alexandria and Doctor  [Black-letter]  {SK; Eastern Doctor}
-14  Valentine, Bishop and Martyr  [Black-letter]  {1662; 54}
+02  Purification of Mary the Blessed Virgin  [Greater Feast]  {1662; 28 29 54 SK}
+03  Blasius, Bishop and Martyr  [Lesser Feast]  {1662; SK}
+03  Ansgar, Archbishop of Hamburg, Apostle of the North  [Lesser Feast]  {28 54 SK}
+05  Agatha, a Sicilian Virgin and Martyr  [Lesser Feast]  {1662; 54 SK}
+06  Titus, Bishop  [Lesser Feast]  {29 SK; 54 on 4 Jan}
+09  Cyril, Patriarch of Alexandria and Doctor  [Lesser Feast]  {SK; Eastern Doctor}
+14  Valentine, Bishop and Martyr  [Lesser Feast]  {1662; 54}
 23  Fast  [Fast]  {1662; SK P}
-24  St. Matthias, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+24  St. Matthias, Apostle and Martyr  [Greater Feast]  {1662; 28 29 54 SK}
 27  George Herbert, Priest, 1633  [Commemoration]  {54}
 
 MARCH
-01  David, Archbishop of Menevia  [Black-letter]  {1662; 28 29 54 SK}
-07  Perpetua, Mauritanian Martyr  [Black-letter]  {1662; 28 29 54; SK on 6th}
-08  Thomas Aquinas, Priest and Doctor  [Black-letter]  {29 54; SK P on 7th}
-09  The Forty Martyrs of Sebaste  [Black-letter]  {P; SK on 10th}
-12  Gregory the Great, Bishop of Rome and Confessor  [Black-letter]  {1662; 28 29 54 SK}
-17  Patrick, Bishop, Apostle of Ireland  [Black-letter]  {28 29 54 SK P}
-18  Cyril, Bishop of Jerusalem and Doctor  [Black-letter]  {29 54 SK P}
-19  Joseph, Spouse of the Blessed Virgin Mary  [Black-letter]  {29 54 SK P}
+01  David, Archbishop of Menevia  [Lesser Feast]  {1662; 28 29 54 SK}
+07  Perpetua, Mauritanian Martyr  [Lesser Feast]  {1662; 28 29 54; SK on 6th}
+08  Thomas Aquinas, Priest and Doctor  [Lesser Feast]  {29 54; SK P on 7th}
+09  The Forty Martyrs of Sebaste  [Lesser Feast]  {P; SK on 10th}
+12  Gregory the Great, Bishop of Rome and Confessor  [Lesser Feast]  {1662; 28 29 54 SK}
+17  Patrick, Bishop, Apostle of Ireland  [Lesser Feast]  {28 29 54 SK P}
+18  Cyril, Bishop of Jerusalem and Doctor  [Lesser Feast]  {29 54 SK P}
+19  Joseph, Spouse of the Blessed Virgin Mary  [Lesser Feast]  {29 54 SK P}
 19  Thomas Ken, Bishop of Bath and Wells, 1711  [Commemoration]  {54}
-20  Cuthbert, Bishop of Lindisfarne  [Black-letter]  {28 29 54 SK}
-21  Benedict, Abbot  [Black-letter]  {1662; 28 29 54 SK}
+20  Cuthbert, Bishop of Lindisfarne  [Lesser Feast]  {28 29 54 SK}
+21  Benedict, Abbot  [Lesser Feast]  {1662; 28 29 54 SK}
 24  Fast  [Fast]  {1662}
-25  Annunciation of the Blessed Virgin Mary  [Red-letter]  {1662; 28 29 54 SK}
-27  John of Damascus, Priest and Doctor  [Black-letter]  {SK; P on 4 Dec}
+25  Annunciation of the Blessed Virgin Mary  [Greater Feast]  {1662; 28 29 54 SK}
+27  John of Damascus, Priest and Doctor  [Lesser Feast]  {SK; P on 4 Dec}
 29  John Keble, Priest, 1866  [Commemoration]  {54}
 
 APRIL
-04  St. Ambrose, Bishop of Milan  [Black-letter]  {1662; 28 29 54; SK on 7 Dec}
-04  Isidore, Bishop of Seville and Doctor  [Black-letter]  {SK; Doctor}
+04  St. Ambrose, Bishop of Milan  [Lesser Feast]  {1662; 28 29 54; SK on 7 Dec}
+04  Isidore, Bishop of Seville and Doctor  [Lesser Feast]  {SK; Doctor}
 06  William Law, Priest, 1761  [Commemoration]  {54}
-11  Leo the Great, Bishop of Rome and Doctor  [Black-letter]  {28 29 54 SK P}
+11  Leo the Great, Bishop of Rome and Doctor  [Lesser Feast]  {28 29 54 SK P}
 11  George Augustus Selwyn, Bishop, 1878  [Commemoration]  {54}
-14  Justin, Martyr  [Black-letter]  {54 SK; 29 on 13th}
-21  Anselm, Archbishop of Canterbury and Doctor  [Black-letter]  {28 29 54 SK P}
-23  St. George, Martyr  [Black-letter]  {1662; 28 29 54 SK}
-25  St. Mark, Evangelist and Martyr  [Red-letter]  {1662; 28 29 54 SK}
-30  Catherine of Siena, Virgin  [Black-letter]  {28 29 54 SK P}
+14  Justin, Martyr  [Lesser Feast]  {54 SK; 29 on 13th}
+21  Anselm, Archbishop of Canterbury and Doctor  [Lesser Feast]  {28 29 54 SK P}
+23  St. George, Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+25  St. Mark, Evangelist and Martyr  [Greater Feast]  {1662; 28 29 54 SK}
+30  Catherine of Siena, Virgin  [Lesser Feast]  {28 29 54 SK P}
 
 MAY
-01  St. Philip and St. James, Apostles and Martyrs  [Red-letter]  {1662; 28 29 54 SK}
-02  Athanasius, Bishop of Alexandria and Doctor  [Black-letter]  {28 29 54 SK P}
-03  Invention of the Cross  [Black-letter]  {1662; SK}
-04  Monica, Matron  [Black-letter]  {28 29 54 SK P}
-06  St. John Evangelist ante Portam Latinam  [Black-letter]  {1662; 28 29 54 SK}
-09  Gregory of Nazianzus, Bishop and Doctor  [Black-letter]  {29 54 SK P}
-19  Dunstan, Archbishop of Canterbury  [Black-letter]  {1662; 28 29 54 SK}
-26  Augustine, first Archbishop of Canterbury  [Black-letter]  {1662; 28 29 54 SK}
-27  Venerable Bede, Presbyter  [Black-letter]  {1662; 28 29 54 SK P}
+01  St. Philip and St. James, Apostles and Martyrs  [Greater Feast]  {1662; 28 29 54 SK}
+02  Athanasius, Bishop of Alexandria and Doctor  [Lesser Feast]  {28 29 54 SK P}
+03  Invention of the Cross  [Lesser Feast]  {1662; SK}
+04  Monica, Matron  [Lesser Feast]  {28 29 54 SK P}
+06  St. John Evangelist ante Portam Latinam  [Lesser Feast]  {1662; 28 29 54 SK}
+09  Gregory of Nazianzus, Bishop and Doctor  [Lesser Feast]  {29 54 SK P}
+19  Dunstan, Archbishop of Canterbury  [Lesser Feast]  {1662; 28 29 54 SK}
+26  Augustine, first Archbishop of Canterbury  [Lesser Feast]  {1662; 28 29 54 SK}
+27  Venerable Bede, Presbyter  [Lesser Feast]  {1662; 28 29 54 SK P}
 
 JUNE
-01  Nicomede, Roman Priest and Martyr  [Black-letter]  {1662}
-02  The Martyrs of Lyons (Pothinus, Blandina and companions)  [Black-letter]  {54 P}
-05  Boniface, Bishop of Mentz and Martyr  [Black-letter]  {1662; 28 29 54 SK}
-09  Columba, Abbot of Iona  [Black-letter]  {28 29 54 SK P}
-10  Margaret, Queen of Scotland  [Black-letter]  {54 SK P; 29 on 16 Nov}
-11  St. Barnabas, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
-13  Anthony of Padua, Priest and Doctor  [Black-letter]  {SK P}
-14  Basil the Great, Bishop of Caesarea and Doctor  [Black-letter]  {28 29 54 SK}
-18  Ephrem the Syrian, Deacon and Doctor  [Black-letter]  {SK; Eastern Doctor}
-22  St. Alban, Martyr  [Black-letter]  {1662 moved from 17th; 28 29 54 SK}
+01  Nicomede, Roman Priest and Martyr  [Lesser Feast]  {1662}
+02  The Martyrs of Lyons (Pothinus, Blandina and companions)  [Lesser Feast]  {54 P}
+05  Boniface, Bishop of Mentz and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+09  Columba, Abbot of Iona  [Lesser Feast]  {28 29 54 SK P}
+10  Margaret, Queen of Scotland  [Lesser Feast]  {54 SK P; 29 on 16 Nov}
+11  St. Barnabas, Apostle and Martyr  [Greater Feast]  {1662; 28 29 54 SK}
+13  Anthony of Padua, Priest and Doctor  [Lesser Feast]  {SK P}
+14  Basil the Great, Bishop of Caesarea and Doctor  [Lesser Feast]  {28 29 54 SK}
+18  Ephrem the Syrian, Deacon and Doctor  [Lesser Feast]  {SK; Eastern Doctor}
+22  St. Alban, Martyr  [Lesser Feast]  {1662 moved from 17th; 28 29 54 SK}
 23  Fast  [Fast]  {1662}
-24  Nativity of St. John Baptist  [Red-letter]  {1662; 28 29 54 SK}
-28  Irenaeus, Bishop of Lyons  [Black-letter]  {28 29 54 SK}
+24  Nativity of St. John Baptist  [Greater Feast]  {1662; 28 29 54 SK}
+28  Irenaeus, Bishop of Lyons  [Lesser Feast]  {28 29 54 SK}
 28  Fast  [Fast]  {1662}
-29  St. Peter and St. Paul, Apostles and Martyrs  [Red-letter]  {1662 enlarged; 28 29 54 SK}
+29  St. Peter and St. Paul, Apostles and Martyrs  [Greater Feast]  {1662 enlarged; 28 29 54 SK}
 
 JULY
-02  Visitation of the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
-14  Bonaventure, Bishop and Doctor  [Black-letter]  {SK; Doctor}
-19  Vincent de Paul, Priest  [Black-letter]  {SK P}
-20  Margaret, Virgin and Martyr at Antioch  [Black-letter]  {1662; 28 29 54 SK}
-22  St. Mary Magdalen  [Black-letter]  {1662; 28 29 54 SK}
+02  Visitation of the Blessed Virgin Mary  [Lesser Feast]  {1662; 28 29 54 SK}
+14  Bonaventure, Bishop and Doctor  [Lesser Feast]  {SK; Doctor}
+19  Vincent de Paul, Priest  [Lesser Feast]  {SK P}
+20  Margaret, Virgin and Martyr at Antioch  [Lesser Feast]  {1662; 28 29 54 SK}
+22  St. Mary Magdalen  [Lesser Feast]  {1662; 28 29 54 SK}
 24  Fast  [Fast]  {1662}
-25  St. James, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
-26  St. Anne, Mother to the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
-29  Martha of Bethany  [Black-letter]  {SK P; 54 on 30th}
-29  Olaf, King of Norway and Martyr  [Black-letter]  {29 P}
+25  St. James, Apostle and Martyr  [Greater Feast]  {1662; 28 29 54 SK}
+26  St. Anne, Mother to the Blessed Virgin Mary  [Lesser Feast]  {1662; 28 29 54 SK}
+29  Martha of Bethany  [Lesser Feast]  {SK P; 54 on 30th}
+29  Olaf, King of Norway and Martyr  [Lesser Feast]  {29 P}
 29  William Wilberforce, 1833  [Commemoration]  {54}
-31  Ignatius of Loyola, Priest  [Black-letter]  {SK P}
+31  Ignatius of Loyola, Priest  [Lesser Feast]  {SK P}
 
 AUGUST
-01  St. Peter's Chains  [Black-letter]  {54 SK; replaces 1662 Lammas Day}
-04  Dominic, Priest and Friar  [Black-letter]  {54 SK P}
-06  Transfiguration of our Lord  [Black-letter]  {1662; 28 29 54 SK}
-07  Name of Jesus  [Black-letter]  {1662; 28 29 54 SK}
-10  St. Laurence, Archdeacon of Rome and Martyr  [Black-letter]  {1662; 28 29 54 SK}
-12  Clare of Assisi, Virgin  [Black-letter]  {SK P}
-15  The Falling Asleep of the Blessed Virgin Mary  [Black-letter]  {29 54 SK}
-20  Bernard, Abbot of Clairvaux and Doctor  [Black-letter]  {28 29 54 SK P}
+01  St. Peter's Chains  [Lesser Feast]  {54 SK; replaces 1662 Lammas Day}
+04  Dominic, Priest and Friar  [Lesser Feast]  {54 SK P}
+06  Transfiguration of our Lord  [Lesser Feast]  {1662; 28 29 54 SK}
+07  Name of Jesus  [Lesser Feast]  {1662; 28 29 54 SK}
+10  St. Laurence, Archdeacon of Rome and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+12  Clare of Assisi, Virgin  [Lesser Feast]  {SK P}
+15  The Falling Asleep of the Blessed Virgin Mary  [Lesser Feast]  {29 54 SK}
+20  Bernard, Abbot of Clairvaux and Doctor  [Lesser Feast]  {28 29 54 SK P}
 23  Fast  [Fast]  {1662}
-24  St. Bartholomew, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
-28  St. Augustine, Bishop of Hippo, Confessor and Doctor  [Black-letter]  {1662; 28 29 54 SK}
-29  Beheading of St. John Baptist  [Black-letter]  {1662; 28 29 54 SK}
-31  Aidan, Bishop of Lindisfarne  [Black-letter]  {28 29 54 SK P}
+24  St. Bartholomew, Apostle and Martyr  [Greater Feast]  {1662; 28 29 54 SK}
+28  St. Augustine, Bishop of Hippo, Confessor and Doctor  [Lesser Feast]  {1662; 28 29 54 SK}
+29  Beheading of St. John Baptist  [Lesser Feast]  {1662; 28 29 54 SK}
+31  Aidan, Bishop of Lindisfarne  [Lesser Feast]  {28 29 54 SK P}
 
 SEPTEMBER
-01  Giles, Abbot and Confessor  [Black-letter]  {1662; 28 29 54}
-07  Evurtius, Bishop of Orleans  [Black-letter]  {1662 respelled}
-08  Nativity of the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
-13  St. Cyprian, Archbishop of Carthage and Martyr  [Black-letter]  {1662 moved from 26th; 28 29 54; SK on 16th}
-14  Holy Cross Day  [Black-letter]  {1662; 28 29 54 SK}
-17  Lambert, Bishop and Martyr  [Black-letter]  {1662; 54}
-19  Theodore of Tarsus, Archbishop of Canterbury  [Black-letter]  {28 29 54 SK}
+01  Giles, Abbot and Confessor  [Lesser Feast]  {1662; 28 29 54}
+07  Evurtius, Bishop of Orleans  [Lesser Feast]  {1662 respelled}
+08  Nativity of the Blessed Virgin Mary  [Lesser Feast]  {1662; 28 29 54 SK}
+13  St. Cyprian, Archbishop of Carthage and Martyr  [Lesser Feast]  {1662 moved from 26th; 28 29 54; SK on 16th}
+14  Holy Cross Day  [Lesser Feast]  {1662; 28 29 54 SK}
+17  Lambert, Bishop and Martyr  [Lesser Feast]  {1662; 54}
+19  Theodore of Tarsus, Archbishop of Canterbury  [Lesser Feast]  {28 29 54 SK}
 20  John Coleridge Patteson, Bishop and Martyr, 1871  [Commemoration]  {54}
 20  Fast  [Fast]  {1662}
-21  St. Matthew, Apostle and Evangelist  [Red-letter]  {1662; 28 29 54 SK}
+21  St. Matthew, Apostle and Evangelist  [Greater Feast]  {1662; 28 29 54 SK}
 25  Lancelot Andrewes, Bishop of Winchester, 1626  [Commemoration]  {54}
-29  St. Michael and all Angels  [Red-letter]  {1662; 28 29 54 SK}
-30  St. Jerome, Priest, Confessor and Doctor  [Black-letter]  {1662; 28 29 54 SK}
+29  St. Michael and all Angels  [Greater Feast]  {1662; 28 29 54 SK}
+30  St. Jerome, Priest, Confessor and Doctor  [Lesser Feast]  {1662; 28 29 54 SK}
 
 OCTOBER
-01  Remigius, Bishop of Rheims  [Black-letter]  {1662; 28 29 54 SK}
-02  The Holy Guardian Angels  [Black-letter]  {SK P}
-04  Francis of Assisi, Friar  [Black-letter]  {28 29 54 SK P}
-06  Faith, Virgin and Martyr  [Black-letter]  {1662; 28 54 SK}
-06  Bruno, Priest and Hermit  [Black-letter]  {SK P}
-09  St. Denys, Areopagite, Bishop and Martyr  [Black-letter]  {1662; 28 29 54 SK}
-13  Edward the Confessor, King  [Black-letter]  {1662 renamed; 28 29 54 SK}
-15  Teresa of Avila, Virgin  [Black-letter]  {SK P}
+01  Remigius, Bishop of Rheims  [Lesser Feast]  {1662; 28 29 54 SK}
+02  The Holy Guardian Angels  [Lesser Feast]  {SK P}
+04  Francis of Assisi, Friar  [Lesser Feast]  {28 29 54 SK P}
+06  Faith, Virgin and Martyr  [Lesser Feast]  {1662; 28 54 SK}
+06  Bruno, Priest and Hermit  [Lesser Feast]  {SK P}
+09  St. Denys, Areopagite, Bishop and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+13  Edward the Confessor, King  [Lesser Feast]  {1662 renamed; 28 29 54 SK}
+15  Teresa of Avila, Virgin  [Lesser Feast]  {SK P}
 16  Henry Martyn, Priest, 1812  [Commemoration]  {54}
-18  St. Luke, Evangelist  [Red-letter]  {1662; 28 29 54 SK}
-25  Crispin and Crispinian, Martyrs  [Black-letter]  {1662 enlarged; 28 54}
+18  St. Luke, Evangelist  [Greater Feast]  {1662; 28 29 54 SK}
+25  Crispin and Crispinian, Martyrs  [Lesser Feast]  {1662 enlarged; 28 54}
 27  Fast  [Fast]  {1662}
-28  St. Simon and St. Jude, Apostles and Martyrs  [Red-letter]  {1662; 28 29 54 SK}
+28  St. Simon and St. Jude, Apostles and Martyrs  [Greater Feast]  {1662; 28 29 54 SK}
 31  Fast  [Fast]  {1662}
 
 NOVEMBER
-01  All Saints' Day  [Red-letter]  {1662; 28 29 54 SK}
-02  Commemoration of All Souls  [Black-letter]  {28 29 54 SK}
-06  Leonard, Confessor  [Black-letter]  {1662; 28 29 54}
-07  Willibrord, Archbishop of Utrecht, Apostle of Frisia  [Black-letter]  {54 SK}
-11  St. Martin, Bishop and Confessor  [Black-letter]  {1662; 28 29 54 SK}
+01  All Saints' Day  [Greater Feast]  {1662; 28 29 54 SK}
+02  Commemoration of All Souls  [Lesser Feast]  {28 29 54 SK}
+06  Leonard, Confessor  [Lesser Feast]  {1662; 28 29 54}
+07  Willibrord, Archbishop of Utrecht, Apostle of Frisia  [Lesser Feast]  {54 SK}
+11  St. Martin, Bishop and Confessor  [Lesser Feast]  {1662; 28 29 54 SK}
 12  Charles Simeon, Priest, 1836  [Commemoration]  {54}
-13  Britius, Bishop  [Black-letter]  {1662}
-15  Machutus, Bishop  [Black-letter]  {1662}
-17  Hugh, Bishop of Lincoln  [Black-letter]  {1662; 29 54 SK; 28 on 16th}
-19  Elizabeth of Hungary, Princess  [Black-letter]  {54 SK P}
-22  Cecilia, Virgin and Martyr  [Black-letter]  {1662; 28 29 54 SK}
-23  St. Clement I, Bishop of Rome and Martyr  [Black-letter]  {1662; 28 29 54 SK}
-24  John of the Cross, Priest and Doctor  [Black-letter]  {SK P}
-25  Catharine, Virgin and Martyr  [Black-letter]  {1662; 28 29 54 SK}
+13  Britius, Bishop  [Lesser Feast]  {1662}
+15  Machutus, Bishop  [Lesser Feast]  {1662}
+17  Hugh, Bishop of Lincoln  [Lesser Feast]  {1662; 29 54 SK; 28 on 16th}
+19  Elizabeth of Hungary, Princess  [Lesser Feast]  {54 SK P}
+22  Cecilia, Virgin and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+23  St. Clement I, Bishop of Rome and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
+24  John of the Cross, Priest and Doctor  [Lesser Feast]  {SK P}
+25  Catharine, Virgin and Martyr  [Lesser Feast]  {1662; 28 29 54 SK}
 29  Fast  [Fast]  {1662}
-30  St. Andrew, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+30  St. Andrew, Apostle and Martyr  [Greater Feast]  {1662; 28 29 54 SK}
 
 DECEMBER
 01  Nicholas Ferrar, Deacon, 1637  [Commemoration]  {54}
-03  Francis Xavier, Priest  [Black-letter]  {SK P}
-04  Clement of Alexandria, Priest and Doctor  [Black-letter]  {28 29 54}
-06  Nicolas, Bishop of Myra in Lycia  [Black-letter]  {1662; 28 29 54 SK}
-08  Conception of the Blessed Virgin Mary  [Black-letter]  {1662; 28 29 54 SK}
-13  Lucy, Virgin and Martyr  [Black-letter]  {1662; 54 SK}
-16  O Sapientia  [Black-letter]  {1662; 28 29 54}
-17  Ignatius, Bishop of Antioch and Martyr  [Black-letter]  {28 29 54; SK P on 1 Feb}
+03  Francis Xavier, Priest  [Lesser Feast]  {SK P}
+04  Clement of Alexandria, Priest and Doctor  [Lesser Feast]  {28 29 54}
+06  Nicolas, Bishop of Myra in Lycia  [Lesser Feast]  {1662; 28 29 54 SK}
+08  Conception of the Blessed Virgin Mary  [Lesser Feast]  {1662; 28 29 54 SK}
+13  Lucy, Virgin and Martyr  [Lesser Feast]  {1662; 54 SK}
+16  O Sapientia  [Lesser Feast]  {1662; 28 29 54}
+17  Ignatius, Bishop of Antioch and Martyr  [Lesser Feast]  {28 29 54; SK P on 1 Feb}
 20  Fast  [Fast]  {1662}
-21  St. Thomas, Apostle and Martyr  [Red-letter]  {1662; 28 29 54 SK}
+21  St. Thomas, Apostle and Martyr  [Greater Feast]  {1662; 28 29 54 SK}
 24  Fast  [Fast]  {1662}
-25  Christmas Day  [Red-letter]  {1662; 28 29 54 SK}
-26  St. Stephen, the first Martyr  [Red-letter]  {1662; 28 29 54 SK}
-27  St. John, Apostle and Evangelist  [Red-letter]  {1662; 28 29 54 SK}
-28  Innocents' Day  [Red-letter]  {1662; 28 29 54 SK}
-29  Thomas Becket, Archbishop of Canterbury and Martyr  [Black-letter]  {54 SK}
-31  Silvester, Bishop of Rome  [Black-letter]  {1662; SK}
+25  Christmas Day  [Greater Feast (principal)]  {1662; 28 29 54 SK}
+26  St. Stephen, the first Martyr  [Greater Feast]  {1662; 28 29 54 SK}
+27  St. John, Apostle and Evangelist  [Greater Feast]  {1662; 28 29 54 SK}
+28  Innocents' Day  [Greater Feast]  {1662; 28 29 54 SK}
+29  Thomas Becket, Archbishop of Canterbury and Martyr  [Lesser Feast]  {54 SK}
+31  Silvester, Bishop of Rome  [Lesser Feast]  {1662; SK}
 
 Notes:
+
+RANKS (decided 2026-12-17)
+- 1662's red-letter days are 1928's Greater Feasts, and its black-letter days
+  1928's Lesser Feasts; the entries now carry the 1928 names. Christmas Day and
+  the Epiphany are marked "Greater Feast (principal)": 1928 (p. 62) names them
+  among the Principal Feasts, and they are the only two with fixed dates. No
+  day changes its rank: which days are red-letter is still 1662's (see OPEN
+  QUESTIONS).
+- In the Prayer Book: Principal Feasts red blackletter; Greater Feasts black
+  blackletter; Lesser Feasts and Fasts roman; Commemorations italic.
 
 METHOD
 - Sources counted: 1928, 1929, 1954, AB-SK, and Palmer's ADDITIONS to Sarum
@@ -234,8 +246,8 @@ METHOD
   They also give a further witness to 26 days already chosen,
   tagged P above. Under rule B, Francis de Sales, Anthony of Padua, Teresa
   and John of the Cross now pass rule A as well.
-- Ranks: unchanged from 1662. Every addition is Black-letter; the Anglican
-  worthies are Commemorations. Days with two entries are deliberate (Blasius
+- Ranks: 1662's, renamed in the terms of 1928 (see RANKS). Every addition
+  is a Lesser Feast; the Anglican worthies are Commemorations. Days with two entries are deliberate (Blasius
   and Ansgar on 3 Feb; Ambrose and Isidore on 4 Apr, etc.).
 
 DELETIONS FROM 1662 (local to England)

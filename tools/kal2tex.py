@@ -19,10 +19,13 @@ LENGTHS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
 # Rank as written in a kalendar file -> rank id used by ranks.sty.
 # The first pattern that matches wins, so the order matters. Covers Palmer,
-# Sarum 1531, 1570, Humbert and 1928; any other wording stops the run.
+# Sarum 1531, 1570, Humbert, 1928 and our prayer-book.txt; any other wording
+# stops the run.
 RANKS = [(re.compile(p), rank) for p, rank in [
     (r"Memory|Memoria\b|Mediae lectiones|Commemoratio$", "memory"),
+    (r"Commemoration$", "commemoration"),
     (r"Vigil(ia)?$", "vigil"),
+    (r"Fast$", "fast"),
     (r"no rank given|Memorandum", "unranked"),
     (r"Principal Double|Totum duplex|.*principale", "principal"),
     (r"Greater Feast \(principal\)", "principal"),
@@ -44,7 +47,8 @@ RANKS = [(re.compile(p), rank) for p, rank in [
 BOOK_RANKS = {"Humbert": {"simple": "ninesimplex"}}
 # 1570 calls every double "Duplex". By choice, we treat these two as principal.
 BOOK_DAYS = {"Pius V": {(1, 6): "principal", (12, 25): "principal"}}
-UNPRINTED = {"memory", "vigil", "unranked"}   # no rank printed after the entry
+RUN_ON = {"memory", "commemoration", "vigil", "fast"}
+UNPRINTED = {"memory", "commemoration", "vigil", "fast", "unranked"}   # no rank printed after the entry
 
 ENTRY = re.compile(r"(\d\d)  (.+?)  \[([^\]]+)\](?:  \{[^}]*\})?$")
 # The name proper ends at the first comma, or before a year, dagger or gloss.
@@ -138,13 +142,13 @@ def feast(text, rank, printed):
 
 
 def day_body(entries, note):
-    """Palmer's rule: a Memory or Vigil of the old kalendar runs on in the
+    """Palmer's rule: a Memory or Vigil (or a Commemoration or Fast) runs on in the
     line; a Supplement Memory (*), or a second feast, has its own line. So does
     a Memory that follows one of those, lest it seem part of the Supplement."""
     out, own_line = "", False
     for i, (text, rank, printed) in enumerate(entries):
         if i:
-            run_on = (rank in ("memory", "vigil") and not text.startswith("*")
+            run_on = (rank in RUN_ON and not text.startswith("*")
                       and not own_line)
             own_line = not run_on
             out += r"\RunOn " if run_on else r"\OwnLine "

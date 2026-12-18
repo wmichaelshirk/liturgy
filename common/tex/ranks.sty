@@ -11,14 +11,15 @@
 \newfontfamily\RankBlack{ygoth.otf}[Scale=1.12,
   RawFeature={fallback=blackfallback}]
 
-% Principal Doubles, Totum duplex, Principal Feasts of 1928
+% Principal Doubles, Totum duplex, Principal Feasts of 1928 (and of prayer-book.txt)
 \DeclareRanks{principal}{{\RankBlack\color{Rubric}#1}#2}
 % every other Double, and the other Greater Feasts of 1928
 \DeclareRanks{greaterfeast, greater, lesser, inferior, double}{{\RankBlack #1}#2}
 % Nine Lessons, Three Lessons with Rulers, Semiduplex, Humbert's Simplex
 \DeclareRanks{nine, ninesimplex, rulers, semidouble}{\CapsSmall{#1}#2}
-% Three Lessons, the Roman Simplex, Lesser Feasts, Vigils
-\DeclareRanks{three, simple, lesserfeast, vigil, unranked}{#1#2}
-% Memories and commemorations
+% Three Lessons, the Roman Simplex, Lesser Feasts, Vigils, Fasts
+\DeclareRanks{three, simple, lesserfeast, vigil, fast, unranked}{#1#2}
+% Memories (Palmer's "Mem.") and Commemorations (the Prayer Book's worthies)
 \DeclareRanks{memory}{{\itshape Mem. #1#2}}
+\DeclareRanks{commemoration}{{\itshape #1#2}}
 \endinput

@@ -7,9 +7,9 @@ G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
 ## Layout
 - `texts/kalendars/`: our two kalendars, the ones the books use.
   - `english-use.txt` (formerly q5): Palmer's Sarum kalendar revised, for the
-    breviary and missal books. For now also the Prayer Book's kalendar.
-  - `prayer-book.txt` (formerly q4): 1662 enlarged, meant for the Prayer Book. Not
-    yet typesettable: kal2tex and ranks.sty know only Palmer's ranks.
+    breviary and missal books.
+  - `prayer-book.txt` (formerly q4): 1662 enlarged, the Prayer Book's kalendar.
+    Ranks in 1928's terms (Greater Feast, Lesser Feast, Commemoration, Fast).
 - `research/kalendars/sources/*.txt`: transcriptions of printed books, for
   comparison only. Keep them as printed, even where the book is wrong. `*.pdf`
   beside them: the scans. `sarum-palmer.txt` is still an input of english-use.
@@ -29,7 +29,7 @@ G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
   - `kalendar.sty`: a component: Palmer's kalendar columns, `\Feast`.
 - `books/<name>/<name>.tex`: one book; `book.mk` beside it gives its generated
   inputs (`<name>_DEPS`) and expected page count (`<name>_PAGES`).
-  Now only `books/prayer-book/` (its kalendar).
+  Now only `books/prayer-book/` (its kalendar, from prayer-book.txt).
 - `build/`: generated. Never edit; fix the source and rebuild.
 
 ## Commands
@@ -63,7 +63,12 @@ G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
   - Nine Lessons, Three Lessons with Rulers, *Semiduplex*, and Humbert's
     *Simplex* (nine lessons, no responsory; provisional): caps and small caps
   - Three Lessons, the Roman *Simplex* (1570), Lesser Feasts, Vigils: ordinary roman
-  - Memories and commemorations: the whole entry in italic
+  - Memories and commemorations: the whole entry in italic (Palmer's Memories
+    with "Mem.", the Prayer Book's Commemorations without)
+- The Prayer Book (decided 2026-12-17): Principal Feasts (Christmas, Epiphany)
+  red blackletter; Greater Feasts black blackletter; Lesser Feasts and Fasts
+  roman; Commemorations italic. Fasts and Commemorations print no rank, and run
+  on in the line as Vigils and Memories do.
   - Only Christmas and Epiphany are red in english-use.txt, and that is right: the
     other principal feasts are moveable or local (Feast of the Place,
     Dedication), so not in the kalendar proper.
@@ -95,15 +100,13 @@ Plan (agreed 2026-12-17): one repository for several books sharing style and tex
 
 Open, in suggested order:
 1. Restructure: done 2026-12-17; the proof pages match the tagged build.
-   Next: `chantbook.cls`, `chant.sty`, one test page with a hymn. Undecided:
-   which kalendar the Prayer Book prints (english-use for now; prayer-book.txt
-   needs item 4 first).
+   Next: `chantbook.cls`, `chant.sty`, one test page with a hymn.
+   Undecided: whether the Prayer Book prints the rank ("Lesser Feast.") after
+   each entry as Palmer does; 1662 and 1928 print none.
 2. Check the shakier corrected years against the printed references (ODCC,
    Oxford Dictionary of Saints), Maclou c. 621 first. They were done from
    memory, not looked up.
 3. Next pages: a table of moveable feasts, and a key to the ranks, typefaces
    and abbreviations.
-4. Rank styles for prayer-book.txt (Red-letter, Black-letter, Commemoration,
-   Fast), when the BCP is begun.
-5. The 1570, Humbert and Sarum kalendars build to 21-24 pages and log some
+4. The 1570, Humbert and Sarum kalendars build to 21-24 pages and log some
    overfull lines; fix only if they are to be printed.

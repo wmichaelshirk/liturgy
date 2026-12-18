@@ -1,5 +1,5 @@
-# The Prayer Book. So far only its kalendar, set from english-use.txt for now.
-KALENDAR ?= texts/kalendars/english-use.txt
+# The Prayer Book. So far only its kalendar.
+KALENDAR ?= texts/kalendars/prayer-book.txt
 prayer-book_PAGES := 12
 prayer-book_DEPS := build/prayer-book/kalendar-data.tex
 
