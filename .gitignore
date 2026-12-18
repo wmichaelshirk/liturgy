@@ -3,3 +3,6 @@ build/
 __pycache__/
 # Scans of printed books: kept locally, not published (copyright)
 research/*/sources/*.pdf
+# One church's name and arms: local only (see local/README.md)
+local/*
+!local/README.md

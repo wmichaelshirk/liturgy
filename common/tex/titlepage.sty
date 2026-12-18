@@ -1,0 +1,39 @@
+% A component: the title page, red and black in the OUP manner.
+% The book gives the words (books/<name>/titlepage.tex); this file their look.
+% What belongs to one church (its name, arms, press) is never in the
+% repository: it is read from church.tex in local/, if that file is there:
+%   \Church{name}  \Arms{file}  \Press{name}  \PublicationYear{MMXXVI}
+% Without it the page simply leaves those lines out.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{titlepage}[2026/12/18 Title page]
+\RequirePackage{graphicx}
+\RequirePackage{gregoriosyms} % Gregorio's ornaments, without the chant
+
+\newcommand\Church[1]{\def\TP@church{#1}}
+\newcommand\Arms[1]{\def\TP@arms{#1}}
+\newcommand\Press[1]{\def\TP@press{#1}}
+\newcommand\PublicationYear[1]{\def\TP@year{#1}}
+\PublicationYear{\MakeUppercase{\romannumeral\year}}
+\AtBeginDocument{\InputIfFileExists{church}{}{}}
+
+% ---- the parts, from the head of the page down
+\newenvironment{TitlePage}
+  {\clearpage\thispagestyle{empty}\centering\vspace*{0pt plus .5fil}}
+  {\par\cleardoublepage}
+\newcommand\TitleArticle[1]{{\large #1}\par\smallskip}
+\newcommand\TitleMain[1]{%
+  {\Blackletter\fontsize{30}{30}\selectfont\color{Rubric}#1\par}\medskip}
+\newcommand\TitleText[1]{#1\par\smallskip}
+\newcommand\TitleNote[1]{{\itshape #1\par}\smallskip}
+\newcommand\TitleOrnament{\vspace{0pt plus 1fil}%
+  {\color{Rubric}\greseparator{3}{15}}\par\vspace{0pt plus 1fil}}
+\newcommand\TitleCross{\vspace{0pt plus 1fil}%
+  {\color{Rubric}\large\grealtcross}\par\vspace{0pt plus 1fil}}
+% "Set forth by authority for use in the" + the church; only if there is one
+\newcommand\TitleAuthority[1]{\ifdefined\TP@church
+  {\itshape #1\par}\TP@church\par\fi}
+\newcommand\TitleArms{\ifdefined\TP@arms
+  \vspace{0pt plus 1fil}\includegraphics[width=.8in]{\TP@arms}\par\fi}
+\newcommand\TitleImprint{\vspace{0pt plus 1fil}%
+  \CapsSmall{\ifdefined\TP@press\TP@press, \fi\TP@year}\par}
+\endinput

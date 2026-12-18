@@ -10,6 +10,14 @@
   ItalicFont=*-Italic, BoldFont=*-Bold, BoldItalicFont=*-BoldItalic,
   Numbers=OldStyle, Ligatures=TeX,
   SmallCapsFeatures={LetterSpace=3}]
+% Blackletter: Fredrick Brennan's KJV1611 (common/fonts/kjv1611/, OFL), after
+% the type of the 1611 Bible, with its historic forms (`hist`): long s, round r,
+% and 1611's U for V, J for I. EB Garamond supplies any character it lacks.
+\directlua{dofile(kpse.find_file("house-fonts.lua", "tex"))
+  luaotfload.add_fallback("blackfallback",
+    {"file:EBGaramond-Regular.otf:mode=node;"})}
+\newfontfamily\Blackletter{KJV1611.otf}[Path=\KJVPath,
+  RawFeature={+hist;fallback=blackfallback}]
 \RequirePackage{microtype}
 \RequirePackage{xcolor}
 \definecolor{Rubric}{cmyk}{0,.92,.85,.12}

@@ -4,12 +4,7 @@
 % The ids are assigned to each book's own rank names in tools/kal2tex.py.
 \ProvidesPackage{ranks}[2026/12/16 Typefaces for the ranks of feasts]
 
-% Haralambous's Gothic. (Missaali was tried: its B reads as H, so "B.V. Mary"
-% looked like "H.V. Mary".) EB Garamond supplies any character the font lacks.
-\directlua{luaotfload.add_fallback("blackfallback",
-  {"file:EBGaramond-Regular.otf:mode=node;"})}
-\newfontfamily\RankBlack{ygoth.otf}[Scale=1.12,
-  RawFeature={fallback=blackfallback}]
+\let\RankBlack\Blackletter % house.sty's blackletter
 
 % Principal Doubles, Totum duplex, Principal Feasts of 1928 (and of prayer-book.txt)
 \DeclareRanks{principal}{{\RankBlack\color{Rubric}#1}#2}
