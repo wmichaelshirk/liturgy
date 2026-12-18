@@ -1,7 +1,11 @@
 \documentclass{pocket}
 \usepackage[noranks]{kalendar} % the four faces show the rank
+\usepackage{lessons}
 \begin{document}
 \pagenumbering{roman}
 \setcounter{page}{7} % Palmer's kalendar begins at (vii)
 \input{kalendar-data}
+\clearpage
+\input{lessons-data} % the Alternative Table of Lessons (1922, revised 1928)
+\clearpage\pagestyle{folio}
 \end{document}

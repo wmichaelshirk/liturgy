@@ -13,12 +13,20 @@ G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
 - `research/kalendars/sources/*.txt`: transcriptions of printed books, for
   comparison only. Keep them as printed, even where the book is wrong. `*.pdf`
   beside them: the scans. `sarum-palmer.txt` is still an input of english-use.
+- `research/lessons/sources/`: the scan of the 1928 Table of Lessons.
+  Proofread 2026-12-18; three misprints corrected (CORRECTIONS in the text
+  file's header).
 - `research/kalendars/comparison/`, `research/kalendars/concordance/`: research.
   Read `concordance/README.md` before changing anything there.
 - `tools/english-use-kalendar.py`: generates english-use.txt's entries from
   Palmer and the concordance (not its header or Notes).
 - `tools/kal2tex.py`: kalendar text -> LaTeX. Emits meaning only
   (`\Feast{rank}{name}{rest}{printed rank}`), never fonts or spacing.
+- `texts/lessons/alternative-1928.txt`: the 1928 Alternative Table of Lessons,
+  transcribed from `research/lessons/sources/alternative-1928.pdf` (printed pp. 30-46);
+  its format is described at its top. `tools/lessons2tex.py` turns it into
+  markup (`\LessonDay`, `\Lesson`, `\Ch`, `\To`, `\ToCh`); it finds the
+  chapter numbers (set bold) itself.
 - `texts/kalendars/day-notes.tsv`: notes Palmer prints by date (limits of
   Easter etc.), shared by every kalendar.
 - `common/tex/`: style shared by the books. Found by LaTeX after the book's own
@@ -27,14 +35,20 @@ G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
   - `ranks.sty`: the only place a rank gets its appearance.
   - `pocket.cls`: the pocket page (foolscap octavo); loads house.
   - `kalendar.sty`: a component: Palmer's kalendar columns, `\Feast`.
+  - `lessons.sty`: a component: the table of lessons. Each day is one box on
+    the main vertical list (not a longtable), so a day's footnote is an
+    ordinary insert after its box and falls on that day's page. Notes are
+    marked * † ‡ § ‖ ¶, starting again on each page (perpage; the Makefile
+    reruns LaTeX while the log asks).
 - `books/<name>/<name>.tex`: one book; `book.mk` beside it gives its generated
   inputs (`<name>_DEPS`) and expected page count (`<name>_PAGES`).
-  Now only `books/prayer-book/` (its kalendar, from prayer-book.txt).
+  Now only `books/prayer-book/` (its kalendar, from prayer-book.txt, and the
+  Table of Lessons).
 - `build/`: generated. Never edit; fix the source and rebuild.
 
 ## Commands
 - `make check`: build every book, then fail unless each has its page count
-  (prayer-book: 12), no overfull lines, no missing glyphs. `make check-prayer-book`
+  (prayer-book: 35), no overfull lines, no missing glyphs. `make check-prayer-book`
   for one.
 - `make proof`: PNG of each page in `build/<name>/`. Look at the pages after any
   visual change; a clean log does not mean a good page.
@@ -121,6 +135,10 @@ Priorities (2026-12-17):
   kind of text gets its meaning-level markup and one place for its look, as the
   kalendar does with kal2tex/ranks.sty.
 - Then, soon: the chant books, the Hymnal and Processional first.
+
+Table of Lessons (decided 2026-12-17): it follows the kalendar in the Prayer
+Book; a page left short before a brace group is acceptable. Proofread
+2026-12-18.
 
 Open, in suggested order:
 1. The Prayer Book's next part (not yet chosen).

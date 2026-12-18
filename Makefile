@@ -1,5 +1,7 @@
 # Each book is books/<name>/<name>.tex, built in build/<name>/.
 # LaTeX finds files in the book's own folder first, then common/tex/.
+# LaTeX runs again (up to three times) while the log asks for a rerun:
+# marks such as the footnote symbols are only right on a later run.
 # A book's book.mk may add <name>_DEPS (generated inputs, with their rules)
 # and <name>_PAGES (the page count `make check` insists on).
 BOOKS := $(notdir $(wildcard books/*))
@@ -16,9 +18,12 @@ $1: build/$1/$1.pdf
 
 build/$1/$1.pdf: books/$1/$1.tex $$(wildcard books/$1/*.sty) $(COMMON) $$($1_DEPS)
 	@mkdir -p build/$1
-	cd build/$1 && TEXINPUTS=../../books/$1:../../common/tex:.: \
-	  lualatex -interaction=nonstopmode -halt-on-error ../../books/$1/$1.tex > /dev/null \
-	  || (tail -30 $1.log; false)
+	cd build/$1 && export TEXINPUTS=../../books/$1:../../common/tex:.: && \
+	  for run in 1 2 3; do \
+	    lualatex -interaction=nonstopmode -halt-on-error ../../books/$1/$1.tex > /dev/null \
+	    || { tail -30 $1.log; exit 1; }; \
+	    grep -q 'Rerun' $1.log || break; \
+	  done
 
 # nothing overfull or missing from the fonts; the right number of pages
 check-$1: build/$1/$1.pdf

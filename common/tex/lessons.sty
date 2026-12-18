@@ -1,0 +1,212 @@
+% A table of lessons, as the 1928 Prayer Book's "Alternative Table of
+% Lessons": Morning and Evening Prayer side by side, a week to a block.
+% Fed by the markup tools/lessons2tex.py writes; every look is decided here.
+%
+% The table is not a longtable: each day is one box, put straight onto the
+% page, with the frame's rules drawn inside it so they run on unbroken from
+% day to day. So a day's footnote is an ordinary \insert placed right after
+% its box, and falls at the foot of the page the day falls on.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{lessons}[2026/12/17 Table of lessons]
+\RequirePackage{house}
+\RequirePackage{exscale}   % braces scaled to the type, not cmex10's sizes
+
+% ---- Type
+\newcommand\LesSize{\fontsize{7}{8.2}\selectfont}
+\newcommand\LesNoteSize{\fontsize{7}{8.4}\selectfont}
+\newcommand\Ch[1]{\textbf{#1}}             % a chapter number
+\newcommand\To{\textendash}                % 1-20, within a chapter
+\newcommand\ToCh{\textemdash}              % 13--5, 11, into another chapter
+\newcommand\Lesson[2]{\if\relax\detokenize{#1}\relax\else#1~\fi#2}
+% between alternatives: "Isaiah 2, or" and the next turns over
+\newcommand\Alt[2]{#1\if\relax\detokenize{#2}\relax\else\ \textit{#2}\fi
+  \Les@altbreak}
+\let\Les@altbreak\newline
+\newcommand\Turn{\\}                       % a turnover in a label
+
+% ---- Measures
+\newlength\LesRule     \setlength\LesRule{.4pt}
+\newlength\LesMP       % Morning Prayer column, rule included
+\newlength\LesLabel    \setlength\LesLabel{5em}    % day labels in Morning Prayer
+\newlength\LesEPLabel  \setlength\LesEPLabel{1.5em}% weekday letters in Evening
+\newlength\LesGroup    \setlength\LesGroup{3.6em}  % a brace's label ("Week days ...")
+\newlength\LesNum      % "(1) "
+\newlength\LesGutter   \setlength\LesGutter{2pt}   % between a lesson and the rule
+\newlength\LesPad      \setlength\LesPad{.6pt}     % above and below a day
+\newlength\LesRuleSkip \setlength\LesRuleSkip{3pt} % above and below a week's rule
+\newdimen\Les@w \newdimen\Les@h \newdimen\Les@a \newdimen\Les@b
+\newbox\Les@mi \newbox\Les@mii \newbox\Les@ei \newbox\Les@eii
+\newbox\Les@mp \newbox\Les@ep \newbox\Les@group
+\newif\ifLes@star \newif\ifLes@ingroup \newif\ifLes@mpempty \newif\ifLes@epempty
+% \Les@isempty{box}{box}{switch}: are both cells of a column empty?
+\newcommand\Les@isempty[3]{\csname\expandafter\@gobble\string#3%
+  \ifdim\dimexpr\ht#1+\dp#1+\ht#2+\dp#2\relax=\z@ true\else false\fi\endcsname}
+
+% ---- Front matter
+\newcommand\LessonsTitle[1]{%
+  \begingroup\centering
+  \fontsize{8.5}{11}\selectfont\addfontfeatures{LetterSpace=6}%
+  \Les@titlefirst#1\Les@end
+  \endgroup}
+% the first line of the title small, the second large
+\def\Les@titlefirst#1\Turn#2\Les@end{\MakeUppercase{#1}\par\vspace{1pt}%
+  {\fontsize{14}{17}\selectfont\MakeUppercase{#2}\par}}
+\newcommand\LessonsSubtitle[1]{{\centering\fontsize{7.5}{10}\selectfont
+  \addfontfeatures{LetterSpace=4}\MakeUppercase{#1}\par}\vspace{4pt}}
+\newcommand\LessonsHeading[1]{{\centering\fontsize{7.5}{10}\selectfont
+  \addfontfeatures{LetterSpace=4}\MakeUppercase{#1}\par}\vspace{2pt}%
+  \global\Les@firsttrue}
+\newif\ifLes@first
+% paragraphs; the first opens with a two-line initial
+\newcommand\LessonsPara[1]{\begingroup
+  \fontsize{8.5}{10.4}\selectfont\parindent1em
+  \ifLes@first\global\Les@firstfalse\Les@initial#1\Les@end
+  \else\par\indent#1\par\fi
+  \vspace{2pt}\endgroup}
+\def\Les@initial#1#2 #3\Les@end{\par\noindent
+  \lettrine[lines=2,findent=1.5pt,nindent=0pt]{#1}{\MakeUppercase{#2}} #3\par}
+\RequirePackage{lettrine}
+\renewcommand\LettrineTextFont{\normalfont}
+
+% ---- The column heading, and the running head of the table's later pages
+\newcommand\Les@colhead{\vbox{\LesSize\hrule\@height\LesRule
+  \hbox{\Les@vr\hbox to\dimexpr\LesMP-2\LesRule\relax{\hss
+      \Les@heading{Morning Prayer}\hss}\Les@vr
+    \hbox to\dimexpr\textwidth-\LesMP\relax{\hss\Les@heading{Evening Prayer}\hss}}%
+  \hrule\@height\LesRule}}
+\newcommand\Les@heading[1]{\vrule\@width\z@\@height8pt\@depth3.5pt
+  {\fontsize{6.5}{8}\selectfont\addfontfeatures{LetterSpace=8}\MakeUppercase{#1}}}
+\newcommand\Les@vr{\vrule\@width\LesRule}
+% global: it must outlast the LessonTable environment, to the table's last page
+\newcommand\ps@lessons{%
+  \gdef\@oddfoot{\hfil\normalfont\small(\thepage)\hfil}\global\let\@evenfoot\@oddfoot
+  \gdef\@oddhead{\vbox to\z@{\vss\hb@xt@\textwidth{\hss\fontsize{7.5}{9}\selectfont
+        \addfontfeatures{LetterSpace=4}AN ALTERNATIVE TABLE OF LESSONS\hss}%
+      \vskip3pt\Les@colhead}\hss}%
+  \global\let\@evenhead\@oddhead}
+
+% ---- The table
+\newenvironment{LessonTable}{\par
+  \global\LesMP.535\textwidth % global: the running head uses it after the table
+  \vskip6pt\nointerlineskip\Les@colhead
+  \thispagestyle{folio}\pagestyle{lessons}%
+  % the head sits above the text; the first day on a page touches its rule
+  \topskip\z@ \splittopskip\z@ \LesSize \parindent\z@
+  \settowidth\LesNum{(2)\ }%
+  \let\\\@centercr
+  % the notes stand under a rule across the page, as the table's rules
+  \gdef\footnoterule{\kern-3\p@\hrule\@width\textwidth\@height\LesRule\kern2.6\p@}%
+}{\par}
+
+% \LessonDay{MP label}{EP label}{MP 1}{MP 2}{EP 1}{EP 2}; * = has a footnote
+\newcommand\LessonDay{\@ifstar{\Les@startrue\Les@day}{\Les@starfalse\Les@day}}
+\newcommand\Les@day[6]{%
+  \Les@w\dimexpr\LesMP-2\LesRule-\LesLabel-\Les@bracew-\LesGutter\relax
+  \Les@cell\Les@mi{(1)}{#3}\Les@cell\Les@mii{(2)}{#4}%
+  \Les@w\dimexpr\textwidth-\LesMP-\LesEPLabel-\Les@bracew-\LesGutter\relax
+  \Les@cell\Les@ei{(1)}{#5}\Les@cell\Les@eii{(2)}{#6}%
+  \Les@isempty\Les@mi\Les@mii\Les@mpempty \Les@isempty\Les@ei\Les@eii\Les@epempty
+  \Les@even\Les@mi\Les@ei \Les@even\Les@mii\Les@eii
+  % Morning Prayer: label, brace, the two lessons. Inside a brace the
+  % brace's label takes room from the day's.
+  \setbox\Les@mp\hbox{\ifLes@star\stepcounter{LesNote}\fi % in the day's box
+    \hb@xt@\dimexpr\LesMP-2\LesRule\ifLes@ingroup-\LesGroup-\Les@bracew\fi\relax{%
+      \hb@xt@\dimexpr\LesLabel\ifLes@ingroup-\LesGroup-\Les@bracew\fi\relax
+        {#1}%
+      \ifLes@mpempty\else\Les@braced\Les@mi\Les@mii\fi\hss}}%
+  \setbox\Les@ep\hbox{\hb@xt@\dimexpr\textwidth-\LesMP\relax{%
+      \ifLes@epempty\else\hb@xt@\LesEPLabel{#2}\Les@braced\Les@ei\Les@eii\fi\hss}}%
+  \Les@h\ht\Les@mp \ifdim\ht\Les@ep>\Les@h \Les@h\ht\Les@ep\fi
+  \Les@a\dp\Les@mp \ifdim\dp\Les@ep>\Les@a \Les@a\dp\Les@ep\fi
+  \setbox\Les@mp\hbox{\ifLes@ingroup\else\Les@vr\fi
+    \box\Les@mp\Les@vr\box\Les@ep
+    \vrule\@width\z@\@height\dimexpr\Les@h+\LesPad\relax
+      \@depth\dimexpr\Les@a+\LesPad\relax}%
+  \ifLes@ingroup
+    \global\setbox\Les@group\vbox{\unvbox\Les@group\nointerlineskip\box\Les@mp}%
+  \else
+    \Les@put{\box\Les@mp}%
+  \fi}
+% a page may break before any day, but not straight after a week's rule
+\newif\ifLes@nobreak
+\newcommand\Les@put[1]{%
+  \ifLes@nobreak\global\Les@nobreakfalse\else\penalty\z@\fi
+  \nointerlineskip#1}
+
+% a cell: "(1) Isaiah 25, 1-9", turnovers under the book
+\newcommand\Les@cell[3]{%
+  \if\relax\detokenize{#3}\relax \setbox#1\vbox{}%
+  \else\setbox#1\vbox{\hsize\Les@w \raggedright \parindent\z@
+    \protrudechars\z@     % nothing may hang into the column's rule
+    \hangindent\LesNum \hangafter\@ne \leftskip\z@
+    \rightskip\z@\@plus2em \hyphenpenalty\@M \exhyphenpenalty\@M
+    \strut\hb@xt@\LesNum{#2\hss}#3\strut}\fi}
+% give a pair of cells (Morning, Evening) the same height and depth
+\newcommand\Les@even[2]{%
+  \Les@a\dimexpr\ht#1+\dp#1\relax \Les@b\dimexpr\ht#2+\dp#2\relax
+  \ifdim\Les@a<\Les@b \Les@a\Les@b\fi
+  \setbox#1\vbox to\Les@a{\unvbox#1\vss}\setbox#2\vbox to\Les@a{\unvbox#2\vss}}
+% the two cells of a column under one brace (none if both are empty)
+\newcommand\Les@bracew{.75em}
+\newcommand\Les@braced[2]{%
+  \Les@h\dimexpr\ht#1+\dp#1+\ht#2+\dp#2\relax
+  \hb@xt@\Les@bracew{\hss\smash{\Les@brace\Les@h}\kern.5pt}%
+  $\vcenter{\hbox{\vbox{\box#1\box#2}}}$}
+\newcommand\Les@brace[1]{$\nulldelimiterspace\z@ \delimitershortfall.5pt
+  \left\{\vcenter{\hbox{\vrule\@width\z@\@height#1}}\right.$}
+% a day's label: a named day, or a weekday with an optional prefix
+\newcommand\NamedDay[1]{\hss$\vcenter{\hbox{\Les@named{#1}}}$\hss}
+\newcommand\Les@named[1]{\parbox{\dimexpr\LesLabel-.3em\relax}{%
+  \centering\itshape\let\\\@centercr
+  \leavevmode\ifLes@star\llap{\upshape\Les@sym}\fi#1}}
+\newcommand\Weekday[2]{%
+  \if\relax\detokenize{#1}\relax\else\kern2pt$\vcenter{\hbox{#1}}$\fi
+  \hss$\vcenter{\hbox{\ifLes@star\llap{\Les@sym}\fi#2}}$\kern1.5pt}
+
+% a week's rule. The page may break only just after it, so the rule closes
+% the foot of a page (as in the 1928 book) and never stands at the head.
+\newcommand\LessonRule{%
+  \nobreak\nointerlineskip\Les@ruleskip
+  \nobreak\nointerlineskip\hrule\@height\LesRule
+  \penalty-50\nointerlineskip\Les@ruleskip
+  \global\Les@nobreaktrue}
+\newcommand\Les@ruleskip{\hbox{\Les@vr\hskip\dimexpr\LesMP-2\LesRule\relax\Les@vr
+  \vrule\@width\z@\@height\LesRuleSkip\hfil}}
+
+% a brace around several days, its label to the left
+\newenvironment{LessonGroup}[1]{%
+  \Les@ingrouptrue \global\setbox\Les@group\vbox{}%
+  \def\Les@grouplabel{#1}}{%
+  \Les@h\dimexpr\ht\Les@group+\dp\Les@group\relax
+  \setbox\Les@mp\hbox{\Les@vr
+    \hb@xt@\LesGroup{\hss$\vcenter{\hbox{\parbox{\LesGroup}{\centering
+      \let\\\@centercr\Les@grouplabel}}}$\hss}%
+    \hb@xt@\Les@bracew{\hss\smash{\Les@brace\Les@h}\kern.5pt}%
+    $\vcenter{\hbox{\box\Les@group}}$}%
+  \Les@put{\box\Les@mp}\Les@ingroupfalse}
+
+% a footnote on the day just set: at the foot of the page that day is on
+% The marks run * † ‡ § ‖ ¶ and start again on each page (perpage counts
+% on the page the day's box is shipped on, so this takes two runs).
+\RequirePackage{perpage}
+\newcounter{LesNote}\MakePerPage{LesNote}
+\newcommand\Les@sym{\ifcase\value{LesNote}\or *\or †\or ‡\or §\or ‖\or ¶\else
+  \PackageError{lessons}{More than six notes on a page}{}\fi}
+\newcommand\LessonNote[1]{\nobreak
+  \begingroup\edef\@thefnmark{\Les@sym}%
+  \long\def\@makefntext##1{\LesNoteSize\parindent1em\noindent
+    \hbox{\@thefnmark\,}\textsc{Note}.\textemdash##1}%
+  \@footnotetext{#1}\endgroup}
+
+% ---- Proper Lessons: one column, the lessons run on
+\newcommand\ProperLessonsHeading[1]{\par\vspace{8pt}%
+  {\centering\fontsize{9}{11}\selectfont\addfontfeatures{LetterSpace=4}%
+   \MakeUppercase{#1}\par}\vspace{4pt}}
+\newcommand\ProperLessons[3]{\par\begingroup\LesSize\def\Les@altbreak{\ }%
+  \settowidth\LesNum{(2)\ }\setlength\LesLabel{8.5em}%
+  \Les@w\dimexpr\textwidth-\LesLabel-\Les@bracew\relax
+  \Les@cell\Les@mi{(1)}{#2}\Les@cell\Les@mii{(2)}{#3}%
+  \Les@starfalse
+  \noindent\hb@xt@\LesLabel{\NamedDay{#1}}\Les@braced\Les@mi\Les@mii\par
+  \vspace{2pt}\endgroup}
+\endinput
