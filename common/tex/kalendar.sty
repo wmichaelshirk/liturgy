@@ -2,6 +2,11 @@
 % tools/kal2tex.py writes. How each rank looks is in ranks.sty.
 \NeedsTeXFormat{LaTeX2e}
 \ProvidesPackage{kalendar}[2026/12/17 Kalendar]
+% Option noranks: print no rank after the entries; the typeface alone shows it
+% (the Prayer Book). By default the rank follows in red italic, as Palmer.
+\newif\ifKal@ranks \Kal@rankstrue
+\DeclareOption{noranks}{\Kal@ranksfalse}
+\ProcessOptions\relax
 \RequirePackage{house}
 \newcommand\KalSize{\fontsize{7.2}{9.7}\selectfont}
 
@@ -51,6 +56,11 @@
 % the wide space before a year of death
 \newcommand\Obit{\unskip\hskip.6em plus.2em minus.15em\relax †}
 \newcommand\DayNote[1]{\textit{#1}}
+% Between the entries and the day's note (limits of Easter etc.): the note may
+% go to the turnover line, and if it does, the line it leaves keeps its
+% natural spacing instead of being spread out.
+\newcommand\NoteGap{\unskip\hskip0pt plus 1fil\penalty50
+  \KalGap\hskip0pt plus -1fil\relax}
 
 % \Feast*{rank}{name}{rest}{rank as printed};  * = Palmer's Supplement mark
 \newcommand\Feast{\@ifstar{\Kal@feast{*}}{\Kal@feast{}}}
@@ -58,7 +68,8 @@
   \ifcsname Rank@#2\endcsname\else
     \PackageError{kalendar}{Unknown rank `#2'}{Declare it in ranks.sty.}\fi
   #1\csname Rank@#2\endcsname{#3}{#4}%
-  \if\relax\detokenize{#5}\relax\else\KalGap\textcolor{Rubric}{\textit{#5.}}\fi}
+  \ifKal@ranks\if\relax\detokenize{#5}\relax\else
+    \KalGap\textcolor{Rubric}{\textit{#5.}}\fi\fi}
 % \DeclareRank{id}{code}: in code, #1 = the name, #2 = the rest of the entry
 \newcommand\DeclareRank[2]{\@namedef{Rank@#1}##1##2{#2}}
 % \DeclareRanks{id, id, ...}{code}: the same appearance for several ranks

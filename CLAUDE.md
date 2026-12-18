@@ -49,6 +49,8 @@ G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
   written out (*Nones*, *Ides*, *Kalends of March.*).
 - Only the name proper takes the rank's face, up to the first comma or year.
 - The rank is printed in red italic after the entry. Vigils and Memories have none.
+  The Prayer Book prints no rank at all (`\usepackage[noranks]{kalendar}`):
+  the four faces show it.
 - Every dominical letter A is red; the KL is blackletter.
 - Type: EB Garamond (TeX Live's .otf), with its own small capitals.
 - A Memory or Vigil runs on in the line; a Supplement Memory (`*`) or a second
@@ -101,8 +103,6 @@ Plan (agreed 2026-12-17): one repository for several books sharing style and tex
 Open, in suggested order:
 1. Restructure: done 2026-12-17; the proof pages match the tagged build.
    Next: `chantbook.cls`, `chant.sty`, one test page with a hymn.
-   Undecided: whether the Prayer Book prints the rank ("Lesser Feast.") after
-   each entry as Palmer does; 1662 and 1928 print none.
 2. Check the shakier corrected years against the printed references (ODCC,
    Oxford Dictionary of Saints), Maclou c. 621 first. They were done from
    memory, not looked up.

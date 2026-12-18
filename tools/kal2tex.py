@@ -154,7 +154,7 @@ def day_body(entries, note):
             out += r"\RunOn " if run_on else r"\OwnLine "
         out += feast(text, rank, printed)
     if note:
-        out += (r"\RunOn " if entries else "") + rf"\DayNote{{{note}}}"
+        out += (r"\NoteGap " if entries else "") + rf"\DayNote{{{note}}}"
     return out
 
 
