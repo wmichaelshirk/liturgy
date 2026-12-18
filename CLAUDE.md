@@ -12,8 +12,11 @@ G. H. Palmer's *Diurnal* (OUP, 1930): pocket books (Prayer Book, Primer) and
     Ranks in 1928's terms (Greater Feast, Lesser Feast, Commemoration, Fast).
 - `research/kalendars/sources/*.txt`: transcriptions of printed books, for
   comparison only. Keep them as printed, even where the book is wrong. `*.pdf`
-  beside them: the scans. `sarum-palmer.txt` is still an input of english-use.
-- `research/lessons/sources/`: the scan of the 1928 Table of Lessons.
+  beside them: the scans, kept out of git (`.gitignore`): the repository is
+  public and they are not ours to publish. `sarum-palmer.txt` is still an
+  input of english-use.
+- `research/lessons/sources/`: the scan of the 1928 Table of Lessons (local only,
+  like the kalendar scans).
   Proofread 2026-12-18; three misprints corrected (CORRECTIONS in the text
   file's header).
 - `research/kalendars/comparison/`, `research/kalendars/concordance/`: research.
