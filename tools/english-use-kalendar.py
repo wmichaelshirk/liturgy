@@ -1,11 +1,17 @@
-import csv,re,glob,sys
-K='/Users/mshirk/Source/latex/liturgy/kalendars/'
+"""Generate the entries of texts/kalendars/english-use.txt from Palmer's kalendar
+and the concordance. Writes the twelve months only: the file's header and Notes
+are kept by hand.
+
+    python3 tools/english-use-kalendar.py OUT.txt
+"""
+import csv,re,glob,sys,os
+K=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'research','kalendars')+'/'
 keys={}
 for f in glob.glob(K+'concordance/keys-*.tsv'):
     for r in csv.DictReader(open(f),delimiter='\t'): keys[r['id']]=r['key']
 ents=[r for r in csv.DictReader(open(K+'concordance/entries.tsv'),delimiter='\t') if r['book']=='palmer']
 conc={r['key']:r for r in csv.DictReader(open(K+'concordance/concordance.tsv'),delimiter='\t')}
-lines=open(K+'sarum-palmer.txt').read().split('\n')
+lines=open(K+'sources/sarum-palmer.txt').read().split('\n')
 months=['JANUARY','FEBRUARY','MARCH','APRIL','MAY','JUNE','JULY','AUGUST','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER']
 # collect palmer entry lines in order
 pl=[];m=None

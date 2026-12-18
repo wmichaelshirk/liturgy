@@ -3,7 +3,7 @@
 with a broad tier computed by the rules in comparison.txt."""
 import re, os, csv
 HERE = os.path.dirname(os.path.abspath(__file__))
-KAL = os.path.dirname(HERE)
+KAL = os.path.join(os.path.dirname(HERE), 'sources')
 FILES = {  # column id -> file
  '1570':'1570-tridentine-breviary.txt', 'humbert':'dominican-humbert.txt',
  '1662':'1662-bcp.txt', '1912':'1912-scottish-bcp.txt', '1928':'1928-proposed-bcp.txt',

@@ -5,6 +5,7 @@ Ranks: as Palmer (Principal Double, Greater Double, Lesser Double, Inferior Doub
        but an added feast that falls on a day Palmer already fills (a feast or a vigil) is a Memory.
 Provenance: each entry ends with {sources}: P = kept from Palmer (an asterisk in the name is Palmer's own Supplement mark); added = new here;
        28 / 29 / 54 / SK = also found in 1928 / 1929 / 1954 / AB-SK on the same day; "X on <date>" = found there on another day
+Formerly: research/kalendars/comparison/q5-proposed-palmer-kalendar.txt (renamed 2026-12-17)
 
 JANUARY
 01  Circumcision of our Lord  [Lesser Double]  {P; 28 29 54 SK}
@@ -206,7 +207,7 @@ DECEMBER
 31  S. Silvester, Pope. †335  [Nine Lessons]  {P; SK}
 Notes:
 
-METHOD (the same rules as q4-proposed-kalendar.txt, with Palmer as the base)
+METHOD (the same rules as prayer-book.txt, with Palmer as the base)
 - Base: every Palmer entry is kept with Palmer's wording, rank and date,
   except the deletions below. This includes old Roman and Gallican saints that
   none of the four sources keep (Prisca, Pancras, Nicomede, Gervase and Protase,

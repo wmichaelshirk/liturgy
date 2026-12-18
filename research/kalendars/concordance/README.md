@@ -11,7 +11,7 @@ Files
 - keys-MM-MM.tsv   key assigned to each entry (by two-month block).
 - glossary-*.tsv   English label for each key.
 - KEYS.md          the key conventions.
-- extract.py       rebuilds entries.tsv from ../*.txt (tier rules from
+- extract.py       rebuilds entries.tsv from ../sources/*.txt (tier rules from
                    ../comparison.txt live here).
 - build.py         merges entries + keys + glossaries into concordance.tsv and
                    checks that every entry is keyed.

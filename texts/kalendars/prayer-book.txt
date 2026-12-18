@@ -1,5 +1,5 @@
 Kalendar: A Proposed Kalendar — the 1662 Kalendar enlarged from the consensus of 1928, 1929, 1954, the Anglican Breviary (SK) and Palmer's additions to Sarum
-Sources: 1662-bcp.txt (base); 1928-proposed-bcp.txt; 1929-scottish-bcp.txt; 1954-south-african-bcp.txt; anglican-breviary-sk.txt; sarum-palmer.txt (its additions to Sarum only, per comparison/q2-sarum-palmer.txt); concordance/concordance.tsv
+Sources: 1662-bcp.txt (base); 1928-proposed-bcp.txt; 1929-scottish-bcp.txt; 1954-south-african-bcp.txt; anglican-breviary-sk.txt; sarum-palmer.txt (its additions to Sarum only, per research/kalendars/comparison/q2-sarum-palmer.txt); concordance/concordance.tsv
 Ranks: Red-letter — as 1662 (Holy-day with proper Collect, Epistle and Gospel); unchanged from 1662
        Black-letter — as 1662; also every added feast
        Commemoration — Anglican worthies (after the 1954 Table VI commemorations)
@@ -9,6 +9,7 @@ Provenance: each entry ends with {sources}: 1662 = kept from 1662;
        P = one of Palmer's additions to Sarum (days Palmer kept from Sarum
        do not count, as Sarum is already behind 1662);
        "moved", "renamed", "enlarged" = changed from 1662 (see Notes)
+Formerly: research/kalendars/comparison/q4-proposed-kalendar.txt (renamed 2026-12-17)
 
 JANUARY
 01  The Circumcision of our Lord  [Red-letter]  {1662; 28 29 54 SK}
@@ -199,7 +200,7 @@ Notes:
 
 METHOD
 - Sources counted: 1928, 1929, 1954, AB-SK, and Palmer's ADDITIONS to Sarum
-  (the 57 days in comparison/q2-sarum-palmer.txt). Days Palmer kept from
+  (the 57 days in research/kalendars/comparison/q2-sarum-palmer.txt). Days Palmer kept from
   Sarum are not counted: the 1662 Kalendar is itself drawn from Sarum, so
   they would only re-count the base.
 - Base: the 1662 Kalendar (fixed dates only, as in 1662-bcp.txt). Its red-letter

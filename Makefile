@@ -1,4 +1,4 @@
-KALENDAR ?= kalendars/comparison/q5-proposed-palmer-kalendar.txt
+KALENDAR ?= texts/kalendars/english-use.txt
 TEX = cd build && TEXINPUTS=../book:.: lualatex -interaction=nonstopmode -halt-on-error
 
 .PHONY: all check proof clean
